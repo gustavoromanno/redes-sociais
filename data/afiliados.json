@@ -1,5 +1,5 @@
 {
- "atualizado": 1795814674407,
+ "atualizado": 1796419470361,
  "pautas": [
   {
    "id": "jeans01",
@@ -379,7 +379,7 @@
    "dia": "2026-11-27",
    "hora": "12:00",
    "sugestao": {
-    "dia": "2026-12-01",
+    "dia": "2026-12-08",
     "hora": "10:00",
     "destinos": [
      "tt-wear",
@@ -387,7 +387,7 @@
      "th-wear",
      "fb-wear"
     ],
-    "motivo": "Bermuda bege: data de 27/11 passou sem postar; terça 10h é o pico do TikTok (Metricool)."
+    "motivo": "Bermuda bege alternando com a polo; pico das 10h."
    }
   },
   {
@@ -604,7 +604,18 @@
    },
    "etapa": "producao",
    "dia": "2026-11-27",
-   "hora": "20:00"
+   "hora": "20:00",
+   "sugestao": {
+    "dia": "2026-12-07",
+    "hora": "10:00",
+    "destinos": [
+     "tt-wear",
+     "ig-wear",
+     "th-wear",
+     "fb-wear"
+    ],
+    "motivo": "Abre a semana com a polo; 10h é o pico do TikTok (Metricool)."
+   }
   },
   {
    "id": "jeans12",
@@ -876,7 +887,7 @@
    "dia": "2026-11-28",
    "hora": "14:00",
    "sugestao": {
-    "dia": "2026-12-03",
+    "dia": "2026-12-10",
     "hora": "10:00",
     "destinos": [
      "tt-wear",
@@ -884,7 +895,7 @@
      "th-wear",
      "fb-wear"
     ],
-    "motivo": "Bermuda bege de volta pra alternar com a polo; quinta 10h é o pico do TikTok (Metricool)."
+    "motivo": "Bermuda bege de volta pra alternar; pico das 10h."
    }
   },
   {
@@ -1103,7 +1114,7 @@
    "dia": "2026-11-28",
    "hora": "21:30",
    "sugestao": {
-    "dia": "2026-12-02",
+    "dia": "2026-12-09",
     "hora": "10:00",
     "destinos": [
      "tt-wear",
@@ -1111,7 +1122,7 @@
      "th-wear",
      "fb-wear"
     ],
-    "motivo": "Camisa polo vermelha no meio da semana; quarta 10h é o pico do TikTok (Metricool)."
+    "motivo": "Polo vermelha no meio da semana; pico das 10h."
    }
   },
   {
@@ -1382,18 +1393,7 @@
    },
    "etapa": "producao",
    "dia": "2026-11-29",
-   "hora": "16:00",
-   "sugestao": {
-    "dia": "2026-12-04",
-    "hora": "10:00",
-    "destinos": [
-     "tt-wear",
-     "ig-wear",
-     "th-wear",
-     "fb-wear"
-    ],
-    "motivo": "Fecha a semana com a bermuda bege; sexta 10h é o pico do TikTok (Metricool)."
-   }
+   "hora": "16:00"
   },
   {
    "id": "jeans20",
@@ -1609,7 +1609,18 @@
    },
    "etapa": "producao",
    "dia": "2026-11-30",
-   "hora": "08:00"
+   "hora": "08:00",
+   "sugestao": {
+    "dia": "2026-12-11",
+    "hora": "10:00",
+    "destinos": [
+     "tt-wear",
+     "ig-wear",
+     "th-wear",
+     "fb-wear"
+    ],
+    "motivo": "Fecha a semana com a polo; pico das 10h."
+   }
   },
   {
    "id": "jeans22",
