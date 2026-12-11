@@ -1,5 +1,5 @@
 {
- "atualizado": 1796419470361,
+ "atualizado": 1797024251113,
  "pautas": [
   {
    "id": "v0vzw3b",
@@ -89,7 +89,16 @@
      "hashtags": "#financaspessoais #controlefinanceiro #planilha #dinheiro"
     }
    },
-   "arte": "https://claude.ai/artifact/AkHXPBVTFUmKC2N6tQn1iS#artboard-qua02-12h-1"
+   "arte": "https://claude.ai/artifact/AkHXPBVTFUmKC2N6tQn1iS#artboard-qua02-12h-1",
+   "sugestao": {
+    "dia": "2026-12-17",
+    "hora": "12:00",
+    "destinos": [
+     "ig-buckley",
+     "tt-romanno"
+    ],
+    "motivo": "Post simples pra fisgar quem ainda usa planilha."
+   }
   },
   {
    "id": "zf5bfuj",
@@ -113,7 +122,16 @@
      "hashtags": "#compraparcelada #cartaodecredito #financaspessoais #appdefinancas"
     }
    },
-   "arte": "https://claude.ai/artifact/AkHXPBVTFUmKC2N6tQn1iS#artboard-qua02-19h-1"
+   "arte": "https://claude.ai/artifact/AkHXPBVTFUmKC2N6tQn1iS#artboard-qua02-19h-1",
+   "sugestao": {
+    "dia": "2026-12-14",
+    "hora": "19:00",
+    "destinos": [
+     "ig-buckley",
+     "tt-romanno"
+    ],
+    "motivo": "Semana de compras de Natal: lembrar que parcela se lança uma vez só."
+   }
   },
   {
    "id": "wi6opvp",
@@ -139,7 +157,7 @@
    },
    "arte": "https://claude.ai/artifact/AkHXPBVTFUmKC2N6tQn1iS#artboard-sex04-12h-1",
    "sugestao": {
-    "dia": "2026-12-11",
+    "dia": "2026-12-18",
     "hora": "12:00",
     "destinos": [
      "ig-buckley",
@@ -170,7 +188,16 @@
      "hashtags": "#financaspessoais #fimdomes #controlefinanceiro #salario"
     }
    },
-   "arte": "https://claude.ai/artifact/AkHXPBVTFUmKC2N6tQn1iS#artboard-qui03-19h-1"
+   "arte": "https://claude.ai/artifact/AkHXPBVTFUmKC2N6tQn1iS#artboard-qui03-19h-1",
+   "sugestao": {
+    "dia": "2026-12-16",
+    "hora": "19:00",
+    "destinos": [
+     "ig-buckley",
+     "tt-romanno"
+    ],
+    "motivo": "Meio do mês com 13º no bolso: quanto sobra até o dia 31?"
+   }
   },
   {
    "id": "6m2up3e",
@@ -196,13 +223,13 @@
    },
    "arte": "https://claude.ai/artifact/AkHXPBVTFUmKC2N6tQn1iS#artboard-ter01-12h-1",
    "sugestao": {
-    "dia": "2026-12-08",
+    "dia": "2026-12-15",
     "hora": "12:00",
     "destinos": [
      "ig-buckley",
      "tt-romanno"
     ],
-    "motivo": "Carrossel educativo no almoço, alternando com Reels."
+    "motivo": "Fatura de dezembro chegando: carrossel educativo no almoço."
    }
   },
   {
