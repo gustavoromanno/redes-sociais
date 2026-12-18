@@ -1,5 +1,5 @@
 {
- "atualizado": 1797024251113,
+ "atualizado": 1797629047896,
  "pautas": [
   {
    "id": "jeans01",
@@ -379,15 +379,15 @@
    "dia": "2026-11-27",
    "hora": "12:00",
    "sugestao": {
-    "dia": "2026-12-15",
-    "hora": "10:00",
+    "dia": "2026-12-24",
+    "hora": "12:00",
     "destinos": [
      "tt-wear",
      "ig-wear",
      "th-wear",
      "fb-wear"
     ],
-    "motivo": "Bermuda bege alternando com a polo; calor de dezembro."
+    "motivo": "Bermuda bege ao meio-dia, antes da ceia. Falta o arquivo do vídeo."
    }
   },
   {
@@ -606,15 +606,15 @@
    "dia": "2026-11-27",
    "hora": "20:00",
    "sugestao": {
-    "dia": "2026-12-14",
-    "hora": "10:00",
+    "dia": "2026-12-23",
+    "hora": "12:00",
     "destinos": [
      "tt-wear",
      "ig-wear",
      "th-wear",
      "fb-wear"
     ],
-    "motivo": "Abre a semana com a polo vermelha (pico das 10h na última leitura do Metricool)."
+    "motivo": "Polo vermelha na antevéspera de Natal. Falta o arquivo do vídeo."
    }
   },
   {
@@ -1114,15 +1114,15 @@
    "dia": "2026-11-28",
    "hora": "21:30",
    "sugestao": {
-    "dia": "2026-12-16",
-    "hora": "10:00",
+    "dia": "2026-12-25",
+    "hora": "19:00",
     "destinos": [
      "tt-wear",
      "ig-wear",
      "th-wear",
      "fb-wear"
     ],
-    "motivo": "Polo vermelha no meio da semana, cor de fim de ano."
+    "motivo": "Polo vermelha fecha a semana. Falta o arquivo do vídeo."
    }
   },
   {
@@ -1393,7 +1393,18 @@
    },
    "etapa": "producao",
    "dia": "2026-11-29",
-   "hora": "16:00"
+   "hora": "16:00",
+   "sugestao": {
+    "dia": "2026-12-22",
+    "hora": "19:00",
+    "destinos": [
+     "tt-wear",
+     "ig-wear",
+     "th-wear",
+     "fb-wear"
+    ],
+    "motivo": "Bermuda bege alternando com a polo. Falta o arquivo do vídeo."
+   }
   },
   {
    "id": "jeans20",
@@ -1890,7 +1901,18 @@
    },
    "etapa": "producao",
    "dia": "2026-11-30",
-   "hora": "18:00"
+   "hora": "18:00",
+   "sugestao": {
+    "dia": "2026-12-21",
+    "hora": "19:00",
+    "destinos": [
+     "tt-wear",
+     "ig-wear",
+     "th-wear",
+     "fb-wear"
+    ],
+    "motivo": "Polo vermelha abre a semana do Natal. Falta o arquivo do vídeo."
+   }
   },
   {
    "id": "jeans28",

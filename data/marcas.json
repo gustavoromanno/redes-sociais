@@ -1,5 +1,5 @@
 {
- "atualizado": 1797024251113,
+ "atualizado": 1797629047896,
  "pautas": [
   {
    "id": "v0vzw3b",
@@ -287,7 +287,16 @@
      "hashtags": "#compraparcelada #blackfriday #financaspessoais #cartaodecredito"
     }
    },
-   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-Main"
+   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-Main",
+   "sugestao": {
+    "dia": "2026-12-21",
+    "hora": "12:00",
+    "destinos": [
+     "ig-buckley",
+     "tt-romanno"
+    ],
+    "motivo": "Semana do Natal é semana de parcelinha. Troque \"Antes da Black Friday\" na legenda."
+   }
   },
   {
    "id": "5n1insm",
@@ -311,7 +320,16 @@
      "hashtags": "#empreendedorismo #startup #financaspessoais #appdefinancas"
     }
    },
-   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-ter24-19h-1"
+   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-ter24-19h-1",
+   "sugestao": {
+    "dia": "2026-12-22",
+    "hora": "19:00",
+    "destinos": [
+     "ig-buckley",
+     "tt-romanno"
+    ],
+    "motivo": "Vídeo seu convidando pro teste, no horário da noite."
+   }
   },
   {
    "id": "0ubw5fu",
@@ -359,7 +377,16 @@
      "hashtags": "#inteligenciaartificial #ia #financaspessoais #appdefinancas"
     }
    },
-   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-qua25-19h-1"
+   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-qua25-19h-1",
+   "sugestao": {
+    "dia": "2026-12-24",
+    "hora": "12:00",
+    "destinos": [
+     "ig-buckley",
+     "tt-romanno"
+    ],
+    "motivo": "Teaser curto, leve pra véspera de Natal; ao meio-dia, antes da ceia."
+   }
   },
   {
    "id": "amsn18o",
@@ -383,7 +410,16 @@
      "hashtags": "#investimentos #educacaofinanceira #financaspessoais #organizacaofinanceira"
     }
    },
-   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-qui26-12h-1"
+   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-qui26-12h-1",
+   "sugestao": {
+    "dia": "2026-12-25",
+    "hora": "12:00",
+    "destinos": [
+     "ig-buckley",
+     "tt-romanno"
+    ],
+    "motivo": "Fim de ano combina com o balanço do que você investiu em 2026."
+   }
   },
   {
    "id": "s4vfw9v",
@@ -455,7 +491,16 @@
      "hashtags": "#appdefinancas #financaspessoais #controlefinanceiro #novidade"
     }
    },
-   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-sex27-19h-1"
+   "arte": "https://claude.ai/artifact/Skz4nTRaLQ3Prrm7tHgpGb#artboard-sex27-19h-1",
+   "sugestao": {
+    "dia": "2026-12-23",
+    "hora": "12:00",
+    "destinos": [
+     "ig-buckley",
+     "tt-romanno"
+    ],
+    "motivo": "Explica como entrar no teste, na sequência do convite de terça."
+   }
   }
  ]
 }
