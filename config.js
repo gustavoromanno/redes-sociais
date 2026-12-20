@@ -3,7 +3,7 @@ const MARCAS = {
   romanno: { nome: 'Romanno Tecnologia', cor: '#1C3B2E', cor2: '#25503F', claro: '#E7EDE9', metricool: '' },
   buckley: { nome: 'Buckley', cor: '#173A2C', cor2: '#2E7A57', claro: '#E2EFE6', metricool: '' },
   wear: { nome: 'Romanno Wear', cor: '#111111', cor2: '#2A2A2A', claro: '#ECEFED', metricool: '8070522' },
-  autopsia: { nome: 'Autópsia do Dinheiro', cor: '#14213D', cor2: '#243B6B', claro: '#FFF1DC', metricool: '' },
+  autopsia: { nome: 'Autópsia do Dinheiro', cor: '#14213D', cor2: '#243B6B', claro: '#FFF1DC', metricool: '9100995' },
 };
 
 // integ: 'metricool' (publica sozinho quando conectado), 'manual' (você posta; vídeo e legenda ficam prontos), 'pendente' (perfil a identificar).
