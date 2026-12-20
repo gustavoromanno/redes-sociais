@@ -223,3 +223,25 @@ dialog::backdrop { background: rgba(17,17,17,.4) }
 /* radar do agente */
 .radar-item p { margin: 6px 0 }
 .passos { margin: 0; padding-left: 20px } .passos li { margin: 4px 0 }
+
+/* tema do canal Autópsia do Dinheiro: azul-marinho de laudo, creme de pasta de arquivo e vermelho de carimbo */
+body[data-painel="canal"] { --papel: #F7F4EE; --acento: #E63946; --acento-claro: #FDE4E6; --ouro: #F4A261 }
+body[data-painel="canal"] .lateral { background: linear-gradient(180deg, #14213D 0%, #0D1730 100%) }
+body[data-painel="canal"] .logo small { color: var(--ouro) }
+body[data-painel="canal"] #menu .sec { color: #8FA3C7 }
+body[data-painel="canal"] #menu a.on { background: rgba(230,57,70,.18); box-shadow: inset 3px 0 0 var(--acento) }
+body[data-painel="canal"] .paineis a.on { color: #14213D }
+body[data-painel="canal"] .badge { background: var(--acento); color: #fff }
+body[data-painel="canal"] .av { background: var(--ouro); color: #14213D }
+body[data-painel="canal"] .eyebrow { color: var(--acento) }
+body[data-painel="canal"] h1 { color: #14213D }
+body[data-painel="canal"] .cabeca .acoes .btn:not(.ghost) { background: var(--acento); border-color: var(--acento) }
+body[data-painel="canal"] .cabeca .acoes .btn:not(.ghost):hover { background: #C92F3B }
+body[data-painel="canal"] .card { border-color: #ECE6DA }
+body[data-painel="canal"] .card.destaque { background: var(--claro); border: 1px solid #F3DDB8 }
+body[data-painel="canal"] .tag { background: var(--acento-claro); color: #A4161A; font-weight: 600 }
+body[data-painel="canal"] .radar-item { border-left: 5px solid var(--acento) }
+body[data-painel="canal"] .radar-item h3 { color: #14213D }
+body[data-painel="canal"] .alerta.manual { background: #FFF1DC; color: #8A4B08 }
+body[data-painel="canal"] .link { color: #1D4E89 }
+body[data-painel="canal"] .passos li::marker { color: var(--acento); font-weight: 700 }
