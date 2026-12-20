@@ -1,14 +1,14 @@
 {
- "atualizado": 1797807559148,
+ "atualizado": 1797808591699,
  "pautas": [
   {
    "id": "aut-pousada",
    "grupo": "autopsia",
    "titulo": "O golpe da pousada que virou empréstimo de R$ 100 mil",
    "formato": "Vídeo TikTok",
-   "etapa": "aprovado",
+   "etapa": "publicado",
    "dia": "2026-12-20",
-   "hora": "20:30",
+   "hora": "20:15",
    "video": "Autopsia 01 - Golpe da pousada - 22.12.2026.mp4 (enviado no chat)",
    "notas": "Caso real registrado em 18/12/2026 em Entre Rios do Oeste (PR). Não citar nome da vítima.\nFontes: https://www.oesteagora.com.br/2026/12/19/golpe-em-falsa-reserva-de-pousada-gera-prejuizo-de-r-154-mil-e-emprestimo-de-r-100-mil/ · https://www.opresente.com.br/policial/morador-entre-rios-oeste-golpe-falsa-pousada-emprestimo/\nCenas (Flow), vertical 9:16, 8s cada:\nCena 1 - Chat da reserva: Close-up of a smartphone in a man's hand showing a messaging app chat with photos of a cozy beach guesthouse, warm evening light, slow push-in, cinematic, vertical 9:16, no readable text, no logos\nCena 2 - Pix enviado: Man's thumb pressing a payment confirmation button on a phone screen, green success animation, soft focus living room background, cinematic, vertical 9:16, no readable text, no logos\nCena 3 - Selfie biometria: Man holding a phone at face level as an oval face-scan frame appears on screen, blue light on his face, tense mood, cinematic, vertical 9:16, no readable text, no logos\nCena 4 - Dinheiro saindo: Phone screen lighting up with a stack of notifications appearing one after another, red alert glow in a dark room, man's worried silhouette, cinematic, vertical 9:16, no readable text, no logos\nCena 5 - Pousada vazia: Empty beach guesthouse entrance at night, closed door, light rain, melancholic blue tones, slow camera pull-back, cinematic, vertical 9:16, no people, no readable text",
    "roteiro": "GANCHO (0-4s) · cena 1 · texto na tela: R$ 971 → R$ 100 MIL\nEle queria pagar R$ 971 numa pousada. Saiu com um empréstimo de R$ 100 mil no nome dele.\n\nCONTEXTO (4-15s) · cena 1 + cena 2\nSexta passada, no Paraná. O morador achou o anúncio de uma pousada num aplicativo de mensagens, fez a reserva e pagou R$ 971,10 por Pix.\n\nVIRADA (15-25s) · cena 3\nAté aí, parecia uma reserva normal. Aí veio o pedido que parecia burocracia: \"para confirmar a reserva, faça a biometria facial\".\n\nAUTÓPSIA (25-35s) · cena 3 · texto na tela: BIOMETRIA = CHAVE DO BANCO\nE é aqui que mora a autópsia. A biometria facial é a chave do seu banco. Quem tem o seu rosto validado consegue entrar onde você entra.\n\nA CONTA (35-48s) · cena 4 · textos na tela: 8 PIX = R$ 14.451 / EMPRÉSTIMO R$ 100.000\nResultado: o celular foi bloqueado, saíram oito Pix que somaram R$ 14.451, e ainda contrataram um empréstimo de R$ 100 mil no nome da vítima.\n\nSINAIS (48-62s) · cena 5 · lista na tela: 1. só chat  2. Pix sem contrato  3. pedido de selfie\nOs três sinais estavam lá: reserva só pelo chat, Pix direto, sem site e sem contrato, e pedido de selfie.\nPousada nenhuma precisa do seu rosto. Quem precisa é o seu banco, e só dentro do app dele. Se pedirem fora disso, é golpe.\n\nFECHO (62-70s) · foto de perfil + nome do canal\nIsso foi a Autópsia do Dinheiro. Toda semana, um golpe ou uma quebra, dissecados.",
@@ -22,7 +22,7 @@
      "hashtags": "#golpe #golpedopix #ferias #autopsiadodinheiro",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "publicado",
      "link": ""
     },
     "yt-autopsia": {
@@ -30,7 +30,7 @@
      "hashtags": "#golpe #shorts #autopsiadodinheiro",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "publicado",
      "link": ""
     },
     "ig-autopsia": {
@@ -38,7 +38,7 @@
      "hashtags": "#golpe #golpedopix #ferias #autopsiadodinheiro",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "publicado",
      "link": ""
     },
     "fb-autopsia": {
@@ -46,11 +46,11 @@
      "hashtags": "#golpe #golpedopix #ferias #autopsiadodinheiro",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "publicado",
      "link": ""
     }
    },
-   "_ed": 1797807559148
+   "_ed": 1797808591699
   },
   {
    "id": "aut-casasbahia",
