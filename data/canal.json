@@ -1,5 +1,5 @@
 {
- "atualizado": 1797802681570,
+ "atualizado": 1797802765270,
  "pautas": [
   {
    "id": "aut-pousada",
@@ -203,7 +203,7 @@
    "txt": "Configurar a voz da narração no ElevenLabs (de preferência a sua voz clonada)",
    "tipo": "tarefa",
    "dia": "2026-12-22",
-   "feito": false
+   "feito": true
   }
  ],
  "reunioes": [],
