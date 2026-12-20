@@ -453,14 +453,14 @@ const PAGINAS = {
 
   contas() {
     const grupos = GRUPOS.filter(g => filtro === 'todos' || g === filtro);
-    const sit = f => f.integ === 'pendente' ? ['pendente', 'Identificar perfil'] : f.integ === 'manual' ? ['manual', 'Manual por enquanto'] : f.conectado ? ['auto', 'Conectado'] : ['conexao', 'Falta conectar'];
+    const sit = f => f.integ === 'pendente' ? ['pendente', 'Identificar perfil'] : f.conectado ? (f.integ === 'manual' ? ['auto', 'Conectado · você posta'] : ['auto', 'Conectado · Metricool posta']) : f.integ === 'manual' ? ['manual', 'Manual por enquanto'] : ['conexao', 'Falta conectar'];
     return cabeca('Contas', 'Conectar redes.', 'Cada marca conecta as próprias redes. Os botões abrem o Metricool na marca certa; depois me avise para eu marcar como conectado.') + `
     ${grupos.map(g => { const M = MARCAS[g], url = M.metricool ? `https://app.metricool.com/brands/connections?blogId=${M.metricool}` : 'https://app.metricool.com/'; return `
       <div class="card marca-bloco"><div class="marca-topo" style="background:${M.cor}"><b>${M.nome}</b><span>${M.metricool ? `Marca no Metricool #${M.metricool}` : 'Ainda sem marca no Metricool'}</span></div>
       ${M.metricool ? '' : `<p class="muted">O plano gratuito do Metricool tem só 1 marca (hoje usada pela Romanno). Para conectar ${M.nome}, é preciso um plano pago — até lá, os posts saem como manuais.</p>`}
       ${P.grupos[g].map(id => { const f = PERFIS[id], [c, t] = sit(f); return `<div class="li conta"><span class="rede r-${f.rede.toLowerCase()}">${f.rede[0]}</span><span class="cresce"><b>${f.rede}</b><br><span class="muted">${esc(f.nome)}${f.marca !== g ? ` · compartilhado com ${MARCAS[f.marca].nome}` : ''}</span></span>
         <span class="modo ${c}">${t}</span>
-        <a class="btn ${M.metricool && f.marca === g ? '' : 'ghost'}" href="${f.marca === g ? url : '#contas'}" ${f.marca === g ? 'target="_blank" rel="noopener"' : ''}>${f.marca !== g ? 'Conectado pela ' + MARCAS[f.marca].nome : M.metricool ? 'Conectar no Metricool' : 'Criar marca no Metricool'}</a>
+        <a class="btn ${M.metricool && f.marca === g ? '' : 'ghost'}" href="${f.marca === g ? url : '#contas'}" ${f.marca === g ? 'target="_blank" rel="noopener"' : ''}>${f.marca !== g ? 'Conectado pela ' + MARCAS[f.marca].nome : f.conectado ? 'Abrir no Metricool' : M.metricool ? 'Conectar no Metricool' : 'Criar marca no Metricool'}</a>
         <a class="link" href="${REDE_URL[f.rede]}" target="_blank" rel="noopener">abrir ${f.rede}</a></div>`; }).join('')}</div>`; }).join('')}
     <div class="card"><h3>O que cada integração faz</h3><ul>
       <li><b>Instagram</b> (conta profissional ligada a uma Página do Facebook): Reels, posts e stories com capa e legenda. Link de Shopee não fica clicável — vai na bio ou nos stories.</li>
