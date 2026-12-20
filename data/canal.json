@@ -1,5 +1,5 @@
 {
- "atualizado": 1797799942844,
+ "atualizado": 1797802681570,
  "pautas": [
   {
    "id": "aut-pousada",
@@ -182,21 +182,21 @@
    "txt": "Criar a conta do TikTok @autopsiadodinheiro por e-mail (Adicionar conta > Cadastrar-se > aba E-mail)",
    "tipo": "tarefa",
    "dia": "2026-12-21",
-   "feito": false
+   "feito": true
   },
   {
    "id": "t1",
    "txt": "Montar o perfil: nome, bio, foto e conta pessoal (não comercial)",
    "tipo": "tarefa",
    "dia": "2026-12-21",
-   "feito": false
+   "feito": true
   },
   {
    "id": "t2",
    "txt": "Criar o canal no YouTube como Conta de Marca e confirmar o telefone no Studio",
    "tipo": "tarefa",
    "dia": "2026-12-22",
-   "feito": false
+   "feito": true
   },
   {
    "id": "t3",
