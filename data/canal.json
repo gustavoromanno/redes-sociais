@@ -29,6 +29,22 @@
      "capa": "",
      "status": "rascunho",
      "link": ""
+    },
+    "ig-autopsia": {
+     "legenda": "Pagou R$ 971 numa pousada e saiu com um empréstimo de R$ 100 mil no nome. A peça que faltava era a biometria facial. Salva e manda pra quem vai viajar nas férias.",
+     "hashtags": "#golpe #golpedopix #ferias #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
+    },
+    "fb-autopsia": {
+     "legenda": "Pagou R$ 971 numa pousada e saiu com um empréstimo de R$ 100 mil no nome. A peça que faltava era a biometria facial. Salva e manda pra quem vai viajar nas férias.",
+     "hashtags": "#golpe #golpedopix #ferias #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
     }
    },
    "sugestao": {
@@ -37,7 +53,9 @@
     "motivo": "Golpe da semana, em plena temporada de férias e reservas de verão. Caso registrado há poucos dias e fácil de explicar em 60 a 75 segundos.",
     "destinos": [
      "tt-autopsia",
-     "yt-autopsia"
+     "yt-autopsia",
+     "ig-autopsia",
+     "fb-autopsia"
     ]
    }
   },
@@ -69,6 +87,22 @@
      "capa": "",
      "status": "rascunho",
      "link": ""
+    },
+    "ig-autopsia": {
+     "legenda": "Recuperação judicial não é falência, mas é a UTI. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
+     "hashtags": "#casasbahia #recuperacaojudicial #empresas #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
+    },
+    "fb-autopsia": {
+     "legenda": "Recuperação judicial não é falência, mas é a UTI. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
+     "hashtags": "#casasbahia #recuperacaojudicial #empresas #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
     }
    },
    "sugestao": {
@@ -77,7 +111,9 @@
     "motivo": "Assunto com data marcada (24/12) e muita busca. Tem que sair antes do prazo; depois vira outro vídeo.",
     "destinos": [
      "tt-autopsia",
-     "yt-autopsia"
+     "yt-autopsia",
+     "ig-autopsia",
+     "fb-autopsia"
     ]
    }
   },
@@ -109,6 +145,22 @@
      "capa": "",
      "status": "rascunho",
      "link": ""
+    },
+    "ig-autopsia": {
+     "legenda": "A maior construtora do Brasil quebrou e deixou 42 mil famílias sem o apartamento que já tinham pago. A causa da morte estava no caixa. Parte 1 da série Autópsia.",
+     "hashtags": "#encol #falencia #historiadobrasil #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
+    },
+    "fb-autopsia": {
+     "legenda": "A maior construtora do Brasil quebrou e deixou 42 mil famílias sem o apartamento que já tinham pago. A causa da morte estava no caixa. Parte 1 da série Autópsia.",
+     "hashtags": "#encol #falencia #historiadobrasil #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
     }
    },
    "sugestao": {
@@ -117,7 +169,9 @@
     "motivo": "Caso histórico e atemporal: segura busca por meses e apresenta a série Autópsia. Sábado depois do Natal tende a ter gente rolando o feed com calma (ESTIMATIVA).",
     "destinos": [
      "tt-autopsia",
-     "yt-autopsia"
+     "yt-autopsia",
+     "ig-autopsia",
+     "fb-autopsia"
     ]
    }
   }
