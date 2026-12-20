@@ -1,5 +1,5 @@
 {
- "atualizado": 1797803540901,
+ "atualizado": 1797803728704,
  "pautas": [
   {
    "id": "aut-pousada",
@@ -11,7 +11,7 @@
    "hora": "19:00",
    "video": "",
    "notas": "Caso real registrado em 18/12/2026 em Entre Rios do Oeste (PR). Não citar nome da vítima.\nFontes: https://www.oesteagora.com.br/2026/12/19/golpe-em-falsa-reserva-de-pousada-gera-prejuizo-de-r-154-mil-e-emprestimo-de-r-100-mil/ · https://www.opresente.com.br/policial/morador-entre-rios-oeste-golpe-falsa-pousada-emprestimo/\nCenas (Flow): celular com conversa de reserva; tela de selfie/biometria; extrato com Pix saindo.\nUso de IA: marcar rótulo se usar cena realista do Flow.\nA vítima é um homem (O Presente: \"Morador de Entre Rios do Oeste\").",
-   "roteiro": "GANCHO (0-3s): Ele queria pagar R$ 971 numa pousada. Saiu com um empréstimo de R$ 100 mil no nome dele.\n\n(3-15s) Sexta passada, no Paraná. A vítima achou o anúncio de uma pousada num aplicativo de mensagens, fez a reserva e pagou R$ 971,10 por Pix.\n\n(15-35s) Aí veio o pedido que parecia burocracia: \"para confirmar a reserva, faça a biometria facial\". E é aqui que mora a autópsia. A biometria facial é a chave do seu banco. Quem tem o seu rosto validado consegue entrar onde você entra.\n\n(35-55s) Resultado: o celular foi bloqueado, saíram oito Pix que somaram R$ 14.451, e ainda contrataram um empréstimo de R$ 100 mil no nome da vítima.\n\n(55-75s) Os três sinais estavam lá: reserva só pelo chat, Pix direto, sem site e sem contrato, e pedido de selfie. Pousada nenhuma precisa do seu rosto. Quem precisa é o seu banco, e só dentro do app dele.\n\nFECHO: Isso foi a Autópsia do Dinheiro. Toda semana, um golpe ou uma quebra, dissecados.",
+   "roteiro": "GANCHO (0-4s) · cena 1 · texto na tela: R$ 971 → R$ 100 MIL\nEle queria pagar R$ 971 numa pousada. Saiu com um empréstimo de R$ 100 mil no nome dele.\n\nCONTEXTO (4-15s) · cena 1 + cena 2\nSexta passada, no Paraná. A vítima achou o anúncio de uma pousada num aplicativo de mensagens, fez a reserva e pagou R$ 971,10 por Pix.\n\nVIRADA (15-25s) · cena 3\nAté aí, parecia uma reserva normal. Aí veio o pedido que parecia burocracia: \"para confirmar a reserva, faça a biometria facial\".\n\nAUTÓPSIA (25-35s) · cena 3 · texto na tela: BIOMETRIA = CHAVE DO BANCO\nE é aqui que mora a autópsia. A biometria facial é a chave do seu banco. Quem tem o seu rosto validado consegue entrar onde você entra.\n\nA CONTA (35-48s) · cena 4 · textos na tela: 8 PIX = R$ 14.451 / EMPRÉSTIMO R$ 100.000\nResultado: o celular foi bloqueado, saíram oito Pix que somaram R$ 14.451, e ainda contrataram um empréstimo de R$ 100 mil no nome da vítima.\n\nSINAIS (48-62s) · cena 5 · lista na tela: 1. só chat  2. Pix sem contrato  3. pedido de selfie\nOs três sinais estavam lá: reserva só pelo chat, Pix direto, sem site e sem contrato, e pedido de selfie.\nPousada nenhuma precisa do seu rosto. Quem precisa é o seu banco, e só dentro do app dele. Se pedirem fora disso, é golpe.\n\nFECHO (62-70s) · foto de perfil + nome do canal\nIsso foi a Autópsia do Dinheiro. Toda semana, um golpe ou uma quebra, dissecados.",
    "feito": {
     "roteiro": true
    },
@@ -49,7 +49,7 @@
      "link": ""
     }
    },
-   "_ed": 1797803540901
+   "_ed": 1797803728704
   },
   {
    "id": "aut-casasbahia",
