@@ -5,7 +5,8 @@ const GRUPOS = Object.keys(P.grupos);
 let db = migrar(JSON.parse(localStorage.getItem(KEY) || 'null'));
 let metr = { perfis: {} };
 let sha = null, filtro = 'todos', semana = segundaPadrao(), mes = primeiroDoMes(new Date()), periodo = 7, feedPerfil = null, timer;
-let pagina = location.hash.slice(1) || 'visao';
+const INICIO = PID === 'canal' ? 'radar' : 'visao';
+let pagina = location.hash.slice(1) || INICIO;
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -19,7 +20,7 @@ function segundaPadrao() {
 }
 function migrar(d) {
   d ||= { atualizado: 0, pautas: [] };
-  d.tarefas ||= []; d.reunioes ||= []; d.respostas ||= []; d.linha ||= {};
+  d.tarefas ||= []; d.reunioes ||= []; d.respostas ||= []; d.linha ||= {}; d.radar ||= null;
   d.pautas.forEach(p => { p.etapa ||= p.dia ? 'producao' : 'pauta'; p.grupo ||= GRUPOS[0]; p.destinos ||= {}; p.feito ||= {}; Object.values(p.destinos).forEach(separar); });
   return d;
 }
@@ -30,7 +31,7 @@ const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julh
 const STATUS = { rascunho: 'Rascunho', aprovado: 'Aprovado', agendado: 'Agendado', aguardando: 'Aguardando confirmação', publicado: 'Publicado', falhou: 'Falhou', manual: 'Manual — pronto p/ postar' };
 const ETAPAS = { pauta: 'Pauta', producao: 'Produção', revisao: 'Revisão', aprovado: 'Aprovado', agendado: 'Agendado', publicado: 'Publicado' };
 const novoDestino = () => ({ legenda: '', hashtags: '', cta: '', capa: '', status: 'rascunho', link: '' });
-const SIGLA = { TikTok: 'TT', Instagram: 'IG', Threads: 'TH', Facebook: 'FB' };
+const SIGLA = { TikTok: 'TT', Instagram: 'IG', Threads: 'TH', Facebook: 'FB', YouTube: 'YT' };
 function sincEtapa(p) { const ds = Object.values(p.destinos); if (ds.length && ds.every(d => d.status === 'publicado')) p.etapa = 'publicado'; else if (p.etapa === 'publicado') p.etapa = 'aprovado'; }
 function redesSel(p) { return `<span class="redes">${Object.entries(p.destinos).map(([id, d]) => `<i class="${d.status === 'publicado' ? 'ok' : d.status === 'falhou' ? 'x' : ''}" title="${PERFIS[id].rede}: ${STATUS[d.status]}">${SIGLA[PERFIS[id].rede]}</i>`).join('')}</span>`; }
 const textoFinal = d => [d.legenda, d.cta, d.hashtags].filter(Boolean).join('\n\n');
@@ -142,6 +143,7 @@ const ICO = {
   revisar: 'M20 6 9 17l-5-5', fiscal: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2', feed: 'M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18',
   instagram: 'M4 20V10M10 20V4M16 20v-8M22 20H2', tiktok: 'M4 20V10M10 20V4M16 20v-8M22 20H2', reunioes: 'M2 7h14v10H2zM16 10l6-3v10l-6-3',
   whatsapp: 'M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z', ingles: 'M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20',
+  radar: 'M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 12l6-6',
   contas: 'M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1', sync: 'M21 12a9 9 0 0 1-15 6.7L3 16M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M3 21v-5h5',
 };
 const ico = k => `<svg viewBox="0 0 24 24" class="ico"><path d="${ICO[k]}"/></svg>`;
@@ -153,6 +155,7 @@ const MENU = [
   ['Próximas etapas', [['reunioes', 'Reuniões'], ['whatsapp', 'WhatsApp'], ['ingles', 'Versão em inglês']]],
   ['Contas', [['contas', 'Conectar redes'], ['sync', 'Sincronização']]],
 ];
+if (PID === 'canal') { MENU.splice(3, 1); MENU.splice(1, 0, ['Agente de conteúdo', [['radar', 'Radar da semana']]]); }
 
 // ---------- render ----------
 function desenhar() {
@@ -167,7 +170,7 @@ function desenhar() {
   };
   $('#menu').innerHTML = MENU.map(([sec, itens]) => `<div class="sec">${sec}</div>` + itens.map(([k, n]) =>
     `<a href="#${k}" class="${pagina === k ? 'on' : ''}">${ico(k)}<span>${n}</span>${badge[k] ? `<b class="badge">${badge[k]}</b>` : ''}</a>`).join('')).join('');
-  $('#conteudo').innerHTML = (PAGINAS[pagina] || PAGINAS.visao)();
+  $('#conteudo').innerHTML = (PAGINAS[pagina] || PAGINAS[INICIO])();
 }
 
 function cabeca(eyebrow, titulo, lead, extra = '') {
@@ -246,6 +249,28 @@ const PAGINAS = {
     </div>`;
   },
 
+  radar() {
+    const r = db.radar;
+    if (!r) return cabeca('Agente de conteúdo', 'Radar da semana.', 'O Claude preenche esta página toda sexta à noite.') + '<p class="vazio">Ainda sem radar. Ele aparece depois da primeira rodada do agente.</p>';
+    const copiar = (txt, rot = 'Copiar') => `<button class="btn ghost" data-acao="copiar-txt" data-txt="${esc(txt)}">${rot}</button>`;
+    const sug = db.pautas.filter(p => p.sugestao);
+    return cabeca('Agente de conteúdo', 'Radar da semana.', `${esc(r.resumo || '')} Atualizado em ${new Date(r.atualizado).toLocaleString('pt-BR')}.`, `<a class="btn" href="#planejar">Ver pautas sugeridas (${sug.length}) →</a>`) + `
+    <div class="card destaque"><h3>Como usar</h3><ol class="passos">${(r.passos || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
+    <h2>Em alta agora</h2>
+    ${(r.itens || []).map(i => `<div class="card radar-item"><div class="cardhead"><h3>${esc(i.titulo)}</h3><span class="tag">${esc(i.tipo || '')}</span></div>
+      <p class="pre">${esc(i.porque)}</p>
+      ${i.angulo ? `<p><b>Ângulo Autópsia:</b> ${esc(i.angulo)}</p>` : ''}
+      ${i.cuidado ? `<p class="alerta manual">Cuidado: ${esc(i.cuidado)}</p>` : ''}
+      <div class="row">${(i.fontes || []).map(f => `<a class="link" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nome)} ↗</a>`).join(' · ')}</div></div>`).join('')}
+    <div class="duas">
+      <div class="card"><h3>Hashtags</h3>
+        ${(r.hashtags || []).map(h => `<div class="li"><span class="cresce"><b>${esc(h.uso)}</b><br><span class="muted">${esc(h.tags)}</span></span>${copiar(h.tags)}</div>`).join('')}</div>
+      <div class="card"><h3>Horários sugeridos</h3>${(r.horarios || []).map(h => `<div class="li"><b>${esc(h.dia)}</b><span class="cresce">${esc(h.hora)}</span></div>`).join('')}
+        ${r.horariosNota ? `<p class="muted">${esc(r.horariosNota)}</p>` : ''}</div>
+    </div>
+    ${r.avisos?.length ? `<div class="card"><h3>Avisos do agente</h3>${r.avisos.map(a => `<p>${esc(a)}</p>`).join('')}</div>` : ''}`;
+  },
+
   tarefas() {
     const bloco = (titulo, lista, tipo) => `<div class="card"><h3>${titulo} <span class="muted">${lista.length}</span></h3>
       ${lista.map(t => `<div class="li tarefa ${t.feito ? 'feito' : ''}">${tipo !== 'ideia' ? `<input type="checkbox" data-tarefa="${t.id}" ${t.feito ? 'checked' : ''}>` : '•'} <span>${esc(t.txt)}</span>${t.dia ? `<span class="muted">${dataCurta(t.dia)}</span>` : ''}<button class="x" data-acao="apagar-tarefa" data-tid="${t.id}">×</button></div>`).join('') || '<p class="vazio">Nada aqui.</p>'}</div>`;
@@ -285,7 +310,7 @@ const PAGINAS = {
       <label class="cresce">${PID === 'afiliados' ? 'Vídeo' : 'Ideia de pauta'}<input name="titulo" required placeholder="${PID === 'afiliados' ? 'Ex.: POV camiseta oversized' : 'Ex.: Buckley separando contas PF e CNPJ'}"></label>
       ${PID === 'afiliados' ? '<label>Produto<input name="produto" required></label><label>Vitrine/link (opcional)<input name="vitrine" placeholder="TikTok Shop ou Shopee"></label>' : selGrupo()}
       ${selFormato()}<button class="btn">+ Adicionar pauta</button></form>
-    ${Object.entries(grupos).map(([g, ps]) => { const cor = PID === 'marcas' ? MARCAS[GRUPOS.find(k => MARCAS[k].nome === g)].cor : MARCAS.wear.cor; return `
+    ${Object.entries(grupos).map(([g, ps]) => { const cor = PID === 'marcas' ? MARCAS[GRUPOS.find(k => MARCAS[k].nome === g)].cor : MARCAS[GRUPOS[0]].cor; return `
       <details class="acordeao" open><summary style="background:${cor}">${esc(g)} <span class="cont">${ps.length}</span></summary>
       ${ps.map(p => `<div class="li pauta"><span class="cresce">${esc(p.titulo)}${p.vitrine ? ' <span class="tag">vitrine</span>' : ''}${p.notas ? `<br><span class="muted">${esc(p.notas)}</span>` : ''}</span>
         <span class="muted">${esc(p.formato || '')}</span><span class="muted">${dataCurta(p.dia)}</span>
@@ -495,7 +520,7 @@ function abrir(id) {
 
 // ---------- eventos ----------
 const achar = id => db.pautas.find(p => p.id === id);
-window.addEventListener('hashchange', () => { pagina = location.hash.slice(1) || 'visao'; desenhar(); scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { pagina = location.hash.slice(1) || INICIO; desenhar(); scrollTo(0, 0); });
 $('#modal').addEventListener('close', () => desenhar());
 
 document.addEventListener('submit', e => {
@@ -540,6 +565,7 @@ document.addEventListener('click', e => {
     case 'copiar': { const d = p.destinos[ds.d]; navigator.clipboard.writeText(textoFinal(d)); b.textContent = 'Copiado!'; return; }
     case 'apagar-tarefa': db.tarefas = db.tarefas.filter(t => t.id !== ds.tid); return salvar();
     case 'passos': { const r = db.reunioes.find(r => r.id === ds.rid); (r.passos || '').split('\n').filter(Boolean).forEach(txt => db.tarefas.push({ id: uid(), txt: `${r.cliente}: ${txt}`, tipo: 'tarefa', feito: false })); location.hash = 'tarefas'; return salvar(); }
+    case 'copiar-txt': navigator.clipboard.writeText(ds.txt); b.textContent = 'Copiado!'; return;
     case 'copiar-resp': navigator.clipboard.writeText(db.respostas.find(r => r.id === ds.rid).texto); b.textContent = 'Copiado!'; return;
     case 'apagar-resp': db.respostas = db.respostas.filter(r => r.id !== ds.rid); return salvar();
     case 'token': { const t = $('#token').value.trim(); if (t && !t.startsWith('••')) localStorage.setItem('rs-token', t); if (!t) localStorage.removeItem('rs-token'); return baixar(); }

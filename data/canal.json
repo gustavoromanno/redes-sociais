@@ -1,0 +1,292 @@
+{
+ "atualizado": 1797799942844,
+ "pautas": [
+  {
+   "id": "aut-pousada",
+   "grupo": "autopsia",
+   "titulo": "O golpe da pousada que virou empréstimo de R$ 100 mil",
+   "formato": "Vídeo TikTok",
+   "etapa": "pauta",
+   "dia": "",
+   "hora": "",
+   "video": "",
+   "notas": "Caso real registrado em 18/12/2026 em Entre Rios do Oeste (PR). Não citar nome da vítima.\nFontes: https://www.oesteagora.com.br/2026/12/19/golpe-em-falsa-reserva-de-pousada-gera-prejuizo-de-r-154-mil-e-emprestimo-de-r-100-mil/ · https://www.opresente.com.br/policial/morador-entre-rios-oeste-golpe-falsa-pousada-emprestimo/\nCenas (Flow): celular com conversa de reserva; tela de selfie/biometria; extrato com Pix saindo.\nUso de IA: marcar rótulo se usar cena realista do Flow.",
+   "roteiro": "GANCHO (0-3s): Ela queria pagar R$ 971 numa pousada. Saiu com um empréstimo de R$ 100 mil no nome dela.\n\n(3-15s) Sexta passada, no Paraná. A vítima achou o anúncio de uma pousada num aplicativo de mensagens, fez a reserva e pagou R$ 971,10 por Pix.\n\n(15-35s) Aí veio o pedido que parecia burocracia: \"para confirmar a reserva, faça a biometria facial\". E é aqui que mora a autópsia. A biometria facial é a chave do seu banco. Quem tem o seu rosto validado consegue entrar onde você entra.\n\n(35-55s) Resultado: o celular foi bloqueado, saíram oito Pix que somaram R$ 14.451, e ainda contrataram um empréstimo de R$ 100 mil no nome da vítima.\n\n(55-75s) Os três sinais estavam lá: reserva só pelo chat, Pix pra conta que não é da empresa, e pedido de selfie. Pousada nenhuma precisa do seu rosto. Quem precisa é o seu banco, e só dentro do app dele.\n\nFECHO: Isso foi a Autópsia do Dinheiro. Toda semana, um golpe ou uma quebra, dissecados.",
+   "feito": {},
+   "destinos": {
+    "tt-autopsia": {
+     "legenda": "Pagou R$ 971 numa pousada e saiu com um empréstimo de R$ 100 mil no nome. A peça que faltava era a biometria facial. Salva e manda pra quem vai viajar nas férias.",
+     "hashtags": "#golpe #golpedopix #ferias #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
+    },
+    "yt-autopsia": {
+     "legenda": "O golpe da pousada falsa: de R$ 971 a R$ 100 mil | Autópsia do Dinheiro",
+     "hashtags": "#golpe #shorts #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
+    }
+   },
+   "sugestao": {
+    "dia": "2026-12-22",
+    "hora": "19:00",
+    "motivo": "Golpe da semana, em plena temporada de férias e reservas de verão. Caso registrado há poucos dias e fácil de explicar em 60 a 75 segundos.",
+    "destinos": [
+     "tt-autopsia",
+     "yt-autopsia"
+    ]
+   }
+  },
+  {
+   "id": "aut-casasbahia",
+   "grupo": "autopsia",
+   "titulo": "Casas Bahia tem até 24/12 para explicar como paga R$ 17 bi",
+   "formato": "Vídeo TikTok",
+   "etapa": "pauta",
+   "dia": "",
+   "hora": "",
+   "video": "",
+   "notas": "ATENÇÃO: conferir na manhã do post se o plano já foi entregue. Se já foi, trocar o gancho para \"o que tem no plano\".\nNão é falência: é recuperação judicial. Não dizer que a empresa quebrou.\nO valor da dívida varia entre fontes (R$ 15,5 bi a R$ 17,3 bi). Usar R$ 17,3 bi (informado no pedido) e dizer \"cerca de\".\nFontes: https://investidor10.com.br/noticias/casas-bahia-bhia3-avalia-converter-dividas-em-acoes-para-avancar-em-recuperacao-124493/ · https://brapi.dev/news/casas-bahia-atrasa-rescisoes-de-5-062-demitidos-e-tem-ate-24-b178622e · https://www.correio24horas.com.br/brasil/justica-autoriza-recuperacao-judicial-da-casas-bahia-veja-o-que-muda-1026",
+   "roteiro": "GANCHO (0-3s): A Casas Bahia tem até 24 de dezembro pra mostrar à Justiça como vai pagar cerca de R$ 17 bilhões.\n\n(3-15s) Em agosto, o grupo pediu recuperação judicial. No mesmo mês, fechou 302 lojas e demitiu mais de 5 mil pessoas.\n\n(15-40s) Recuperação judicial não é falência. É a UTI das empresas: a Justiça segura as cobranças por um tempo e a empresa tem que apresentar um plano dizendo quanto vai pagar, em quanto tempo e com que desconto. Esse plano vai pra uma assembleia de quase 25 mil credores, e são eles que votam.\n\n(40-60s) Uma das ideias na mesa é trocar dívida por ações: o credor deixa de receber dinheiro e vira sócio. Só a Whirlpool, dona da Brastemp e da Consul, tem cerca de R$ 800 milhões pra receber.\n\n(60-75s) Se os credores aprovarem, a empresa ganha tempo. Se rejeitarem, a recuperação pode virar falência. Por enquanto, o paciente está vivo. A gente volta quando sair o plano.\n\nFECHO: Autópsia do Dinheiro. Segue pra ver o próximo laudo.",
+   "feito": {},
+   "destinos": {
+    "tt-autopsia": {
+     "legenda": "Recuperação judicial não é falência, mas é a UTI. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
+     "hashtags": "#casasbahia #recuperacaojudicial #empresas #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
+    },
+    "yt-autopsia": {
+     "legenda": "Casas Bahia: o prazo de 24/12 explicado em 1 minuto | Autópsia do Dinheiro",
+     "hashtags": "#casasbahia #shorts #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
+    }
+   },
+   "sugestao": {
+    "dia": "2026-12-23",
+    "hora": "12:30",
+    "motivo": "Assunto com data marcada (24/12) e muita busca. Tem que sair antes do prazo; depois vira outro vídeo.",
+    "destinos": [
+     "tt-autopsia",
+     "yt-autopsia"
+    ]
+   }
+  },
+  {
+   "id": "aut-encol",
+   "grupo": "autopsia",
+   "titulo": "Encol: 42 mil famílias pagaram por um apartamento que nunca existiu",
+   "formato": "Vídeo TikTok",
+   "etapa": "pauta",
+   "dia": "",
+   "hora": "",
+   "video": "",
+   "notas": "Primeira autópsia histórica da série (conteúdo atemporal, bom para busca).\nNúmero de obras inacabadas varia entre fontes (710 ou 754): usar \"mais de 700\".\nNão acusar pessoas pelo nome; falar da empresa e do mecanismo.\nFontes: https://portas.com.br/mercado-imobiliario/encol-patriani-protecao-comprador-imovel-planta/ · https://istoedinheiro.com.br/a-encol-foi-sequestrada-2 · https://www.rotajuridica.com.br/massa-falida-deve-pagar-novo-rateio-de-ate-r-8-mil-por-credor-trabalhista-da-encol/\nCenas (Flow): prédio inacabado de concreto, anos 90; família com carnê de pagamento; carimbo FALÊNCIA.",
+   "roteiro": "GANCHO (0-3s): Em 1999, 42 mil famílias descobriram que tinham pago por um apartamento que nunca ia existir.\n\n(3-15s) A Encol nasceu em Goiânia em 1961 e virou a maior construtora do Brasil. Vendia na planta, com parcela que cabia no bolso de classe média.\n\n(15-35s) Causa da morte: o dinheiro que você pagava pela sua obra não ficava separado. Entrava no caixa geral da empresa. Enquanto as vendas cresciam, a conta fechava. Quando pararam de crescer, não fechou mais.\n\n(35-55s) Em dezembro de 1997, a Encol pediu concordata. Em março de 1999, a falência foi decretada. Ficaram mais de 700 prédios inacabados pelo país, 23 mil funcionários sem emprego e 42 mil compradores sem imóvel e sem o dinheiro de volta.\n\n(55-75s) O que mudou: em 2004, uma lei criou o patrimônio de afetação, que separa o dinheiro de cada obra do resto da empresa. E o detalhe mais pesado: quase 30 anos depois, ex-funcionários ainda estão recebendo a conta em rateios.\n\nFECHO: Autópsia do Dinheiro. Toda semana, uma quebra dissecada.",
+   "feito": {},
+   "destinos": {
+    "tt-autopsia": {
+     "legenda": "A maior construtora do Brasil quebrou e deixou 42 mil famílias sem o apartamento que já tinham pago. A causa da morte estava no caixa. Parte 1 da série Autópsia.",
+     "hashtags": "#encol #falencia #historiadobrasil #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
+    },
+    "yt-autopsia": {
+     "legenda": "Encol: a falência que deixou 42 mil famílias sem casa | Autópsia do Dinheiro",
+     "hashtags": "#encol #shorts #autopsiadodinheiro",
+     "cta": "",
+     "capa": "",
+     "status": "rascunho",
+     "link": ""
+    }
+   },
+   "sugestao": {
+    "dia": "2026-12-26",
+    "hora": "11:00",
+    "motivo": "Caso histórico e atemporal: segura busca por meses e apresenta a série Autópsia. Sábado depois do Natal tende a ter gente rolando o feed com calma (ESTIMATIVA).",
+    "destinos": [
+     "tt-autopsia",
+     "yt-autopsia"
+    ]
+   }
+  }
+ ],
+ "tarefas": [
+  {
+   "id": "t0",
+   "txt": "Criar a conta do TikTok @autopsiadodinheiro por e-mail (Adicionar conta > Cadastrar-se > aba E-mail)",
+   "tipo": "tarefa",
+   "dia": "2026-12-21",
+   "feito": false
+  },
+  {
+   "id": "t1",
+   "txt": "Montar o perfil: nome, bio, foto e conta pessoal (não comercial)",
+   "tipo": "tarefa",
+   "dia": "2026-12-21",
+   "feito": false
+  },
+  {
+   "id": "t2",
+   "txt": "Criar o canal no YouTube como Conta de Marca e confirmar o telefone no Studio",
+   "tipo": "tarefa",
+   "dia": "2026-12-22",
+   "feito": false
+  },
+  {
+   "id": "t3",
+   "txt": "Configurar a voz da narração no ElevenLabs (de preferência a sua voz clonada)",
+   "tipo": "tarefa",
+   "dia": "2026-12-22",
+   "feito": false
+  }
+ ],
+ "reunioes": [],
+ "respostas": [],
+ "linha": {
+  "tt-autopsia": "Histórias reais de golpes, falências e bolhas do Brasil, contadas como laudo: causa da morte, sinais ignorados, a conta e quem pagou. Tom: sério, direto, sem sensacionalismo. Nunca dar dica de investimento. Nunca acusar pessoa sem condenação; usar \"investigado\" e \"suspeito\". Todo número com fonte."
+ },
+ "radar": {
+  "atualizado": 1797799942844,
+  "resumo": "Semana de 21 a 27/12: prazo da Casas Bahia, recorde de empresas em recuperação e golpes de férias.",
+  "passos": [
+   "Abra Sexta · Planejar semana e aceite as pautas sugeridas que quiser.",
+   "Abra cada pauta: o roteiro, a legenda e as hashtags já estão prontos.",
+   "Gere a narração no ElevenLabs, as cenas no Flow e edite o vídeo vertical (60 a 90 segundos).",
+   "Poste no TikTok e no YouTube Shorts. Use o botão Copiar para levar a legenda com as hashtags.",
+   "Marque Já postei na pauta. Se usou cena realista do Flow, ative o rótulo de conteúdo de IA."
+  ],
+  "itens": [
+   {
+    "tipo": "Empresa na UTI",
+    "titulo": "Casas Bahia: prazo do plano de recuperação termina em 24/12",
+    "porque": "O grupo pediu recuperação judicial em agosto e precisa entregar o plano à Justiça até 24/12. Estuda converter dívida em ações e ainda não fechou os termos.",
+    "angulo": "Explicar o que é recuperação judicial com o caso mais conhecido do momento (pauta pronta para quarta).",
+    "cuidado": "Não é falência. Os números da dívida variam entre fontes.",
+    "fontes": [
+     {
+      "nome": "Investidor10",
+      "url": "https://investidor10.com.br/noticias/casas-bahia-bhia3-avalia-converter-dividas-em-acoes-para-avancar-em-recuperacao-124493/"
+     },
+     {
+      "nome": "brapi (CVM)",
+      "url": "https://brapi.dev/news/plano-de-recuperacao-da-casas-bahia-segue-aberto-e-sera-apresentado-ate-289c784e"
+     }
+    ]
+   },
+   {
+    "tipo": "Dado da semana",
+    "titulo": "Recorde: 15,3 mil empresas em recuperação judicial ou falência",
+    "porque": "Levantamento da PreservaCred divulgado em 18/12: o Brasil fecha 2026 com cerca de 15,3 mil empresas nessa situação e mais de R$ 250 bilhões em dívidas. Em média, um pedido a cada três horas.",
+    "angulo": "Vídeo de retrospectiva: \"2026, o ano em que o Brasil quebrou mais\", com 3 casos do ano.",
+    "cuidado": "Tema puxado para a política por alguns sites. Ficar nos números, sem culpar governo ou partido.",
+    "fontes": [
+     {
+      "nome": "Folha Vitória",
+      "url": "https://www.folhavitoria.com.br/economia/brasil-fecha-o-ano-com-recorde-de-153-mil-empresas-em-recuperacao-e-falencia-e-r-250-bi-em-dividas/"
+     },
+     {
+      "nome": "SP Diário",
+      "url": "https://spdiario.com.br/noticias/economia/brasil-chega-a-153-mil-empresas-em-recuperacao-judicial-ou-falencia.html"
+     }
+    ]
+   },
+   {
+    "tipo": "Golpe da semana",
+    "titulo": "Falsa reserva de pousada termina em empréstimo de R$ 100 mil",
+    "porque": "Caso registrado em 18/12 no Paraná: Pix de R$ 971,10, pedido de biometria facial, oito transferências somando R$ 14.451 e empréstimo de R$ 100 mil no nome da vítima. Temporada de férias aumenta esse tipo de golpe.",
+    "angulo": "Mostrar o passo a passo do golpe e onde está a peça-chave (a biometria). Pauta pronta para terça.",
+    "cuidado": "Não identificar a vítima.",
+    "fontes": [
+     {
+      "nome": "Oeste Agora",
+      "url": "https://www.oesteagora.com.br/2026/12/19/golpe-em-falsa-reserva-de-pousada-gera-prejuizo-de-r-154-mil-e-emprestimo-de-r-100-mil/"
+     },
+     {
+      "nome": "O Presente",
+      "url": "https://www.opresente.com.br/policial/morador-entre-rios-oeste-golpe-falsa-pousada-emprestimo/"
+     }
+    ]
+   },
+   {
+    "tipo": "Investigação",
+    "titulo": "Operação Springfield: rede suspeita de movimentar R$ 261 milhões de golpes",
+    "porque": "Polícia Civil de SP cumpriu mandados em 16/12 contra rede suspeita de lavar dinheiro de golpes do falso advogado e do falso gerente bancário.",
+    "angulo": "\"Para onde vai o dinheiro do golpe\": como as contas de passagem funcionam.",
+    "cuidado": "Investigação em andamento: usar \"suspeitos\" e \"investigados\", sem nomes.",
+    "fontes": [
+     {
+      "nome": "Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4374870/rede-de-golpes-digitais-e-descoberta-no-grande-abc"
+     },
+     {
+      "nome": "Seu Crédito Digital",
+      "url": "https://seucreditodigital.com.br/operacao-springfield-golpes-eletronicos"
+     }
+    ]
+   },
+   {
+    "tipo": "Grande caso",
+    "titulo": "Banco Master: um ano depois da liquidação",
+    "porque": "Liquidado pelo Banco Central em 18/11/2025. Reportagens de novembro falam em rombo de R$ 76 bilhões e 11 instituições ligadas ao grupo liquidadas em 2026.",
+    "angulo": "Só a mecânica: como um banco pagava até 140% do CDI usando a garantia do FGC como propaganda.",
+    "cuidado": "Caso saturado, político e com processos em andamento. Evitar nomes de políticos e afirmações de culpa. Deixar para quando o canal tiver mais vídeos.",
+    "fontes": [
+     {
+      "nome": "BP Money",
+      "url": "https://bpmoney.com.br/economia/fraude-banco-master-prejuizo-76-bilhoes-um-ano/"
+     },
+     {
+      "nome": "Diário do Comércio",
+      "url": "https://diariodocomercio.com.br/legislacao/liquidacao-entenda-banco-master/"
+     }
+    ]
+   }
+  ],
+  "hashtags": [
+   {
+    "uso": "Golpes",
+    "tags": "#golpe #golpedopix #fraude #autopsiadodinheiro"
+   },
+   {
+    "uso": "Empresas e falências",
+    "tags": "#falencia #recuperacaojudicial #empresas #autopsiadodinheiro"
+   },
+   {
+    "uso": "Casos históricos",
+    "tags": "#historiadobrasil #anos90 #falencia #autopsiadodinheiro"
+   }
+  ],
+  "horarios": [
+   {
+    "dia": "Seg a sex",
+    "hora": "12h às 13h ou 19h às 21h"
+   },
+   {
+    "dia": "Sábado",
+    "hora": "10h às 12h"
+   },
+   {
+    "dia": "Domingo",
+    "hora": "18h às 20h"
+   }
+  ],
+  "horariosNota": "ESTIMATIVA para conta nova. Depois de 2 ou 3 semanas, o TikTok Studio mostra quando os seus seguidores estão ativos, e o agente passa a usar esses números.",
+  "avisos": [
+   "A conta @autopsiadodinheiro ainda precisa ser criada. As pautas de terça e quarta só saem se a conta existir até lá.",
+   "24 e 25/12 têm audiência imprevisível, por isso nenhuma pauta foi marcada nesses dias.",
+   "Hashtags: o agente não enxerga o volume interno do TikTok. Antes de postar, digite a hashtag na busca do app e veja se tem vídeos recentes."
+  ]
+ }
+}
