@@ -12,7 +12,12 @@
   * { box-sizing: border-box; }
   body { margin: 0; font-family: 'Jost', system-ui, sans-serif; background: var(--creme); color: var(--tinta); line-height: 1.5; }
   .topo { background: linear-gradient(160deg, #F97316 0%, #EA580C 55%, #C2410C 100%); color: #fff; padding: 48px 20px 72px; text-align: center; }
-  .avatar { width: 88px; height: 88px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 48px; margin: 0 auto 14px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+  .avatar { width: 104px; height: 104px; border-radius: 50%; border: 4px solid #fff; object-fit: cover; display: block; margin: 0 auto 8px; box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+  .nome { font-size: 20px; font-weight: 600; margin: 0 0 14px !important; opacity: 1 !important; }
+  .cab { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 12px; }
+  .capa { width: 96px; height: 96px; flex: none; border-radius: 14px; object-fit: cover; background: linear-gradient(145deg, #FDBA74, #EA580C); display: grid; place-items: center; font-size: 44px; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+  .cab h2 { font-size: 20px; }
+  .rodape-card .botao { flex: 1 1 auto; text-align: center; }
   .topo h1 { font-size: clamp(28px, 6vw, 42px); line-height: 1.1; margin: 0 0 10px; font-weight: 800; letter-spacing: -0.5px; }
   .topo p { margin: 0 auto; max-width: 520px; font-size: 18px; opacity: .95; }
   main { max-width: 640px; margin: -44px auto 0; padding: 0 16px 40px; }
@@ -38,7 +43,8 @@
 </head>
 <body>
   <header class="topo">
-    <div class="avatar" aria-hidden="true">🍊</div>
+    <img class="avatar" src="midia/cursos/boquenilce.jpg" alt="Boquenilce" width="104" height="104">
+    <p class="nome">boquenilce</p>
     <h1>Crie novelinhas de fruta com IA</h1>
     <p>Quatro cursos para fazer vídeos de fruta com inteligência artificial para TikTok, Reels e Shorts. Cada botão abre o pagamento seguro da Kiwify.</p>
   </header>
@@ -46,8 +52,8 @@
   <main>
     <article class="card destaque" id="novelinha-de-fruta">
       <span class="selo">Comece por aqui</span>
-      <h2>Novelinha de Fruta com IA</h2>
-      <p class="autor">O método oficial do @deupavio</p>
+      <div class="cab"><div class="capa" aria-hidden="true">🍊</div><div><h2>Novelinha de Fruta com IA</h2>
+      <p class="autor">O método oficial do @deupavio</p></div></div>
       <p>Para quem está começando em IA e quer criar novelinhas 3D de fruta sem mostrar o rosto, no celular ou no computador.</p>
       <ul>
         <li>E-book ilustrado de 128 páginas, com 36 prompts para copiar</li>
@@ -63,8 +69,8 @@
     </article>
 
     <article class="card" id="frutas-falantes">
-      <h2>Frutas Falantes IA</h2>
-      <p class="autor">Por Edmundo Lima de Oliveira</p>
+      <div class="cab"><div class="capa" aria-hidden="true">🍓</div><div><h2>Frutas Falantes IA</h2>
+      <p class="autor">Por Edmundo Lima de Oliveira</p></div></div>
       <p>Para fazer vídeos de frutas que falam, criados com inteligência artificial.</p>
       <div class="rodape-card">
         <span class="preco">Veja o preço no pagamento</span>
@@ -73,8 +79,8 @@
     </article>
 
     <article class="card" id="estudio-de-novelas">
-      <h2>Método IA – Estúdio de Novelas</h2>
-      <p class="autor">Por Layane Nunes de Lima Noronha</p>
+      <div class="cab"><img class="capa" src="midia/cursos/estudio-de-novelas.jpg" alt="" width="96" height="96"><div><h2>Método IA – Estúdio de Novelas</h2>
+      <p class="autor">Por Layane Nunes de Lima Noronha</p></div></div>
       <p>Para montar as suas próprias novelinhas com inteligência artificial.</p>
       <div class="rodape-card">
         <span class="preco">Veja o preço no pagamento</span>
@@ -84,8 +90,8 @@
     </article>
 
     <article class="card" id="viral-agent-pro">
-      <h2>Viral Agent PRO</h2>
-      <p class="autor">Para afiliados de Shopee e TikTok Shop</p>
+      <div class="cab"><img class="capa" src="midia/cursos/viral-agent-pro.jpg" alt="" width="96" height="96"><div><h2>Viral Agent PRO</h2>
+      <p class="autor">Para afiliados de Shopee e TikTok Shop</p></div></div>
       <p>Para criar os criativos dos seus produtos de afiliado com IA: imagem, vídeo, gancho e chamada prontos.</p>
       <ul>
         <li>Biblioteca de 2.100 prompts (1.100 de imagem e 1.000 de vídeo)</li>
