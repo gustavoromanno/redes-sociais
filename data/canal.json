@@ -1,5 +1,5 @@
 {
- "atualizado": 1797855927406,
+ "atualizado": 1797879804210,
  "pautas": [
   {
    "id": "boq-01",
@@ -69,7 +69,7 @@
    "dia": "2026-12-21",
    "hora": "13:00",
    "video": "https://static.metricool.com/video/7260856/202612/db3882e23b72484d.mp4",
-   "notas": "Agendado no Metricool (post 477777151).",
+   "notas": "Post 478464907 no Metricool: saiu no TikTok (@boquenilce.ofcia) e no YouTube. Instagram falhou: a conexão com o Instagram caiu (senha trocada ou sessão encerrada pelo Facebook). Facebook e Threads ficam com o Gustavo.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -81,15 +81,15 @@
      "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
-     "link": ""
+     "status": "publicado",
+     "link": "https://www.tiktok.com/@boquenilce.ofcia/video/7721789831575031061"
     },
     "ig-boquenilce": {
      "legenda": "Ela trocou a rua de pedra pelas dunas e lagoas 🍊\nQual look combinou mais com ela: o verde da cidade ou o branco das dunas?",
      "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "falhou",
      "link": ""
     },
     "fb-boquenilce": {
@@ -97,7 +97,7 @@
      "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -105,30 +105,30 @@
      "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
-     "link": ""
+     "status": "publicado",
+     "link": "https://www.youtube.com/shorts/KG06_ktpPyE"
     },
     "th-boquenilce": {
      "legenda": "Ela trocou a rua de pedra pelas dunas e lagoas 🍊\nQual look combinou mais com ela: o verde da cidade ou o branco das dunas?",
      "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-03",
    "grupo": "boquenilce",
    "titulo": "Teve fila, mala arrumada e mãe decidida na rua",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-21",
    "hora": "17:00",
    "video": "https://static.metricool.com/video/7260856/202612/230e2b9504954ddc.mp4",
-   "notas": "Agendado no Metricool (post 477778704).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -140,7 +140,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -148,7 +148,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -156,7 +156,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -164,7 +164,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -172,22 +172,22 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-04",
    "grupo": "boquenilce",
    "titulo": "Boquenilce no celular… e a mãe já ficou de olho",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-21",
    "hora": "21:00",
    "video": "https://static.metricool.com/video/7260856/202612/f915cfe1cc2f4573.mp4",
-   "notas": "Agendado no Metricool (post 477779757).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -199,7 +199,7 @@
      "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -207,7 +207,7 @@
      "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -215,7 +215,7 @@
      "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -223,7 +223,7 @@
      "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -231,22 +231,22 @@
      "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-05",
    "grupo": "boquenilce",
    "titulo": "Modo férias ativado: rede, coco e pôr do sol",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-22",
    "hora": "08:00",
    "video": "https://static.metricool.com/video/7260856/202612/83ace60374d8454c.mp4",
-   "notas": "Agendado no Metricool (post 477780656).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -258,7 +258,7 @@
      "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -266,7 +266,7 @@
      "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -274,7 +274,7 @@
      "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -282,7 +282,7 @@
      "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -290,22 +290,22 @@
      "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-06",
    "grupo": "boquenilce",
    "titulo": "A visita de blazer rosa chegou… e já chegou mandando",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-22",
    "hora": "13:00",
    "video": "https://static.metricool.com/video/7260856/202612/5b9b6a2bbd404dbc.mp4",
-   "notas": "Agendado no Metricool (post 477781694).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -317,7 +317,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -325,7 +325,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -333,7 +333,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -341,7 +341,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -349,22 +349,22 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-07",
    "grupo": "boquenilce",
    "titulo": "A noite foi longa demais pra Boquenilce",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-22",
    "hora": "17:00",
    "video": "https://static.metricool.com/video/7260856/202612/6e49696debc04098.mp4",
-   "notas": "Agendado no Metricool (post 477782934). No Facebook vai como vídeo comum (passa de 90s).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -376,7 +376,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -384,7 +384,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -392,7 +392,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -400,7 +400,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -408,22 +408,22 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-08",
    "grupo": "boquenilce",
    "titulo": "Escorregou no mercado e foi parar na delegacia",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-22",
    "hora": "21:00",
    "video": "https://static.metricool.com/video/7260856/202612/fbd58270742b4a5a.mp4",
-   "notas": "Agendado no Metricool (post 477784004).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -435,7 +435,7 @@
      "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -443,7 +443,7 @@
      "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -451,7 +451,7 @@
      "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -459,7 +459,7 @@
      "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -467,22 +467,22 @@
      "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-09",
    "grupo": "boquenilce",
    "titulo": "Acordou destruída, mas saiu dançando",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-23",
    "hora": "08:00",
    "video": "https://static.metricool.com/video/7260856/202612/e8f9def681074343.mp4",
-   "notas": "Agendado no Metricool (post 477784983).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -494,7 +494,7 @@
      "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -502,7 +502,7 @@
      "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -510,7 +510,7 @@
      "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -518,7 +518,7 @@
      "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -526,22 +526,22 @@
      "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-10",
    "grupo": "boquenilce",
    "titulo": "Começou suja de lama e terminou provando kiwi",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-23",
    "hora": "13:00",
    "video": "https://static.metricool.com/video/7260856/202612/fcb7a235cf1b4d5e.mp4",
-   "notas": "Agendado no Metricool (post 477786282). No Facebook vai como vídeo comum (passa de 90s).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -553,7 +553,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -561,7 +561,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -569,7 +569,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -577,7 +577,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -585,22 +585,22 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-11",
    "grupo": "boquenilce",
    "titulo": "Ela leu o papel, comemorou… e a mãe perdeu a paciência",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-23",
    "hora": "17:00",
    "video": "https://static.metricool.com/video/7260856/202612/366b6f11a1804aed.mp4",
-   "notas": "Agendado no Metricool (post 477787224).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -612,7 +612,7 @@
      "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -620,7 +620,7 @@
      "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -628,7 +628,7 @@
      "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -636,7 +636,7 @@
      "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -644,22 +644,22 @@
      "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-12",
    "grupo": "boquenilce",
    "titulo": "Se arrumou, saiu e terminou dançando na festa",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-23",
    "hora": "21:00",
    "video": "https://static.metricool.com/video/7260856/202612/746826bb53a04b56.mp4",
-   "notas": "Agendado no Metricool (post 477788065).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -671,7 +671,7 @@
      "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -679,7 +679,7 @@
      "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -687,7 +687,7 @@
      "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -695,7 +695,7 @@
      "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -703,22 +703,22 @@
      "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-13",
    "grupo": "boquenilce",
    "titulo": "Jantar chique com um limão de óculos escuros",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-24",
    "hora": "08:00",
    "video": "https://static.metricool.com/video/7260856/202612/95135b1ed1514db7.mp4",
-   "notas": "Agendado no Metricool (post 477788986). No Facebook vai como vídeo comum (passa de 90s).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -730,7 +730,7 @@
      "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -738,7 +738,7 @@
      "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -746,7 +746,7 @@
      "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -754,7 +754,7 @@
      "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -762,22 +762,22 @@
      "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-14",
    "grupo": "boquenilce",
    "titulo": "Entrou na academia achando que era só tirar foto",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-24",
    "hora": "13:00",
    "video": "https://static.metricool.com/video/7260856/202612/54dd0e80c0fa4c5c.mp4",
-   "notas": "Agendado no Metricool (post 477790031).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -789,7 +789,7 @@
      "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -797,7 +797,7 @@
      "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -805,7 +805,7 @@
      "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -813,7 +813,7 @@
      "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -821,22 +821,22 @@
      "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-15",
    "grupo": "boquenilce",
    "titulo": "Vestido rosa, laço no cabelo e pista de dança",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-24",
    "hora": "17:00",
    "video": "https://static.metricool.com/video/7260856/202612/7b034a76a3a3477c.mp4",
-   "notas": "Agendado no Metricool (post 477791109).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -848,7 +848,7 @@
      "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -856,7 +856,7 @@
      "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -864,7 +864,7 @@
      "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -872,7 +872,7 @@
      "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -880,22 +880,22 @@
      "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-16",
    "grupo": "boquenilce",
    "titulo": "O rato apareceu bem na hora de montar a árvore de Natal",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-24",
    "hora": "21:00",
    "video": "https://static.metricool.com/video/7260856/202612/ea97798289bc4aba.mp4",
-   "notas": "Agendado no Metricool (post 477792064).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -907,7 +907,7 @@
      "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -915,7 +915,7 @@
      "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -923,7 +923,7 @@
      "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -931,7 +931,7 @@
      "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -939,22 +939,22 @@
      "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-17",
    "grupo": "boquenilce",
    "titulo": "Ela viu algo no celular e o clima pesou",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-25",
    "hora": "08:00",
    "video": "https://static.metricool.com/video/7260856/202612/60d5bf72be0b4812.mp4",
-   "notas": "Agendado no Metricool (post 477792988).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -966,7 +966,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -974,7 +974,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -982,7 +982,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -990,7 +990,7 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -998,22 +998,22 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-18",
    "grupo": "boquenilce",
    "titulo": "Levou o rapaz pra mesa da mãe… e a conversa esquentou",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-25",
    "hora": "13:00",
    "video": "https://static.metricool.com/video/7260856/202612/dddcfb05ef1044af.mp4",
-   "notas": "Agendado no Metricool (post 477793992).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -1025,7 +1025,7 @@
      "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -1033,7 +1033,7 @@
      "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -1041,7 +1041,7 @@
      "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -1049,7 +1049,7 @@
      "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -1057,22 +1057,22 @@
      "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-19",
    "grupo": "boquenilce",
    "titulo": "Confusão bem na porta da igreja",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-25",
    "hora": "17:00",
    "video": "https://static.metricool.com/video/7260856/202612/3f196031aca04629.mp4",
-   "notas": "Agendado no Metricool (post 477794929).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -1084,7 +1084,7 @@
      "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -1092,7 +1092,7 @@
      "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -1100,7 +1100,7 @@
      "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -1108,7 +1108,7 @@
      "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -1116,22 +1116,22 @@
      "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-20",
    "grupo": "boquenilce",
    "titulo": "A mãe se arrumando e a festa já começou",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-25",
    "hora": "21:00",
    "video": "https://static.metricool.com/video/7260856/202612/d55f8e3bb08043ec.mp4",
-   "notas": "Agendado no Metricool (post 477795834).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -1143,7 +1143,7 @@
      "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -1151,7 +1151,7 @@
      "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -1159,7 +1159,7 @@
      "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -1167,7 +1167,7 @@
      "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -1175,22 +1175,22 @@
      "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-21",
    "grupo": "boquenilce",
    "titulo": "Dancinha rápida no meio da rua",
    "formato": "Reels",
-   "etapa": "agendado",
+   "etapa": "aprovado",
    "dia": "2026-12-26",
    "hora": "08:00",
    "video": "https://static.metricool.com/video/7260856/202612/e3293ed5af4444d3.mp4",
-   "notas": "Agendado no Metricool (post 477796957). No Facebook vai como vídeo comum (passa de 90s).",
+   "notas": "Não está mais agendado no Metricool (conferido em 21/12 às 16h). TikTok sai pelo Metricool; Instagram, Facebook e Threads pelo Business Suite; YouTube pelo YouTube Studio.",
    "roteiro": "",
    "feito": {
     "roteiro": true,
@@ -1202,7 +1202,7 @@
      "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "aprovado",
      "link": ""
     },
     "ig-boquenilce": {
@@ -1210,7 +1210,7 @@
      "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "fb-boquenilce": {
@@ -1218,7 +1218,7 @@
      "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "yt-boquenilce": {
@@ -1226,7 +1226,7 @@
      "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     },
     "th-boquenilce": {
@@ -1234,11 +1234,11 @@
      "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "agendado",
+     "status": "manual",
      "link": ""
     }
    },
-   "_ed": 1797855655421
+   "_ed": 1797879804210
   },
   {
    "id": "boq-sug-2016",
@@ -1329,7 +1329,7 @@
   "tt-boquenilce": "Novela de humor da Boquenilce: a limoeira do interior, a mãe, as visitas e as confusões do dia a dia. Vídeos curtos com pergunta no fim para puxar comentário."
  },
  "radar": {
-  "atualizado": 1797855927406,
+  "atualizado": 1797879804210,
   "resumo": "Semana de 21 a 27/12: Natal, retrospectiva do TikTok 2026 e a fila acabando em 26/12.",
   "passos": [
    "Leia o que está em alta e os seus números logo abaixo.",
@@ -1342,7 +1342,7 @@
    {
     "tipo": "Seus números",
     "titulo": "Instagram está entregando para gente nova; TikTok ainda devagar",
-    "porque": "No Instagram, o vídeo 1 foi de 65 para 865 visualizações em cerca de meia hora, quase todas de quem não segue a conta. No Metricool, o Instagram teve alcance de 124 em 20/12. No TikTok foram 523 visualizações em 20/12 e 69 hoje até a última leitura.",
+    "porque": "No Instagram, o vídeo 1 foi de 65 para 865 visualizações em cerca de meia hora, quase todas de quem não segue a conta. No Metricool, o Instagram teve alcance de 124 em 20/12. No TikTok novo (@boquenilce.ofcia), o vídeo das 13h tinha 5 visualizações às 16h.",
     "angulo": "Manter o ritmo no Instagram e testar no TikTok começo mais rápido (a confusão já no primeiro segundo) e texto na tela.",
     "cuidado": "O Metricool ainda não trouxe as métricas por vídeo. Os números de hoje estão incompletos.",
     "fontes": [
@@ -1413,9 +1413,10 @@
   ],
   "horariosNota": "ESTIMATIVA para conta nova. Quando o Metricool sincronizar as métricas por vídeo, dá para comparar os quatro horários e ficar com os melhores.",
   "avisos": [
-   "A fila do Metricool termina em 26/12 às 8h. De 26/12 à tarde até 31/12 não há nada agendado.",
-   "O plano Free do Metricool permite 20 publicações por mês e a fila tem 21. Confira o último vídeo em 26/12 às 8h30.",
-   "Instagram, Facebook e Threads vão para o Business Suite e o YouTube para o YouTube Studio. Quando o Muse terminar, os status deste painel precisam ser atualizados."
+   "Em 21/12 às 16h só um vídeo estava agendado no Metricool (o das 13h). Os vídeos de 21/12 às 17h em diante não estão agendados em lugar nenhum que o painel enxergue.",
+   "A conexão do Instagram no Metricool caiu: o vídeo das 13h falhou no Instagram. Reconecte em Metricool → Conexões.",
+   "O TikTok agora é a conta @boquenilce.ofcia, que começou do zero. Os 246 seguidores eram da conta antiga.",
+   "O plano Free do Metricool permite 20 publicações por mês."
   ]
  }
 }

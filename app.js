@@ -173,9 +173,11 @@ function desenhar() {
   $('#conteudo').innerHTML = (PAGINAS[pagina] || PAGINAS[INICIO])();
 }
 
+// botão de atualizar: busca de novo no GitHub as pautas e os números gravados do Metricool
+const botaoAtualizar = () => `<button class="btn ghost atualizar" data-acao="atualizar" title="Buscar os dados mais novos">↻ Atualizar</button>${metr.atualizado ? `<span class="muted atualizado-em">Metricool lido em ${new Date(metr.atualizado).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</span>` : ''}`;
 function cabeca(eyebrow, titulo, lead, extra = '') {
   const filtros = PID === 'marcas' ? `<div class="seg">${['todos', ...GRUPOS].map(g => `<button data-filtro="${g}" class="${filtro === g ? 'on' : ''}">${g === 'todos' ? 'Todos' : MARCAS[g].nome}</button>`).join('')}</div>` : '';
-  return `<header class="cabeca"><div><div class="eyebrow">${P.titulo} · ${eyebrow}</div><h1>${titulo}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div><div class="acoes">${filtros}${extra}</div></header>`;
+  return `<header class="cabeca"><div><div class="eyebrow">${P.titulo} · ${eyebrow}</div><h1>${titulo}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div><div class="acoes">${filtros}${extra}${botaoAtualizar()}</div></header>`;
 }
 const navSemana = () => `<div class="seg"><button data-sem="-1">‹</button><button class="on">Semana ${dataCurta(diasSemana()[0])} a ${dataCurta(diasSemana()[NDIAS - 1])}</button><button data-sem="1">›</button></div>`;
 const selGrupo = (nome = 'grupo', val) => PID === 'afiliados' ? '' : `<label>Marca<select name="${nome}">${GRUPOS.map(g => `<option value="${g}" ${(val || (filtro === 'todos' ? GRUPOS[0] : filtro)) === g ? 'selected' : ''}>${MARCAS[g].nome}</option>`).join('')}</select></label>`;
@@ -581,6 +583,7 @@ document.addEventListener('click', e => {
     case 'apagar-resp': db.respostas = db.respostas.filter(r => r.id !== ds.rid); return salvar();
     case 'token': { const t = $('#token').value.trim(); if (t && !t.startsWith('••')) localStorage.setItem('rs-token', t); if (!t) localStorage.removeItem('rs-token'); return baixar(); }
     case 'recarregar': db = migrar(null); return baixar();
+    case 'atualizar': { b.disabled = true; b.textContent = '↻ Atualizando…'; return baixar(); }
   }
 });
 function nova() { const p = { _ed: Date.now(), id: uid(), grupo: filtro === 'todos' ? GRUPOS[0] : filtro, titulo: 'Nova pauta', formato: FORMATOS[0], etapa: 'pauta', dia: '', hora: '', video: '', feito: {}, destinos: {} }; db.pautas.push(p); return p; }

@@ -25,11 +25,11 @@ const PERFIS = {
   'yt-autopsia': { marca: 'autopsia', rede: 'YouTube', nome: 'YouTube Shorts Autópsia do Dinheiro', integ: 'manual', conectado: true },
   'ig-autopsia': { marca: 'autopsia', rede: 'Instagram', nome: 'Instagram Autópsia do Dinheiro (@autopsiadodinheiro)', integ: 'manual', conectado: true, compartilhaEm: [] },
   'fb-autopsia': { marca: 'autopsia', rede: 'Facebook', nome: 'Facebook Autópsia do Dinheiro', integ: 'manual', conectado: true },
-  'tt-boquenilce': { marca: 'boquenilce', rede: 'TikTok', nome: 'TikTok Boquenilce (@boquenilceofcia)', integ: 'metricool', conectado: true },
-  'ig-boquenilce': { marca: 'boquenilce', rede: 'Instagram', nome: 'Instagram Boquenilce (@boquenilce_ofcia)', integ: 'metricool', conectado: true, compartilhaEm: [] },
-  'fb-boquenilce': { marca: 'boquenilce', rede: 'Facebook', nome: 'Facebook página Boquenilce', integ: 'metricool', conectado: true },
-  'yt-boquenilce': { marca: 'boquenilce', rede: 'YouTube', nome: 'YouTube Shorts Boquenilce (@boquenilceofcia)', integ: 'metricool', conectado: true },
-  'th-boquenilce': { marca: 'boquenilce', rede: 'Threads', nome: 'Threads Boquenilce (@boquenilce_ofcia)', integ: 'metricool', conectado: true },
+  'tt-boquenilce': { marca: 'boquenilce', rede: 'TikTok', nome: 'TikTok Boquenilce (@boquenilce.ofcia)', integ: 'metricool', conectado: true },
+  'ig-boquenilce': { marca: 'boquenilce', rede: 'Instagram', nome: 'Instagram Boquenilce (@boquenilce_ofcia)', integ: 'manual', conectado: true, compartilhaEm: [] },
+  'fb-boquenilce': { marca: 'boquenilce', rede: 'Facebook', nome: 'Facebook página Boquenilce', integ: 'manual', conectado: true },
+  'yt-boquenilce': { marca: 'boquenilce', rede: 'YouTube', nome: 'YouTube Shorts Boquenilce (@boquenilceofcia)', integ: 'manual', conectado: true },
+  'th-boquenilce': { marca: 'boquenilce', rede: 'Threads', nome: 'Threads Boquenilce (@boquenilce_ofcia)', integ: 'manual', conectado: true },
 };
 
 const PAINEIS = {
