@@ -141,7 +141,7 @@ const ICO = {
   cronograma: 'M3 5h18v16H3zM3 10h18M8 3v4M16 3v4', banco: 'M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z',
   producao: 'M3 3h5v18H3zM10 3h5v12h-5zM17 3h4v8h-4z', planejar: 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z',
   revisar: 'M20 6 9 17l-5-5', fiscal: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2', feed: 'M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18',
-  instagram: 'M4 20V10M10 20V4M16 20v-8M22 20H2', tiktok: 'M4 20V10M10 20V4M16 20v-8M22 20H2', reunioes: 'M2 7h14v10H2zM16 10l6-3v10l-6-3',
+  instagram: 'M4 20V10M10 20V4M16 20v-8M22 20H2', tiktok: 'M4 20V10M10 20V4M16 20v-8M22 20H2', facebook: 'M4 20V10M10 20V4M16 20v-8M22 20H2', youtube: 'M4 20V10M10 20V4M16 20v-8M22 20H2', threads: 'M4 20V10M10 20V4M16 20v-8M22 20H2', reunioes: 'M2 7h14v10H2zM16 10l6-3v10l-6-3',
   whatsapp: 'M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z', ingles: 'M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20',
   radar: 'M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 12l6-6',
   contas: 'M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1', sync: 'M21 12a9 9 0 0 1-15 6.7L3 16M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M3 21v-5h5',
@@ -151,7 +151,7 @@ const ico = k => `<svg viewBox="0 0 24 24" class="ico"><path d="${ICO[k]}"/></sv
 const MENU = [
   ['Geral', [['visao', 'Visão geral'], ['tarefas', 'Tarefas e anotações'], ['cronograma', 'Cronograma'], ['banco', 'Banco de pautas'], ['producao', 'Produção'], ['feed', 'Prévia do feed']]],
   ['Rotina', [['planejar', 'Sexta · Planejar semana'], ['revisar', 'Sábado · Revisar e agendar'], ['fiscal', 'Semana · Fiscal de post']]],
-  ['Análise', [['instagram', 'Instagram'], ['tiktok', 'TikTok']]],
+  ['Análise', ['Instagram', 'TikTok', 'Facebook', 'YouTube', 'Threads'].filter(r => Object.values(P.grupos).flat().some(id => PERFIS[id]?.rede === r)).map(r => [r.toLowerCase(), r])],
   ['Próximas etapas', [['reunioes', 'Reuniões'], ['whatsapp', 'WhatsApp'], ['ingles', 'Versão em inglês']]],
   ['Contas', [['contas', 'Conectar redes'], ['sync', 'Sincronização']]],
 ];
@@ -436,6 +436,9 @@ const PAGINAS = {
 
   instagram() { return analise('Instagram'); },
   tiktok() { return analise('TikTok'); },
+  facebook() { return analise('Facebook'); },
+  youtube() { return analise('YouTube'); },
+  threads() { return analise('Threads'); },
 
   reunioes() {
     const clientes = [...new Set(db.reunioes.map(r => r.cliente))];
