@@ -1,5 +1,5 @@
 {
- "atualizado": 1797855655421,
+ "atualizado": 1797855655422,
  "pautas": [
   {
    "id": "boq-01",
@@ -9,7 +9,7 @@
    "etapa": "publicado",
    "dia": "2026-12-21",
    "hora": "08:00",
-   "video": "Vídeo 1 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/c85582931c244cb0.mp4",
    "notas": "Agendado no Metricool (post 477775982).",
    "roteiro": "",
    "feito": {
@@ -68,7 +68,7 @@
    "etapa": "agendado",
    "dia": "2026-12-21",
    "hora": "13:00",
-   "video": "Vídeo 2 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/db3882e23b72484d.mp4",
    "notas": "Agendado no Metricool (post 477777151).",
    "roteiro": "",
    "feito": {
@@ -127,7 +127,7 @@
    "etapa": "agendado",
    "dia": "2026-12-21",
    "hora": "17:00",
-   "video": "Vídeo 3 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/230e2b9504954ddc.mp4",
    "notas": "Agendado no Metricool (post 477778704).",
    "roteiro": "",
    "feito": {
@@ -186,7 +186,7 @@
    "etapa": "agendado",
    "dia": "2026-12-21",
    "hora": "21:00",
-   "video": "Vídeo 4 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/f915cfe1cc2f4573.mp4",
    "notas": "Agendado no Metricool (post 477779757).",
    "roteiro": "",
    "feito": {
@@ -245,7 +245,7 @@
    "etapa": "agendado",
    "dia": "2026-12-22",
    "hora": "08:00",
-   "video": "Vídeo 5 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/83ace60374d8454c.mp4",
    "notas": "Agendado no Metricool (post 477780656).",
    "roteiro": "",
    "feito": {
@@ -304,7 +304,7 @@
    "etapa": "agendado",
    "dia": "2026-12-22",
    "hora": "13:00",
-   "video": "Vídeo 6 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/5b9b6a2bbd404dbc.mp4",
    "notas": "Agendado no Metricool (post 477781694).",
    "roteiro": "",
    "feito": {
@@ -363,7 +363,7 @@
    "etapa": "agendado",
    "dia": "2026-12-22",
    "hora": "17:00",
-   "video": "Vídeo 7 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/6e49696debc04098.mp4",
    "notas": "Agendado no Metricool (post 477782934). No Facebook vai como vídeo comum (passa de 90s).",
    "roteiro": "",
    "feito": {
@@ -422,7 +422,7 @@
    "etapa": "agendado",
    "dia": "2026-12-22",
    "hora": "21:00",
-   "video": "Vídeo 8 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/fbd58270742b4a5a.mp4",
    "notas": "Agendado no Metricool (post 477784004).",
    "roteiro": "",
    "feito": {
@@ -481,7 +481,7 @@
    "etapa": "agendado",
    "dia": "2026-12-23",
    "hora": "08:00",
-   "video": "Vídeo 9 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/e8f9def681074343.mp4",
    "notas": "Agendado no Metricool (post 477784983).",
    "roteiro": "",
    "feito": {
@@ -540,7 +540,7 @@
    "etapa": "agendado",
    "dia": "2026-12-23",
    "hora": "13:00",
-   "video": "Vídeo 10 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/fcb7a235cf1b4d5e.mp4",
    "notas": "Agendado no Metricool (post 477786282). No Facebook vai como vídeo comum (passa de 90s).",
    "roteiro": "",
    "feito": {
@@ -599,7 +599,7 @@
    "etapa": "agendado",
    "dia": "2026-12-23",
    "hora": "17:00",
-   "video": "Vídeo 11 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/366b6f11a1804aed.mp4",
    "notas": "Agendado no Metricool (post 477787224).",
    "roteiro": "",
    "feito": {
@@ -658,7 +658,7 @@
    "etapa": "agendado",
    "dia": "2026-12-23",
    "hora": "21:00",
-   "video": "Vídeo 12 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/746826bb53a04b56.mp4",
    "notas": "Agendado no Metricool (post 477788065).",
    "roteiro": "",
    "feito": {
@@ -717,7 +717,7 @@
    "etapa": "agendado",
    "dia": "2026-12-24",
    "hora": "08:00",
-   "video": "Vídeo 13 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/95135b1ed1514db7.mp4",
    "notas": "Agendado no Metricool (post 477788986). No Facebook vai como vídeo comum (passa de 90s).",
    "roteiro": "",
    "feito": {
@@ -776,7 +776,7 @@
    "etapa": "agendado",
    "dia": "2026-12-24",
    "hora": "13:00",
-   "video": "Vídeo 14 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/54dd0e80c0fa4c5c.mp4",
    "notas": "Agendado no Metricool (post 477790031).",
    "roteiro": "",
    "feito": {
@@ -835,7 +835,7 @@
    "etapa": "agendado",
    "dia": "2026-12-24",
    "hora": "17:00",
-   "video": "Vídeo 15 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/7b034a76a3a3477c.mp4",
    "notas": "Agendado no Metricool (post 477791109).",
    "roteiro": "",
    "feito": {
@@ -894,7 +894,7 @@
    "etapa": "agendado",
    "dia": "2026-12-24",
    "hora": "21:00",
-   "video": "Vídeo 16 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/ea97798289bc4aba.mp4",
    "notas": "Agendado no Metricool (post 477792064).",
    "roteiro": "",
    "feito": {
@@ -953,7 +953,7 @@
    "etapa": "agendado",
    "dia": "2026-12-25",
    "hora": "08:00",
-   "video": "Vídeo 17 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/60d5bf72be0b4812.mp4",
    "notas": "Agendado no Metricool (post 477792988).",
    "roteiro": "",
    "feito": {
@@ -1012,7 +1012,7 @@
    "etapa": "agendado",
    "dia": "2026-12-25",
    "hora": "13:00",
-   "video": "Vídeo 18 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/dddcfb05ef1044af.mp4",
    "notas": "Agendado no Metricool (post 477793992).",
    "roteiro": "",
    "feito": {
@@ -1071,7 +1071,7 @@
    "etapa": "agendado",
    "dia": "2026-12-25",
    "hora": "17:00",
-   "video": "Vídeo 19 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/3f196031aca04629.mp4",
    "notas": "Agendado no Metricool (post 477794929).",
    "roteiro": "",
    "feito": {
@@ -1130,7 +1130,7 @@
    "etapa": "agendado",
    "dia": "2026-12-25",
    "hora": "21:00",
-   "video": "Vídeo 20 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/d55f8e3bb08043ec.mp4",
    "notas": "Agendado no Metricool (post 477795834).",
    "roteiro": "",
    "feito": {
@@ -1189,7 +1189,7 @@
    "etapa": "agendado",
    "dia": "2026-12-26",
    "hora": "08:00",
-   "video": "Vídeo 21 da fila do Metricool",
+   "video": "https://static.metricool.com/video/7260856/202612/e3293ed5af4444d3.mp4",
    "notas": "Agendado no Metricool (post 477796957). No Facebook vai como vídeo comum (passa de 90s).",
    "roteiro": "",
    "feito": {

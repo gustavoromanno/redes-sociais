@@ -182,6 +182,16 @@ const selGrupo = (nome = 'grupo', val) => PID === 'afiliados' ? '' : `<label>Mar
 const selFormato = (val) => `<label>Formato<select name="formato">${FORMATOS.map(f => `<option ${val === f ? 'selected' : ''}>${f}</option>`).join('')}</select></label>`;
 const saudacao = () => { const h = new Date().getHours(); return h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite'; };
 
+// vídeos dos próximos 7 dias, tocando direto no cronograma
+function videosSemana() {
+  const ini = ymd(new Date()), fim = ymd(new Date(Date.now() + 6 * 864e5));
+  const ps = visiveis().filter(p => p.dia >= ini && p.dia <= fim && /^https?:\/\//.test(p.video || '')).sort((a, b) => (a.dia + (a.hora || '')).localeCompare(b.dia + (b.hora || '')));
+  if (!ps.length) return '';
+  return `<div class="card"><h3>Vídeos da semana</h3><p class="muted">${ps.length} vídeos de ${dataCurta(ini)} a ${dataCurta(fim)}. Clique no título para abrir a pauta.</p>
+    <div class="vid-semana">${ps.map(p => `<div class="vid-item"><video src="${esc(p.video)}" controls preload="metadata" playsinline></video>
+      <button class="link" data-abrir="${p.id}"><b>${dataCurta(p.dia)} · ${p.hora || ''}</b><br>${esc(p.titulo)}</button></div>`).join('')}</div></div>`;
+}
+
 function somaMetricas(ids, dias) {
   const r = { seguidores: 0, novos: 0, deixaram: 0, alcance: 0, visualizacoes: 0, interacoes: 0, serie: [] , tem: false };
   ids.forEach(id => {
@@ -297,6 +307,7 @@ const PAGINAS = {
     return cabeca('Cronograma', `${MESES[m][0].toUpperCase() + MESES[m].slice(1)} de ${y}.`, `${visiveis().filter(p => p.dia?.startsWith(ymd(mes).slice(0, 7))).length} conteúdos planejados. Clique em um dia vazio para criar uma pauta nele.`,
       `<div class="seg"><button data-mes="-1">‹</button><button data-acao="mes-hoje">Hoje</button><button data-mes="1">›</button></div>`) + `
     <div class="legenda">${Object.entries(ETAPAS).map(([k, v]) => `<span><i class="dot e-${k}"></i>${v}</span>`).join('')}${PID === 'marcas' ? GRUPOS.map(g => `<span><i class="dot" style="background:${MARCAS[g].cor}"></i>${MARCAS[g].nome}</span>`).join('') : ''}</div>
+    ${videosSemana()}
     <div class="cal"><div class="cal-h">${['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'].map(x => `<b>${x}</b>`).join('')}</div><div class="cal-g">${cells}</div></div>`;
   },
 
