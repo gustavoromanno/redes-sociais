@@ -21,7 +21,7 @@ const PERFIS = {
   'ig-wear': { marca: 'wear', rede: 'Instagram', nome: 'Instagram Lorenzo Bennett (@lorenzoobennett)', integ: 'metricool', conectado: true, compartilhaEm: [] },
   'th-wear': { marca: 'wear', rede: 'Threads', nome: 'Threads Lorenzo Bennett (@lorenzoobennett)', integ: 'metricool', conectado: true },
   'fb-wear': { marca: 'wear', rede: 'Facebook', nome: 'Facebook Lorenzo Bennett Achados Masculinos', integ: 'metricool', conectado: true },
-  'tt-autopsia': { marca: 'autopsia', rede: 'TikTok', nome: 'TikTok Autópsia do Dinheiro (@autopsiadodinheiro)', integ: 'manual', conectado: true },
+  'tt-autopsia': { marca: 'autopsia', rede: 'TikTok', nome: 'TikTok Autópsia do Dinheiro (@autopsiadodinheiro)', integ: 'metricool', conectado: true },
   'yt-autopsia': { marca: 'autopsia', rede: 'YouTube', nome: 'YouTube Shorts Autópsia do Dinheiro', integ: 'manual', conectado: true },
   'ig-autopsia': { marca: 'autopsia', rede: 'Instagram', nome: 'Instagram Autópsia do Dinheiro (@autopsiadodinheiro)', integ: 'manual', conectado: true, compartilhaEm: [] },
   'fb-autopsia': { marca: 'autopsia', rede: 'Facebook', nome: 'Facebook Autópsia do Dinheiro', integ: 'manual', conectado: true },
