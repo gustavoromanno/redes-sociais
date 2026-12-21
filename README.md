@@ -2,7 +2,7 @@
 
 - `index.html` — Romanno Tecnologia + Buckley (filtro por marca, cores de cada marca)
 - `afiliados.html` — Romanno Wear (vídeos por produto)
-- `canal.html` — canal Autópsia do Dinheiro (TikTok + YouTube Shorts), com o Radar da semana do agente de conteúdo
+- `canal.html` — canal Boquenilce (TikTok, Instagram, Facebook, YouTube Shorts e Threads), marca 9100995 no Metricool. O que era da Autópsia do Dinheiro está guardado em `data/canal-autopsia.json`
 - `config.js` — marcas, cores, perfis, integração e marca no Metricool
 - `data/marcas.json`, `data/afiliados.json`, `data/canal.json` — pautas, tarefas, reuniões, respostas (o canal também guarda o `radar`)
 - `data/metricas.json` — números das redes (gravados pelo Claude a partir do Metricool)

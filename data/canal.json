@@ -1,321 +1,1251 @@
 {
- "atualizado": 1797812406558,
+ "atualizado": 1797855655421,
  "pautas": [
   {
-   "id": "aut-pousada",
-   "grupo": "autopsia",
-   "titulo": "O golpe da pousada que virou empréstimo de R$ 100 mil",
-   "formato": "Vídeo TikTok",
+   "id": "boq-01",
+   "grupo": "boquenilce",
+   "titulo": "A mãe pegou a vassoura… e a visita chegou com ervas na mão",
+   "formato": "Reels",
    "etapa": "publicado",
-   "dia": "2026-12-20",
-   "hora": "20:15",
-   "video": "Autopsia 01 - Golpe da pousada - 22.12.2026.mp4 (enviado no chat)",
-   "notas": "Caso real registrado em 18/12/2026 em Entre Rios do Oeste (PR). Não citar nome da vítima.\nFontes: https://www.oesteagora.com.br/2026/12/19/golpe-em-falsa-reserva-de-pousada-gera-prejuizo-de-r-154-mil-e-emprestimo-de-r-100-mil/ · https://www.opresente.com.br/policial/morador-entre-rios-oeste-golpe-falsa-pousada-emprestimo/\nCenas (Flow), vertical 9:16, 8s cada:\nCena 1 - Chat da reserva: Close-up of a smartphone in a man's hand showing a messaging app chat with photos of a cozy beach guesthouse, warm evening light, slow push-in, cinematic, vertical 9:16, no readable text, no logos\nCena 2 - Pix enviado: Man's thumb pressing a payment confirmation button on a phone screen, green success animation, soft focus living room background, cinematic, vertical 9:16, no readable text, no logos\nCena 3 - Selfie biometria: Man holding a phone at face level as an oval face-scan frame appears on screen, blue light on his face, tense mood, cinematic, vertical 9:16, no readable text, no logos\nCena 4 - Dinheiro saindo: Phone screen lighting up with a stack of notifications appearing one after another, red alert glow in a dark room, man's worried silhouette, cinematic, vertical 9:16, no readable text, no logos\nCena 5 - Pousada vazia: Empty beach guesthouse entrance at night, closed door, light rain, melancholic blue tones, slow camera pull-back, cinematic, vertical 9:16, no people, no readable text",
-   "roteiro": "GANCHO (0-4s) · cena 1 · texto na tela: R$ 971 → R$ 100 MIL\nEle queria pagar R$ 971 numa pousada. Saiu com um empréstimo de R$ 100 mil no nome dele.\n\nCONTEXTO (4-15s) · cena 1 + cena 2\nSexta passada, no Paraná. O morador achou o anúncio de uma pousada num aplicativo de mensagens, fez a reserva e pagou R$ 971,10 por Pix.\n\nVIRADA (15-25s) · cena 3\nAté aí, parecia uma reserva normal. Aí veio o pedido que parecia burocracia: \"para confirmar a reserva, faça a biometria facial\".\n\nAUTÓPSIA (25-35s) · cena 3 · texto na tela: BIOMETRIA = CHAVE DO BANCO\nE é aqui que mora a autópsia. A biometria facial é a chave do seu banco. Quem tem o seu rosto validado consegue entrar onde você entra.\n\nA CONTA (35-48s) · cena 4 · textos na tela: 8 PIX = R$ 14.451 / EMPRÉSTIMO R$ 100.000\nResultado: o celular foi bloqueado, saíram oito Pix que somaram R$ 14.451, e ainda contrataram um empréstimo de R$ 100 mil no nome da vítima.\n\nSINAIS (48-62s) · cena 5 · lista na tela: 1. só chat  2. Pix sem contrato  3. pedido de selfie\nOs três sinais estavam lá: reserva só pelo chat, Pix direto, sem site e sem contrato, e pedido de selfie.\nPousada nenhuma precisa do seu rosto. Quem precisa é o seu banco, e só dentro do app dele. Se pedirem fora disso, é golpe.\n\nFECHO (62-70s) · foto de perfil + nome do canal\nIsso foi a Autópsia do Dinheiro. Toda semana, um golpe ou uma quebra, dissecados.",
+   "dia": "2026-12-21",
+   "hora": "08:00",
+   "video": "Vídeo 1 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477775982).",
+   "roteiro": "",
    "feito": {
     "roteiro": true,
     "revisado": true
    },
    "destinos": {
-    "tt-autopsia": {
-     "legenda": "Pagou R$ 971 numa pousada e saiu com um empréstimo de R$ 100 mil no nome. A peça que faltava era a biometria facial. Salva e manda pra quem vai viajar nas férias.",
-     "hashtags": "#golpe #golpedopix #ferias #autopsiadodinheiro",
+    "tt-boquenilce": {
+     "legenda": "A mãe pegou a vassoura… e a visita chegou com ervas na mão 🍊\nNa sua casa, quem resolve a confusão: a mãe de vassoura ou a vó das ervas?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Mae",
      "cta": "",
      "capa": "",
      "status": "publicado",
-     "link": ""
+     "link": "https://www.tiktok.com/@boquenilceofcia/video/7721711822021152020"
     },
-    "yt-autopsia": {
-     "legenda": "O golpe da pousada falsa: de R$ 971 a R$ 100 mil | Autópsia do Dinheiro",
-     "hashtags": "#golpe #shorts #autopsiadodinheiro",
+    "ig-boquenilce": {
+     "legenda": "A mãe pegou a vassoura… e a visita chegou com ervas na mão 🍊\nNa sua casa, quem resolve a confusão: a mãe de vassoura ou a vó das ervas?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Mae",
      "cta": "",
      "capa": "",
      "status": "publicado",
-     "link": ""
+     "link": "https://www.instagram.com/reel/DhNVDozCZJH/"
     },
-    "ig-autopsia": {
-     "legenda": "Pagou R$ 971 numa pousada e saiu com um empréstimo de R$ 100 mil no nome. A peça que faltava era a biometria facial. Salva e manda pra quem vai viajar nas férias.",
-     "hashtags": "#golpe #golpedopix #ferias #autopsiadodinheiro",
+    "fb-boquenilce": {
+     "legenda": "A mãe pegou a vassoura… e a visita chegou com ervas na mão 🍊\nNa sua casa, quem resolve a confusão: a mãe de vassoura ou a vó das ervas?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Mae",
      "cta": "",
      "capa": "",
      "status": "publicado",
-     "link": ""
+     "link": "https://facebook.com/reel/1926910208676777"
     },
-    "fb-autopsia": {
-     "legenda": "Pagou R$ 971 numa pousada e saiu com um empréstimo de R$ 100 mil no nome. A peça que faltava era a biometria facial. Salva e manda pra quem vai viajar nas férias.",
-     "hashtags": "#golpe #golpedopix #ferias #autopsiadodinheiro",
+    "yt-boquenilce": {
+     "legenda": "A mãe pegou a vassoura… e a visita chegou com ervas na mão 🍊\nNa sua casa, quem resolve a confusão: a mãe de vassoura ou a vó das ervas?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Mae",
      "cta": "",
      "capa": "",
      "status": "publicado",
-     "link": ""
+     "link": "https://www.youtube.com/shorts/3oWrU5KDMTc"
+    },
+    "th-boquenilce": {
+     "legenda": "A mãe pegou a vassoura… e a visita chegou com ervas na mão 🍊\nNa sua casa, quem resolve a confusão: a mãe de vassoura ou a vó das ervas?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Mae",
+     "cta": "",
+     "capa": "",
+     "status": "publicado",
+     "link": "https://www.threads.com/@boquenilce_ofcia/post/DhNVJeEttnD"
     }
    },
-   "_ed": 1797808591699
+   "_ed": 1797855655421
   },
   {
-   "id": "aut-casasbahia",
-   "grupo": "autopsia",
-   "titulo": "Casas Bahia tem até 24/12 para explicar como paga R$ 17 bi",
-   "formato": "Vídeo TikTok",
-   "etapa": "producao",
-   "dia": "2026-12-23",
-   "hora": "12:30",
-   "video": "",
-   "notas": "ATENÇÃO: na quarta de manhã, conferir se o plano já foi entregue. Se já foi, trocar o gancho para \"o que tem no plano\".\nNão é falência: é recuperação judicial. Não dizer que a empresa quebrou.\nNúmeros com fontes divergentes: dívida (R$ 15,5 bi a R$ 17,3 bi, usar \"cerca de R$ 17 bilhões\"), lojas fechadas (298 ou 302, usar \"quase 300\"), demitidos (cerca de 3 mil a 5.062, usar \"milhares\").\nFontes: https://investidor10.com.br/noticias/casas-bahia-bhia3-avalia-converter-dividas-em-acoes-para-avancar-em-recuperacao-124493/ · https://bmcnews.com.br/economia/justica-autoriza-recuperacao-judicial-do-grupo-casas-bahia/ · https://gazetamercantil.com/casas-bahia-bhia3-conversao-dividas-acoes-recuperacao-judicial · https://www.gazetasp.com.br/economia/casas-bahia-consegue-aval-para-iniciar-recuperacao-judicial-mas-tem-30-dias-para-entregar-documentos-sob-risco-de-perder-autorizacao-da-justica/\nCenas (Flow), vídeo 9:16, sem logotipos nem marcas reais:\nCena 1 - Loja fechando: Large electronics and home appliance store at night, metal shutter half closed, empty aisles, flickering fluorescent lights, slow push-in, cinematic, vertical 9:16, no logos, no readable text\nCena 2 - Martelo da Justiça: Judge's gavel striking down on a thick stack of financial documents, slow motion, dramatic side light, dark wood, cinematic, vertical 9:16, no readable text\nCena 3 - UTI: Hospital ICU heart monitor beeping in a dark room, next to it a screen with a red falling chart, cold blue and red light, slow dolly, cinematic, vertical 9:16, no readable text\nCena 4 - Credores: Crowded meeting room with many businesspeople around a long table, documents and laptops, tense negotiation, overhead slow camera move, cinematic, vertical 9:16, no logos, no readable text\nCena 5 - Dívida vira ação: Close-up of two hands exchanging a stack of unpaid invoices for elegant share certificates across a desk, warm light, shallow depth of field, cinematic, vertical 9:16, no readable text",
-   "roteiro": "GANCHO (0-5s) · cena 1 · texto na tela: PRAZO 24/12 · R$ 17 BI\nA Casas Bahia tem até quinta-feira, véspera de Natal, pra mostrar à Justiça como vai pagar cerca de R$ 17 bilhões.\n\nCONTEXTO (5-15s) · cena 1\nEm agosto, o grupo pediu recuperação judicial. Antes disso, já tinha fechado quase 300 lojas e demitido milhares de funcionários.\n\nO QUE É RJ (15-30s) · cena 3 · texto na tela: RECUPERAÇÃO JUDICIAL ≠ FALÊNCIA\nMas recuperação judicial não é falência. É a UTI das empresas. A Justiça segura as cobranças por um tempo, e a empresa tem que apresentar um plano: quanto vai pagar, em quanto tempo e com que desconto.\n\nO PROCESSO (30-40s) · cena 2 + cena 4\nEm outubro, a Justiça autorizou o processo. Agora vem a parte difícil: o plano vai pra uma assembleia, e quem vota são os credores.\n\nDÍVIDA EM AÇÕES (40-53s) · cena 5 · texto na tela: DÍVIDA → AÇÕES / WHIRLPOOL ~R$ 800 MI\nUma das ideias na mesa é trocar dívida por ações. O credor deixa de receber dinheiro e vira sócio. Só a Whirlpool, dona da Brastemp e da Consul, tem cerca de R$ 800 milhões pra receber.\n\nDESFECHO (53-65s) · cena 3 · texto na tela: APROVA = FÔLEGO / REJEITA = PODE VIRAR FALÊNCIA\nSe os credores aprovarem, a empresa ganha tempo pra respirar. Se rejeitarem, a recuperação pode virar falência. Por enquanto, o paciente está vivo, mas está na UTI. Quando o plano sair, a gente abre o prontuário.\n\nFECHO (65-72s) · marca\nIsso foi a Autópsia do Dinheiro. Toda semana, um golpe ou uma quebra, dissecados.",
+   "id": "boq-02",
+   "grupo": "boquenilce",
+   "titulo": "Ela trocou a rua de pedra pelas dunas e lagoas",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-21",
+   "hora": "13:00",
+   "video": "Vídeo 2 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477777151).",
+   "roteiro": "",
    "feito": {
-    "roteiro": true
+    "roteiro": true,
+    "revisado": true
    },
    "destinos": {
-    "tt-autopsia": {
-     "legenda": "Recuperação judicial não é falência, mas é a UTI das empresas. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
-     "hashtags": "#casasbahia #recuperacaojudicial #empresas #autopsiadodinheiro",
+    "tt-boquenilce": {
+     "legenda": "Ela trocou a rua de pedra pelas dunas e lagoas 🍊\nQual look combinou mais com ela: o verde da cidade ou o branco das dunas?",
+     "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "agendado",
      "link": ""
     },
-    "yt-autopsia": {
-     "legenda": "Casas Bahia na UTI: o prazo de 24/12 explicado | Autópsia do Dinheiro",
-     "hashtags": "#casasbahia #shorts #autopsiadodinheiro",
+    "ig-boquenilce": {
+     "legenda": "Ela trocou a rua de pedra pelas dunas e lagoas 🍊\nQual look combinou mais com ela: o verde da cidade ou o branco das dunas?",
+     "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "agendado",
      "link": ""
     },
-    "ig-autopsia": {
-     "legenda": "Recuperação judicial não é falência, mas é a UTI das empresas. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
-     "hashtags": "#casasbahia #recuperacaojudicial #empresas #autopsiadodinheiro",
+    "fb-boquenilce": {
+     "legenda": "Ela trocou a rua de pedra pelas dunas e lagoas 🍊\nQual look combinou mais com ela: o verde da cidade ou o branco das dunas?",
+     "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "agendado",
      "link": ""
     },
-    "fb-autopsia": {
-     "legenda": "Recuperação judicial não é falência, mas é a UTI das empresas. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
-     "hashtags": "#casasbahia #recuperacaojudicial #empresas #autopsiadodinheiro",
+    "yt-boquenilce": {
+     "legenda": "Ela trocou a rua de pedra pelas dunas e lagoas 🍊\nQual look combinou mais com ela: o verde da cidade ou o branco das dunas?",
+     "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Ela trocou a rua de pedra pelas dunas e lagoas 🍊\nQual look combinou mais com ela: o verde da cidade ou o branco das dunas?",
+     "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
      "link": ""
     }
    },
-   "_ed": 1797812406558
+   "_ed": 1797855655421
   },
   {
-   "id": "aut-encol",
-   "grupo": "autopsia",
-   "titulo": "Encol: 42 mil famílias pagaram por um apartamento que nunca existiu",
-   "formato": "Vídeo TikTok",
-   "etapa": "producao",
+   "id": "boq-03",
+   "grupo": "boquenilce",
+   "titulo": "Teve fila, mala arrumada e mãe decidida na rua",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-21",
+   "hora": "17:00",
+   "video": "Vídeo 3 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477778704).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Teve fila, mala arrumada e mãe decidida na rua 🍊\nO que você acha que a mãe foi resolver com tanta pressa?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Teve fila, mala arrumada e mãe decidida na rua 🍊\nO que você acha que a mãe foi resolver com tanta pressa?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Teve fila, mala arrumada e mãe decidida na rua 🍊\nO que você acha que a mãe foi resolver com tanta pressa?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Teve fila, mala arrumada e mãe decidida na rua 🍊\nO que você acha que a mãe foi resolver com tanta pressa?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Teve fila, mala arrumada e mãe decidida na rua 🍊\nO que você acha que a mãe foi resolver com tanta pressa?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-04",
+   "grupo": "boquenilce",
+   "titulo": "Boquenilce no celular… e a mãe já ficou de olho",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-21",
+   "hora": "21:00",
+   "video": "Vídeo 4 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477779757).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Boquenilce no celular… e a mãe já ficou de olho 🍊\nO que será que ela viu no celular pra mãe fazer essa cara?",
+     "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Boquenilce no celular… e a mãe já ficou de olho 🍊\nO que será que ela viu no celular pra mãe fazer essa cara?",
+     "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Boquenilce no celular… e a mãe já ficou de olho 🍊\nO que será que ela viu no celular pra mãe fazer essa cara?",
+     "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Boquenilce no celular… e a mãe já ficou de olho 🍊\nO que será que ela viu no celular pra mãe fazer essa cara?",
+     "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Boquenilce no celular… e a mãe já ficou de olho 🍊\nO que será que ela viu no celular pra mãe fazer essa cara?",
+     "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-05",
+   "grupo": "boquenilce",
+   "titulo": "Modo férias ativado: rede, coco e pôr do sol",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-22",
+   "hora": "08:00",
+   "video": "Vídeo 5 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477780656).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Modo férias ativado: rede, coco e pôr do sol 🍊\nVocê é time rede na água ou time pôr do sol na duna?",
+     "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Modo férias ativado: rede, coco e pôr do sol 🍊\nVocê é time rede na água ou time pôr do sol na duna?",
+     "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Modo férias ativado: rede, coco e pôr do sol 🍊\nVocê é time rede na água ou time pôr do sol na duna?",
+     "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Modo férias ativado: rede, coco e pôr do sol 🍊\nVocê é time rede na água ou time pôr do sol na duna?",
+     "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Modo férias ativado: rede, coco e pôr do sol 🍊\nVocê é time rede na água ou time pôr do sol na duna?",
+     "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-06",
+   "grupo": "boquenilce",
+   "titulo": "A visita de blazer rosa chegou… e já chegou mandando",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-22",
+   "hora": "13:00",
+   "video": "Vídeo 6 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477781694).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "A visita de blazer rosa chegou… e já chegou mandando 🍊\nQuem é a visita que chega na sua casa já dando ordem?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "A visita de blazer rosa chegou… e já chegou mandando 🍊\nQuem é a visita que chega na sua casa já dando ordem?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "A visita de blazer rosa chegou… e já chegou mandando 🍊\nQuem é a visita que chega na sua casa já dando ordem?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "A visita de blazer rosa chegou… e já chegou mandando 🍊\nQuem é a visita que chega na sua casa já dando ordem?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "A visita de blazer rosa chegou… e já chegou mandando 🍊\nQuem é a visita que chega na sua casa já dando ordem?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Familia #Interior",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-07",
+   "grupo": "boquenilce",
+   "titulo": "A noite foi longa demais pra Boquenilce",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-22",
+   "hora": "17:00",
+   "video": "Vídeo 7 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477782934). No Facebook vai como vídeo comum (passa de 90s).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "A noite foi longa demais pra Boquenilce 🍊\nDepois de uma noite dessas, ela merece bronca ou um copo d'água e cama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "A noite foi longa demais pra Boquenilce 🍊\nDepois de uma noite dessas, ela merece bronca ou um copo d'água e cama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "A noite foi longa demais pra Boquenilce 🍊\nDepois de uma noite dessas, ela merece bronca ou um copo d'água e cama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "A noite foi longa demais pra Boquenilce 🍊\nDepois de uma noite dessas, ela merece bronca ou um copo d'água e cama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "A noite foi longa demais pra Boquenilce 🍊\nDepois de uma noite dessas, ela merece bronca ou um copo d'água e cama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Interior #Noite",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-08",
+   "grupo": "boquenilce",
+   "titulo": "Escorregou no mercado e foi parar na delegacia",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-22",
+   "hora": "21:00",
+   "video": "Vídeo 8 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477784004).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Escorregou no mercado e foi parar na delegacia 🍊\nQuem estava certo nessa confusão: a Boquenilce ou o mercado?",
+     "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Escorregou no mercado e foi parar na delegacia 🍊\nQuem estava certo nessa confusão: a Boquenilce ou o mercado?",
+     "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Escorregou no mercado e foi parar na delegacia 🍊\nQuem estava certo nessa confusão: a Boquenilce ou o mercado?",
+     "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Escorregou no mercado e foi parar na delegacia 🍊\nQuem estava certo nessa confusão: a Boquenilce ou o mercado?",
+     "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Escorregou no mercado e foi parar na delegacia 🍊\nQuem estava certo nessa confusão: a Boquenilce ou o mercado?",
+     "hashtags": "#Boquenilce #Mercado #NovelaDaBoquenilce #Humor #Confusao",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-09",
+   "grupo": "boquenilce",
+   "titulo": "Acordou destruída, mas saiu dançando",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-23",
+   "hora": "08:00",
+   "video": "Vídeo 9 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477784983).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Acordou destruída, mas saiu dançando 🍊\nVocê também acorda assim e só melhora depois do banho?",
+     "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Acordou destruída, mas saiu dançando 🍊\nVocê também acorda assim e só melhora depois do banho?",
+     "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Acordou destruída, mas saiu dançando 🍊\nVocê também acorda assim e só melhora depois do banho?",
+     "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Acordou destruída, mas saiu dançando 🍊\nVocê também acorda assim e só melhora depois do banho?",
+     "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Acordou destruída, mas saiu dançando 🍊\nVocê também acorda assim e só melhora depois do banho?",
+     "hashtags": "#Boquenilce #BomDia #NovelaDaBoquenilce #Humor #Rotina",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-10",
+   "grupo": "boquenilce",
+   "titulo": "Começou suja de lama e terminou provando kiwi",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-23",
+   "hora": "13:00",
+   "video": "Vídeo 10 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477786282). No Facebook vai como vídeo comum (passa de 90s).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Começou suja de lama e terminou provando kiwi 🍊\nVocê provaria o kiwi ou fugiria igual ela fugiu da lama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Começou suja de lama e terminou provando kiwi 🍊\nVocê provaria o kiwi ou fugiria igual ela fugiu da lama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Começou suja de lama e terminou provando kiwi 🍊\nVocê provaria o kiwi ou fugiria igual ela fugiu da lama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Começou suja de lama e terminou provando kiwi 🍊\nVocê provaria o kiwi ou fugiria igual ela fugiu da lama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Começou suja de lama e terminou provando kiwi 🍊\nVocê provaria o kiwi ou fugiria igual ela fugiu da lama?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-11",
+   "grupo": "boquenilce",
+   "titulo": "Ela leu o papel, comemorou… e a mãe perdeu a paciência",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-23",
+   "hora": "17:00",
+   "video": "Vídeo 11 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477787224).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Ela leu o papel, comemorou… e a mãe perdeu a paciência 🍊\nO que será que estava escrito nesse papel?",
+     "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Ela leu o papel, comemorou… e a mãe perdeu a paciência 🍊\nO que será que estava escrito nesse papel?",
+     "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Ela leu o papel, comemorou… e a mãe perdeu a paciência 🍊\nO que será que estava escrito nesse papel?",
+     "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Ela leu o papel, comemorou… e a mãe perdeu a paciência 🍊\nO que será que estava escrito nesse papel?",
+     "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Ela leu o papel, comemorou… e a mãe perdeu a paciência 🍊\nO que será que estava escrito nesse papel?",
+     "hashtags": "#Boquenilce #Natal #NovelaDaBoquenilce #Mae #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-12",
+   "grupo": "boquenilce",
+   "titulo": "Se arrumou, saiu e terminou dançando na festa",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-23",
+   "hora": "21:00",
+   "video": "Vídeo 12 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477788065).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Se arrumou, saiu e terminou dançando na festa 🍊\nEla dança melhor sozinha ou acompanhada?",
+     "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Se arrumou, saiu e terminou dançando na festa 🍊\nEla dança melhor sozinha ou acompanhada?",
+     "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Se arrumou, saiu e terminou dançando na festa 🍊\nEla dança melhor sozinha ou acompanhada?",
+     "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Se arrumou, saiu e terminou dançando na festa 🍊\nEla dança melhor sozinha ou acompanhada?",
+     "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Se arrumou, saiu e terminou dançando na festa 🍊\nEla dança melhor sozinha ou acompanhada?",
+     "hashtags": "#Boquenilce #Festa #Danca #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-13",
+   "grupo": "boquenilce",
+   "titulo": "Jantar chique com um limão de óculos escuros",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-24",
+   "hora": "08:00",
+   "video": "Vídeo 13 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477788986). No Facebook vai como vídeo comum (passa de 90s).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Jantar chique com um limão de óculos escuros 🍊\nEsse jantar é romance ou cilada?",
+     "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Jantar chique com um limão de óculos escuros 🍊\nEsse jantar é romance ou cilada?",
+     "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Jantar chique com um limão de óculos escuros 🍊\nEsse jantar é romance ou cilada?",
+     "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Jantar chique com um limão de óculos escuros 🍊\nEsse jantar é romance ou cilada?",
+     "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Jantar chique com um limão de óculos escuros 🍊\nEsse jantar é romance ou cilada?",
+     "hashtags": "#Boquenilce #Jantar #NovelaDaBoquenilce #Humor #Romance",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-14",
+   "grupo": "boquenilce",
+   "titulo": "Entrou na academia achando que era só tirar foto",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-24",
+   "hora": "13:00",
+   "video": "Vídeo 14 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477790031).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Entrou na academia achando que era só tirar foto 🍊\nVocê treina de verdade ou só faz pose igual ela?",
+     "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Entrou na academia achando que era só tirar foto 🍊\nVocê treina de verdade ou só faz pose igual ela?",
+     "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Entrou na academia achando que era só tirar foto 🍊\nVocê treina de verdade ou só faz pose igual ela?",
+     "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Entrou na academia achando que era só tirar foto 🍊\nVocê treina de verdade ou só faz pose igual ela?",
+     "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Entrou na academia achando que era só tirar foto 🍊\nVocê treina de verdade ou só faz pose igual ela?",
+     "hashtags": "#Boquenilce #Academia #Treino #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-15",
+   "grupo": "boquenilce",
+   "titulo": "Vestido rosa, laço no cabelo e pista de dança",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-24",
+   "hora": "17:00",
+   "video": "Vídeo 15 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477791109).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Vestido rosa, laço no cabelo e pista de dança 🍊\nO vestido rosa combinou com a Boquenilce?",
+     "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Vestido rosa, laço no cabelo e pista de dança 🍊\nO vestido rosa combinou com a Boquenilce?",
+     "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Vestido rosa, laço no cabelo e pista de dança 🍊\nO vestido rosa combinou com a Boquenilce?",
+     "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Vestido rosa, laço no cabelo e pista de dança 🍊\nO vestido rosa combinou com a Boquenilce?",
+     "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Vestido rosa, laço no cabelo e pista de dança 🍊\nO vestido rosa combinou com a Boquenilce?",
+     "hashtags": "#Boquenilce #Danca #NovelaDaBoquenilce #Humor #Festa",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-16",
+   "grupo": "boquenilce",
+   "titulo": "O rato apareceu bem na hora de montar a árvore de Natal",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-24",
+   "hora": "21:00",
+   "video": "Vídeo 16 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477792064).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "O rato apareceu bem na hora de montar a árvore de Natal 🍊🎄\nNa sua casa, quem salvaria o Natal desse rato?",
+     "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "O rato apareceu bem na hora de montar a árvore de Natal 🍊🎄\nNa sua casa, quem salvaria o Natal desse rato?",
+     "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "O rato apareceu bem na hora de montar a árvore de Natal 🍊🎄\nNa sua casa, quem salvaria o Natal desse rato?",
+     "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "O rato apareceu bem na hora de montar a árvore de Natal 🍊🎄\nNa sua casa, quem salvaria o Natal desse rato?",
+     "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "O rato apareceu bem na hora de montar a árvore de Natal 🍊🎄\nNa sua casa, quem salvaria o Natal desse rato?",
+     "hashtags": "#Boquenilce #Natal #FelizNatal #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-17",
+   "grupo": "boquenilce",
+   "titulo": "Ela viu algo no celular e o clima pesou",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-25",
+   "hora": "08:00",
+   "video": "Vídeo 17 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477792988).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Ela viu algo no celular e o clima pesou 🍊\nO que será que deixou a Boquenilce tão brava?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Ela viu algo no celular e o clima pesou 🍊\nO que será que deixou a Boquenilce tão brava?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Ela viu algo no celular e o clima pesou 🍊\nO que será que deixou a Boquenilce tão brava?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Ela viu algo no celular e o clima pesou 🍊\nO que será que deixou a Boquenilce tão brava?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Ela viu algo no celular e o clima pesou 🍊\nO que será que deixou a Boquenilce tão brava?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Confusao #Celular",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-18",
+   "grupo": "boquenilce",
+   "titulo": "Levou o rapaz pra mesa da mãe… e a conversa esquentou",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-25",
+   "hora": "13:00",
+   "video": "Vídeo 18 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477793992).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Levou o rapaz pra mesa da mãe… e a conversa esquentou 🍊\nA mãe aprovou o rapaz ou já começou o interrogatório?",
+     "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Levou o rapaz pra mesa da mãe… e a conversa esquentou 🍊\nA mãe aprovou o rapaz ou já começou o interrogatório?",
+     "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Levou o rapaz pra mesa da mãe… e a conversa esquentou 🍊\nA mãe aprovou o rapaz ou já começou o interrogatório?",
+     "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Levou o rapaz pra mesa da mãe… e a conversa esquentou 🍊\nA mãe aprovou o rapaz ou já começou o interrogatório?",
+     "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Levou o rapaz pra mesa da mãe… e a conversa esquentou 🍊\nA mãe aprovou o rapaz ou já começou o interrogatório?",
+     "hashtags": "#Boquenilce #Mae #NovelaDaBoquenilce #Humor #Familia",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-19",
+   "grupo": "boquenilce",
+   "titulo": "Confusão bem na porta da igreja",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-25",
+   "hora": "17:00",
+   "video": "Vídeo 19 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477794929).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Confusão bem na porta da igreja 🍊\nQuem você acha que começou essa confusão?",
+     "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "Confusão bem na porta da igreja 🍊\nQuem você acha que começou essa confusão?",
+     "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "Confusão bem na porta da igreja 🍊\nQuem você acha que começou essa confusão?",
+     "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "Confusão bem na porta da igreja 🍊\nQuem você acha que começou essa confusão?",
+     "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Confusão bem na porta da igreja 🍊\nQuem você acha que começou essa confusão?",
+     "hashtags": "#Boquenilce #Igreja #Interior #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-20",
+   "grupo": "boquenilce",
+   "titulo": "A mãe se arrumando e a festa já começou",
+   "formato": "Reels",
+   "etapa": "agendado",
+   "dia": "2026-12-25",
+   "hora": "21:00",
+   "video": "Vídeo 20 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477795834).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "A mãe se arrumando e a festa já começou 🍊\nQuem rouba a cena na festa: a mãe ou a convidada de vestido florido?",
+     "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "ig-boquenilce": {
+     "legenda": "A mãe se arrumando e a festa já começou 🍊\nQuem rouba a cena na festa: a mãe ou a convidada de vestido florido?",
+     "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "fb-boquenilce": {
+     "legenda": "A mãe se arrumando e a festa já começou 🍊\nQuem rouba a cena na festa: a mãe ou a convidada de vestido florido?",
+     "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "yt-boquenilce": {
+     "legenda": "A mãe se arrumando e a festa já começou 🍊\nQuem rouba a cena na festa: a mãe ou a convidada de vestido florido?",
+     "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "A mãe se arrumando e a festa já começou 🍊\nQuem rouba a cena na festa: a mãe ou a convidada de vestido florido?",
+     "hashtags": "#Boquenilce #Festa #Mae #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
+     "link": ""
+    }
+   },
+   "_ed": 1797855655421
+  },
+  {
+   "id": "boq-21",
+   "grupo": "boquenilce",
+   "titulo": "Dancinha rápida no meio da rua",
+   "formato": "Reels",
+   "etapa": "agendado",
    "dia": "2026-12-26",
-   "hora": "11:00",
-   "video": "",
-   "notas": "Primeira autópsia histórica da série (conteúdo atemporal, bom para busca).\nNúmero de obras inacabadas varia entre fontes (710 ou 754): usar \"mais de 700\".\nNão acusar pessoas pelo nome; falar da empresa e do mecanismo.\nFontes: https://portas.com.br/mercado-imobiliario/encol-patriani-protecao-comprador-imovel-planta/ · https://istoedinheiro.com.br/a-encol-foi-sequestrada-2 · https://www.rotajuridica.com.br/massa-falida-deve-pagar-novo-rateio-de-ate-r-8-mil-por-credor-trabalhista-da-encol/\nCenas (Flow): prédio inacabado de concreto, anos 90; família com carnê de pagamento; carimbo FALÊNCIA.",
-   "roteiro": "GANCHO (0-3s): Em 1999, 42 mil famílias descobriram que tinham pago por um apartamento que nunca ia existir.\n\n(3-15s) A Encol nasceu em Goiânia em 1961 e virou a maior construtora do Brasil. Vendia na planta, com parcela que cabia no bolso de classe média.\n\n(15-35s) Causa da morte: o dinheiro que você pagava pela sua obra não ficava separado. Entrava no caixa geral da empresa. Enquanto as vendas cresciam, a conta fechava. Quando pararam de crescer, não fechou mais.\n\n(35-55s) Em dezembro de 1997, a Encol pediu concordata. Em março de 1999, a falência foi decretada. Ficaram mais de 700 prédios inacabados pelo país, 23 mil funcionários sem emprego e 42 mil compradores sem imóvel e sem o dinheiro de volta.\n\n(55-75s) O que mudou: em 2004, uma lei criou o patrimônio de afetação, que separa o dinheiro de cada obra do resto da empresa. E o detalhe mais pesado: quase 30 anos depois, ex-funcionários ainda estão recebendo a conta em rateios.\n\nFECHO: Autópsia do Dinheiro. Toda semana, uma quebra dissecada.",
-   "feito": {},
+   "hora": "08:00",
+   "video": "Vídeo 21 da fila do Metricool",
+   "notas": "Agendado no Metricool (post 477796957). No Facebook vai como vídeo comum (passa de 90s).",
+   "roteiro": "",
+   "feito": {
+    "roteiro": true,
+    "revisado": true
+   },
    "destinos": {
-    "tt-autopsia": {
-     "legenda": "A maior construtora do Brasil quebrou e deixou 42 mil famílias sem o apartamento que já tinham pago. A causa da morte estava no caixa. Parte 1 da série Autópsia.",
-     "hashtags": "#encol #falencia #historiadobrasil #autopsiadodinheiro",
+    "tt-boquenilce": {
+     "legenda": "Dancinha rápida no meio da rua 🍊\nEla leva jeito pra dança ou só pra confusão?",
+     "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "agendado",
      "link": ""
     },
-    "yt-autopsia": {
-     "legenda": "Encol: a falência que deixou 42 mil famílias sem casa | Autópsia do Dinheiro",
-     "hashtags": "#encol #shorts #autopsiadodinheiro",
+    "ig-boquenilce": {
+     "legenda": "Dancinha rápida no meio da rua 🍊\nEla leva jeito pra dança ou só pra confusão?",
+     "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "agendado",
      "link": ""
     },
-    "ig-autopsia": {
-     "legenda": "A maior construtora do Brasil quebrou e deixou 42 mil famílias sem o apartamento que já tinham pago. A causa da morte estava no caixa. Parte 1 da série Autópsia.",
-     "hashtags": "#encol #falencia #historiadobrasil #autopsiadodinheiro",
+    "fb-boquenilce": {
+     "legenda": "Dancinha rápida no meio da rua 🍊\nEla leva jeito pra dança ou só pra confusão?",
+     "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "agendado",
      "link": ""
     },
-    "fb-autopsia": {
-     "legenda": "A maior construtora do Brasil quebrou e deixou 42 mil famílias sem o apartamento que já tinham pago. A causa da morte estava no caixa. Parte 1 da série Autópsia.",
-     "hashtags": "#encol #falencia #historiadobrasil #autopsiadodinheiro",
+    "yt-boquenilce": {
+     "legenda": "Dancinha rápida no meio da rua 🍊\nEla leva jeito pra dança ou só pra confusão?",
+     "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "rascunho",
+     "status": "agendado",
+     "link": ""
+    },
+    "th-boquenilce": {
+     "legenda": "Dancinha rápida no meio da rua 🍊\nEla leva jeito pra dança ou só pra confusão?",
+     "hashtags": "#Boquenilce #Dancinha #NovelaDaBoquenilce #Humor",
+     "cta": "",
+     "capa": "",
+     "status": "agendado",
      "link": ""
     }
    },
-   "_ed": 1797803540901
+   "_ed": 1797855655421
   }
  ],
- "tarefas": [
-  {
-   "id": "t0",
-   "txt": "Criar a conta do TikTok @autopsiadodinheiro por e-mail (Adicionar conta > Cadastrar-se > aba E-mail)",
-   "tipo": "tarefa",
-   "dia": "2026-12-21",
-   "feito": true
-  },
-  {
-   "id": "t1",
-   "txt": "Montar o perfil: nome, bio, foto e conta pessoal (não comercial)",
-   "tipo": "tarefa",
-   "dia": "2026-12-21",
-   "feito": true
-  },
-  {
-   "id": "t2",
-   "txt": "Criar o canal no YouTube como Conta de Marca e confirmar o telefone no Studio",
-   "tipo": "tarefa",
-   "dia": "2026-12-22",
-   "feito": true
-  },
-  {
-   "id": "t3",
-   "txt": "Configurar a voz da narração no ElevenLabs (de preferência a sua voz clonada)",
-   "tipo": "tarefa",
-   "dia": "2026-12-22",
-   "feito": true
-  }
- ],
+ "tarefas": [],
  "reunioes": [],
  "respostas": [],
  "linha": {
-  "tt-autopsia": "Histórias reais de golpes, falências e bolhas do Brasil, contadas como laudo: causa da morte, sinais ignorados, a conta e quem pagou. Tom: sério, direto, sem sensacionalismo. Nunca dar dica de investimento. Nunca acusar pessoa sem condenação; usar \"investigado\" e \"suspeito\". Todo número com fonte."
+  "tt-boquenilce": "Novela de humor da Boquenilce: a limoeira do interior, a mãe, as visitas e as confusões do dia a dia. Vídeos curtos com pergunta no fim para puxar comentário."
  },
- "radar": {
-  "atualizado": 1797799942844,
-  "resumo": "Semana de 21 a 27/12: prazo da Casas Bahia, recorde de empresas em recuperação e golpes de férias.",
-  "passos": [
-   "Abra Sexta · Planejar semana e aceite as pautas sugeridas que quiser.",
-   "Abra cada pauta: o roteiro, a legenda e as hashtags já estão prontos.",
-   "Gere a narração no ElevenLabs, as cenas no Flow e edite o vídeo vertical (60 a 90 segundos).",
-   "Poste no TikTok e no YouTube Shorts. Use o botão Copiar para levar a legenda com as hashtags.",
-   "Marque Já postei na pauta. Se usou cena realista do Flow, ative o rótulo de conteúdo de IA."
-  ],
-  "itens": [
-   {
-    "tipo": "Empresa na UTI",
-    "titulo": "Casas Bahia: prazo do plano de recuperação termina em 24/12",
-    "porque": "O grupo pediu recuperação judicial em agosto e precisa entregar o plano à Justiça até 24/12. Estuda converter dívida em ações e ainda não fechou os termos.",
-    "angulo": "Explicar o que é recuperação judicial com o caso mais conhecido do momento (pauta pronta para quarta).",
-    "cuidado": "Não é falência. Os números da dívida variam entre fontes.",
-    "fontes": [
-     {
-      "nome": "Investidor10",
-      "url": "https://investidor10.com.br/noticias/casas-bahia-bhia3-avalia-converter-dividas-em-acoes-para-avancar-em-recuperacao-124493/"
-     },
-     {
-      "nome": "brapi (CVM)",
-      "url": "https://brapi.dev/news/plano-de-recuperacao-da-casas-bahia-segue-aberto-e-sera-apresentado-ate-289c784e"
-     }
-    ]
-   },
-   {
-    "tipo": "Dado da semana",
-    "titulo": "Recorde: 15,3 mil empresas em recuperação judicial ou falência",
-    "porque": "Levantamento da PreservaCred divulgado em 18/12: o Brasil fecha 2026 com cerca de 15,3 mil empresas nessa situação e mais de R$ 250 bilhões em dívidas. Em média, um pedido a cada três horas.",
-    "angulo": "Vídeo de retrospectiva: \"2026, o ano em que o Brasil quebrou mais\", com 3 casos do ano.",
-    "cuidado": "Tema puxado para a política por alguns sites. Ficar nos números, sem culpar governo ou partido.",
-    "fontes": [
-     {
-      "nome": "Folha Vitória",
-      "url": "https://www.folhavitoria.com.br/economia/brasil-fecha-o-ano-com-recorde-de-153-mil-empresas-em-recuperacao-e-falencia-e-r-250-bi-em-dividas/"
-     },
-     {
-      "nome": "SP Diário",
-      "url": "https://spdiario.com.br/noticias/economia/brasil-chega-a-153-mil-empresas-em-recuperacao-judicial-ou-falencia.html"
-     }
-    ]
-   },
-   {
-    "tipo": "Golpe da semana",
-    "titulo": "Falsa reserva de pousada termina em empréstimo de R$ 100 mil",
-    "porque": "Caso registrado em 18/12 no Paraná: Pix de R$ 971,10, pedido de biometria facial, oito transferências somando R$ 14.451 e empréstimo de R$ 100 mil no nome da vítima. Temporada de férias aumenta esse tipo de golpe.",
-    "angulo": "Mostrar o passo a passo do golpe e onde está a peça-chave (a biometria). Pauta pronta para terça.",
-    "cuidado": "Não identificar a vítima.",
-    "fontes": [
-     {
-      "nome": "Oeste Agora",
-      "url": "https://www.oesteagora.com.br/2026/12/19/golpe-em-falsa-reserva-de-pousada-gera-prejuizo-de-r-154-mil-e-emprestimo-de-r-100-mil/"
-     },
-     {
-      "nome": "O Presente",
-      "url": "https://www.opresente.com.br/policial/morador-entre-rios-oeste-golpe-falsa-pousada-emprestimo/"
-     }
-    ]
-   },
-   {
-    "tipo": "Investigação",
-    "titulo": "Operação Springfield: rede suspeita de movimentar R$ 261 milhões de golpes",
-    "porque": "Polícia Civil de SP cumpriu mandados em 16/12 contra rede suspeita de lavar dinheiro de golpes do falso advogado e do falso gerente bancário.",
-    "angulo": "\"Para onde vai o dinheiro do golpe\": como as contas de passagem funcionam.",
-    "cuidado": "Investigação em andamento: usar \"suspeitos\" e \"investigados\", sem nomes.",
-    "fontes": [
-     {
-      "nome": "Diário do Grande ABC",
-      "url": "https://www.dgabc.com.br/Noticia/4374870/rede-de-golpes-digitais-e-descoberta-no-grande-abc"
-     },
-     {
-      "nome": "Seu Crédito Digital",
-      "url": "https://seucreditodigital.com.br/operacao-springfield-golpes-eletronicos"
-     }
-    ]
-   },
-   {
-    "tipo": "Grande caso",
-    "titulo": "Banco Master: um ano depois da liquidação",
-    "porque": "Liquidado pelo Banco Central em 18/11/2025. Reportagens de novembro falam em rombo de R$ 76 bilhões e 11 instituições ligadas ao grupo liquidadas em 2026.",
-    "angulo": "Só a mecânica: como um banco pagava até 140% do CDI usando a garantia do FGC como propaganda.",
-    "cuidado": "Caso saturado, político e com processos em andamento. Evitar nomes de políticos e afirmações de culpa. Deixar para quando o canal tiver mais vídeos.",
-    "fontes": [
-     {
-      "nome": "BP Money",
-      "url": "https://bpmoney.com.br/economia/fraude-banco-master-prejuizo-76-bilhoes-um-ano/"
-     },
-     {
-      "nome": "Diário do Comércio",
-      "url": "https://diariodocomercio.com.br/legislacao/liquidacao-entenda-banco-master/"
-     }
-    ]
-   }
-  ],
-  "hashtags": [
-   {
-    "uso": "Golpes",
-    "tags": "#golpe #golpedopix #fraude #autopsiadodinheiro"
-   },
-   {
-    "uso": "Empresas e falências",
-    "tags": "#falencia #recuperacaojudicial #empresas #autopsiadodinheiro"
-   },
-   {
-    "uso": "Casos históricos",
-    "tags": "#historiadobrasil #anos90 #falencia #autopsiadodinheiro"
-   }
-  ],
-  "horarios": [
-   {
-    "dia": "Seg a sex",
-    "hora": "12h às 13h ou 19h às 21h"
-   },
-   {
-    "dia": "Sábado",
-    "hora": "10h às 12h"
-   },
-   {
-    "dia": "Domingo",
-    "hora": "18h às 20h"
-   }
-  ],
-  "horariosNota": "ESTIMATIVA para conta nova. Depois de 2 ou 3 semanas, o TikTok Studio mostra quando os seus seguidores estão ativos, e o agente passa a usar esses números.",
-  "avisos": [
-   "A conta @autopsiadodinheiro ainda precisa ser criada. As pautas de terça e quarta só saem se a conta existir até lá.",
-   "24 e 25/12 têm audiência imprevisível, por isso nenhuma pauta foi marcada nesses dias.",
-   "Hashtags: o agente não enxerga o volume interno do TikTok. Antes de postar, digite a hashtag na busca do app e veja se tem vídeos recentes."
-  ]
- }
+ "radar": null
 }

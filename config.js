@@ -4,6 +4,7 @@ const MARCAS = {
   buckley: { nome: 'Buckley', cor: '#173A2C', cor2: '#2E7A57', claro: '#E2EFE6', metricool: '' },
   wear: { nome: 'Romanno Wear', cor: '#111111', cor2: '#2A2A2A', claro: '#ECEFED', metricool: '8070522' },
   autopsia: { nome: 'Autópsia do Dinheiro', cor: '#14213D', cor2: '#243B6B', claro: '#FFF1DC', metricool: '' },
+  boquenilce: { nome: 'Boquenilce', cor: '#C2410C', cor2: '#EA580C', claro: '#FFF1E6', metricool: '9100995' },
 };
 
 // integ: 'metricool' (publica sozinho quando conectado), 'manual' (você posta; vídeo e legenda ficam prontos), 'pendente' (perfil a identificar).
@@ -24,6 +25,11 @@ const PERFIS = {
   'yt-autopsia': { marca: 'autopsia', rede: 'YouTube', nome: 'YouTube Shorts Autópsia do Dinheiro', integ: 'manual', conectado: true },
   'ig-autopsia': { marca: 'autopsia', rede: 'Instagram', nome: 'Instagram Autópsia do Dinheiro (@autopsiadodinheiro)', integ: 'manual', conectado: true, compartilhaEm: [] },
   'fb-autopsia': { marca: 'autopsia', rede: 'Facebook', nome: 'Facebook Autópsia do Dinheiro', integ: 'manual', conectado: true },
+  'tt-boquenilce': { marca: 'boquenilce', rede: 'TikTok', nome: 'TikTok Boquenilce (@boquenilceofcia)', integ: 'metricool', conectado: true },
+  'ig-boquenilce': { marca: 'boquenilce', rede: 'Instagram', nome: 'Instagram Boquenilce (@boquenilce_ofcia)', integ: 'metricool', conectado: true, compartilhaEm: [] },
+  'fb-boquenilce': { marca: 'boquenilce', rede: 'Facebook', nome: 'Facebook página Boquenilce', integ: 'metricool', conectado: true },
+  'yt-boquenilce': { marca: 'boquenilce', rede: 'YouTube', nome: 'YouTube Shorts Boquenilce (@boquenilceofcia)', integ: 'metricool', conectado: true },
+  'th-boquenilce': { marca: 'boquenilce', rede: 'Threads', nome: 'Threads Boquenilce (@boquenilce_ofcia)', integ: 'metricool', conectado: true },
 };
 
 const PAINEIS = {
@@ -42,10 +48,10 @@ const PAINEIS = {
     grupos: { wear: ['tt-wear', 'ig-wear', 'th-wear', 'fb-wear'] },
   },
   canal: {
-    titulo: 'Autópsia do Dinheiro',
+    titulo: 'Boquenilce',
     arquivo: 'data/canal.json',
     semanaCompleta: true,
-    grupos: { autopsia: ['tt-autopsia', 'yt-autopsia', 'ig-autopsia', 'fb-autopsia'] },
+    grupos: { boquenilce: ['tt-boquenilce', 'ig-boquenilce', 'fb-boquenilce', 'yt-boquenilce', 'th-boquenilce'] },
   },
 };
 
