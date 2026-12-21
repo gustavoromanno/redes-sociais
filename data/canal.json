@@ -1,5 +1,5 @@
 {
- "atualizado": 1797808591699,
+ "atualizado": 1797812406558,
  "pautas": [
   {
    "id": "aut-pousada",
@@ -61,12 +61,14 @@
    "dia": "2026-12-23",
    "hora": "12:30",
    "video": "",
-   "notas": "ATENÇÃO: conferir na manhã do post se o plano já foi entregue. Se já foi, trocar o gancho para \"o que tem no plano\".\nNão é falência: é recuperação judicial. Não dizer que a empresa quebrou.\nO valor da dívida varia entre fontes (R$ 15,5 bi a R$ 17,3 bi). Usar R$ 17,3 bi (informado no pedido) e dizer \"cerca de\".\nFontes: https://investidor10.com.br/noticias/casas-bahia-bhia3-avalia-converter-dividas-em-acoes-para-avancar-em-recuperacao-124493/ · https://brapi.dev/news/casas-bahia-atrasa-rescisoes-de-5-062-demitidos-e-tem-ate-24-b178622e · https://www.correio24horas.com.br/brasil/justica-autoriza-recuperacao-judicial-da-casas-bahia-veja-o-que-muda-1026",
-   "roteiro": "GANCHO (0-3s): A Casas Bahia tem até 24 de dezembro pra mostrar à Justiça como vai pagar cerca de R$ 17 bilhões.\n\n(3-15s) Em agosto, o grupo pediu recuperação judicial. No mesmo mês, fechou 302 lojas e demitiu mais de 5 mil pessoas.\n\n(15-40s) Recuperação judicial não é falência. É a UTI das empresas: a Justiça segura as cobranças por um tempo e a empresa tem que apresentar um plano dizendo quanto vai pagar, em quanto tempo e com que desconto. Esse plano vai pra uma assembleia de quase 25 mil credores, e são eles que votam.\n\n(40-60s) Uma das ideias na mesa é trocar dívida por ações: o credor deixa de receber dinheiro e vira sócio. Só a Whirlpool, dona da Brastemp e da Consul, tem cerca de R$ 800 milhões pra receber.\n\n(60-75s) Se os credores aprovarem, a empresa ganha tempo. Se rejeitarem, a recuperação pode virar falência. Por enquanto, o paciente está vivo. A gente volta quando sair o plano.\n\nFECHO: Autópsia do Dinheiro. Segue pra ver o próximo laudo.",
-   "feito": {},
+   "notas": "ATENÇÃO: na quarta de manhã, conferir se o plano já foi entregue. Se já foi, trocar o gancho para \"o que tem no plano\".\nNão é falência: é recuperação judicial. Não dizer que a empresa quebrou.\nNúmeros com fontes divergentes: dívida (R$ 15,5 bi a R$ 17,3 bi, usar \"cerca de R$ 17 bilhões\"), lojas fechadas (298 ou 302, usar \"quase 300\"), demitidos (cerca de 3 mil a 5.062, usar \"milhares\").\nFontes: https://investidor10.com.br/noticias/casas-bahia-bhia3-avalia-converter-dividas-em-acoes-para-avancar-em-recuperacao-124493/ · https://bmcnews.com.br/economia/justica-autoriza-recuperacao-judicial-do-grupo-casas-bahia/ · https://gazetamercantil.com/casas-bahia-bhia3-conversao-dividas-acoes-recuperacao-judicial · https://www.gazetasp.com.br/economia/casas-bahia-consegue-aval-para-iniciar-recuperacao-judicial-mas-tem-30-dias-para-entregar-documentos-sob-risco-de-perder-autorizacao-da-justica/\nCenas (Flow), vídeo 9:16, sem logotipos nem marcas reais:\nCena 1 - Loja fechando: Large electronics and home appliance store at night, metal shutter half closed, empty aisles, flickering fluorescent lights, slow push-in, cinematic, vertical 9:16, no logos, no readable text\nCena 2 - Martelo da Justiça: Judge's gavel striking down on a thick stack of financial documents, slow motion, dramatic side light, dark wood, cinematic, vertical 9:16, no readable text\nCena 3 - UTI: Hospital ICU heart monitor beeping in a dark room, next to it a screen with a red falling chart, cold blue and red light, slow dolly, cinematic, vertical 9:16, no readable text\nCena 4 - Credores: Crowded meeting room with many businesspeople around a long table, documents and laptops, tense negotiation, overhead slow camera move, cinematic, vertical 9:16, no logos, no readable text\nCena 5 - Dívida vira ação: Close-up of two hands exchanging a stack of unpaid invoices for elegant share certificates across a desk, warm light, shallow depth of field, cinematic, vertical 9:16, no readable text",
+   "roteiro": "GANCHO (0-5s) · cena 1 · texto na tela: PRAZO 24/12 · R$ 17 BI\nA Casas Bahia tem até quinta-feira, véspera de Natal, pra mostrar à Justiça como vai pagar cerca de R$ 17 bilhões.\n\nCONTEXTO (5-15s) · cena 1\nEm agosto, o grupo pediu recuperação judicial. Antes disso, já tinha fechado quase 300 lojas e demitido milhares de funcionários.\n\nO QUE É RJ (15-30s) · cena 3 · texto na tela: RECUPERAÇÃO JUDICIAL ≠ FALÊNCIA\nMas recuperação judicial não é falência. É a UTI das empresas. A Justiça segura as cobranças por um tempo, e a empresa tem que apresentar um plano: quanto vai pagar, em quanto tempo e com que desconto.\n\nO PROCESSO (30-40s) · cena 2 + cena 4\nEm outubro, a Justiça autorizou o processo. Agora vem a parte difícil: o plano vai pra uma assembleia, e quem vota são os credores.\n\nDÍVIDA EM AÇÕES (40-53s) · cena 5 · texto na tela: DÍVIDA → AÇÕES / WHIRLPOOL ~R$ 800 MI\nUma das ideias na mesa é trocar dívida por ações. O credor deixa de receber dinheiro e vira sócio. Só a Whirlpool, dona da Brastemp e da Consul, tem cerca de R$ 800 milhões pra receber.\n\nDESFECHO (53-65s) · cena 3 · texto na tela: APROVA = FÔLEGO / REJEITA = PODE VIRAR FALÊNCIA\nSe os credores aprovarem, a empresa ganha tempo pra respirar. Se rejeitarem, a recuperação pode virar falência. Por enquanto, o paciente está vivo, mas está na UTI. Quando o plano sair, a gente abre o prontuário.\n\nFECHO (65-72s) · marca\nIsso foi a Autópsia do Dinheiro. Toda semana, um golpe ou uma quebra, dissecados.",
+   "feito": {
+    "roteiro": true
+   },
    "destinos": {
     "tt-autopsia": {
-     "legenda": "Recuperação judicial não é falência, mas é a UTI. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
+     "legenda": "Recuperação judicial não é falência, mas é a UTI das empresas. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
      "hashtags": "#casasbahia #recuperacaojudicial #empresas #autopsiadodinheiro",
      "cta": "",
      "capa": "",
@@ -74,7 +76,7 @@
      "link": ""
     },
     "yt-autopsia": {
-     "legenda": "Casas Bahia: o prazo de 24/12 explicado em 1 minuto | Autópsia do Dinheiro",
+     "legenda": "Casas Bahia na UTI: o prazo de 24/12 explicado | Autópsia do Dinheiro",
      "hashtags": "#casasbahia #shorts #autopsiadodinheiro",
      "cta": "",
      "capa": "",
@@ -82,7 +84,7 @@
      "link": ""
     },
     "ig-autopsia": {
-     "legenda": "Recuperação judicial não é falência, mas é a UTI. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
+     "legenda": "Recuperação judicial não é falência, mas é a UTI das empresas. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
      "hashtags": "#casasbahia #recuperacaojudicial #empresas #autopsiadodinheiro",
      "cta": "",
      "capa": "",
@@ -90,7 +92,7 @@
      "link": ""
     },
     "fb-autopsia": {
-     "legenda": "Recuperação judicial não é falência, mas é a UTI. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
+     "legenda": "Recuperação judicial não é falência, mas é a UTI das empresas. A Casas Bahia tem até 24/12 pra entregar o plano que os credores vão votar. Você trocaria o que tem pra receber por ações?",
      "hashtags": "#casasbahia #recuperacaojudicial #empresas #autopsiadodinheiro",
      "cta": "",
      "capa": "",
@@ -98,7 +100,7 @@
      "link": ""
     }
    },
-   "_ed": 1797803540901
+   "_ed": 1797812406558
   },
   {
    "id": "aut-encol",
