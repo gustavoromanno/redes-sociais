@@ -269,7 +269,7 @@ const PAGINAS = {
     <h2>Em alta agora</h2>
     ${(r.itens || []).map(i => `<div class="card radar-item"><div class="cardhead"><h3>${esc(i.titulo)}</h3><span class="tag">${esc(i.tipo || '')}</span></div>
       <p class="pre">${esc(i.porque)}</p>
-      ${i.angulo ? `<p><b>Ângulo Autópsia:</b> ${esc(i.angulo)}</p>` : ''}
+      ${i.angulo ? `<p><b>Ângulo:</b> ${esc(i.angulo)}</p>` : ''}
       ${i.cuidado ? `<p class="alerta manual">Cuidado: ${esc(i.cuidado)}</p>` : ''}
       <div class="row">${(i.fontes || []).map(f => `<a class="link" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nome)} ↗</a>`).join(' · ')}</div></div>`).join('')}
     <div class="duas">

@@ -1,5 +1,5 @@
 {
- "atualizado": 1797855655422,
+ "atualizado": 1797855927406,
  "pautas": [
   {
    "id": "boq-01",
@@ -1239,6 +1239,87 @@
     }
    },
    "_ed": 1797855655421
+  },
+  {
+   "id": "boq-sug-2016",
+   "grupo": "boquenilce",
+   "titulo": "Boquenilce em 2016 x Boquenilce em 2026",
+   "formato": "Reels",
+   "etapa": "pauta",
+   "dia": "",
+   "hora": "",
+   "video": "",
+   "notas": "",
+   "roteiro": "",
+   "feito": {},
+   "destinos": {},
+   "sugestao": {
+    "dia": "2026-12-26",
+    "hora": "17:00",
+    "destinos": [
+     "tt-boquenilce",
+     "ig-boquenilce",
+     "fb-boquenilce",
+     "yt-boquenilce",
+     "th-boquenilce"
+    ],
+    "motivo": "Pega a trend número 1 do mundo no TikTok enquanto ela ainda está quente."
+   },
+   "_ed": 1797855927406
+  },
+  {
+   "id": "boq-sug-morango",
+   "grupo": "boquenilce",
+   "titulo": "A Boquenilce tentou fazer morango cravejado",
+   "formato": "Reels",
+   "etapa": "pauta",
+   "dia": "",
+   "hora": "",
+   "video": "",
+   "notas": "",
+   "roteiro": "",
+   "feito": {},
+   "destinos": {},
+   "sugestao": {
+    "dia": "2026-12-27",
+    "hora": "13:00",
+    "destinos": [
+     "tt-boquenilce",
+     "ig-boquenilce",
+     "fb-boquenilce",
+     "yt-boquenilce",
+     "th-boquenilce"
+    ],
+    "motivo": "Morango cravejado foi a maior tendência do TikTok Brasil em 2026."
+   },
+   "_ed": 1797855927406
+  },
+  {
+   "id": "boq-sug-natalina",
+   "grupo": "boquenilce",
+   "titulo": "O comercial de Natal da mercearia deu tudo errado",
+   "formato": "Reels",
+   "etapa": "pauta",
+   "dia": "",
+   "hora": "",
+   "video": "",
+   "notas": "",
+   "roteiro": "",
+   "feito": {},
+   "destinos": {},
+   "sugestao": {
+    "dia": "2026-12-27",
+    "hora": "17:00",
+    "destinos": [
+     "tt-boquenilce",
+     "ig-boquenilce",
+     "fb-boquenilce",
+     "yt-boquenilce",
+     "th-boquenilce"
+    ],
+    "motivo": "Puxa a nostalgia dos memes de Natal que voltam todo dezembro."
+   },
+   "_ed": 1797855927406
   }
  ],
  "tarefas": [],
@@ -1247,5 +1328,94 @@
  "linha": {
   "tt-boquenilce": "Novela de humor da Boquenilce: a limoeira do interior, a mãe, as visitas e as confusões do dia a dia. Vídeos curtos com pergunta no fim para puxar comentário."
  },
- "radar": null
+ "radar": {
+  "atualizado": 1797855927406,
+  "resumo": "Semana de 21 a 27/12: Natal, retrospectiva do TikTok 2026 e a fila acabando em 26/12.",
+  "passos": [
+   "Leia o que está em alta e os seus números logo abaixo.",
+   "Abra Sexta · Planejar semana e aceite as pautas sugeridas que quiser para 26 e 27/12.",
+   "Produza o vídeo vertical da Boquenilce e coloque o link na pauta.",
+   "Agende: TikTok pelo Metricool, Instagram, Facebook e Threads pelo Business Suite, YouTube pelo YouTube Studio.",
+   "Termine sempre com uma pergunta na legenda: é o que puxa comentário."
+  ],
+  "itens": [
+   {
+    "tipo": "Seus números",
+    "titulo": "Instagram está entregando para gente nova; TikTok ainda devagar",
+    "porque": "No Instagram, o vídeo 1 foi de 65 para 865 visualizações em cerca de meia hora, quase todas de quem não segue a conta. No Metricool, o Instagram teve alcance de 124 em 20/12. No TikTok foram 523 visualizações em 20/12 e 69 hoje até a última leitura.",
+    "angulo": "Manter o ritmo no Instagram e testar no TikTok começo mais rápido (a confusão já no primeiro segundo) e texto na tela.",
+    "cuidado": "O Metricool ainda não trouxe as métricas por vídeo. Os números de hoje estão incompletos.",
+    "fontes": [
+     {
+      "nome": "Metricool",
+      "url": "https://app.metricool.com/"
+     }
+    ]
+   },
+   {
+    "tipo": "Trend do ano",
+    "titulo": "Retrospectiva TikTok 2026: \"2026 é o novo 2016\", morango cravejado e Six Seven",
+    "porque": "O TikTok publicou em 4/12 a retrospectiva do ano. No mundo, a trend número 1 foi \"2026 é o novo 2016\", de relembrar coisas de dez anos atrás. No Brasil, a maior tendência foi o morango cravejado, e a dancinha do Six Seven também entrou na lista.",
+    "angulo": "Boquenilce em 2016 x Boquenilce em 2026; a Boquenilce tentando fazer morango cravejado e a mãe reclamando da bagunça; a dancinha do Six Seven no meio da rua.",
+    "cuidado": "Trend de retrospectiva perde força depois da virada. Melhor postar até 31/12.",
+    "fontes": [
+     {
+      "nome": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/mundo/retrospectiva-tik-tok-veja-o-que-fez-sucesso-em-2026"
+     },
+     {
+      "nome": "ICL Notícias",
+      "url": "https://iclnoticias.com.br/?p=137269"
+     },
+     {
+      "nome": "Cut.Pro",
+      "url": "https://cut.pro/pt-BR/blog/tiktok-retrospectiva-2026-trends-brasil"
+     }
+    ]
+   },
+   {
+    "tipo": "Meme de Natal",
+    "titulo": "Os clássicos voltam todo dezembro: \"Valeu, Natalina!\" e \"chega a manteiga derrete\"",
+    "porque": "Os dois memes de Natal mais conhecidos nasceram em comerciais de cidades do Nordeste (Panificadora Alfa, em Codó-MA, e Rabelo Supermercado, em Russas-CE) e voltam a circular todo fim de ano.",
+    "angulo": "Boquenilce gravando o comercial de Natal da mercearia do interior, com a mãe dirigindo e tudo dando errado.",
+    "cuidado": "Use áudios da biblioteca do próprio app. Não suba o áudio original do comercial por conta própria.",
+    "fontes": [
+     {
+      "nome": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/brasil/2024/12/20/do-valeu-natalina-ate-o-chega-a-manteiga-derrete-relembre-memes-classicos-de-natal.html"
+     }
+    ]
+   }
+  ],
+  "hashtags": [
+   {
+    "uso": "Toda postagem",
+    "tags": "#Boquenilce #NovelaDaBoquenilce #Humor"
+   },
+   {
+    "uso": "Família e interior",
+    "tags": "#Mae #Familia #Interior #Boquenilce"
+   },
+   {
+    "uso": "Natal e fim de ano",
+    "tags": "#Natal #FelizNatal #Retrospectiva2026 #Boquenilce"
+   }
+  ],
+  "horarios": [
+   {
+    "dia": "Todos os dias",
+    "hora": "8h, 13h, 17h e 21h (horários da fila atual)"
+   },
+   {
+    "dia": "24 e 25/12",
+    "hora": "Audiência imprevisível: o vídeo de Natal das 21h de 24/12 é o principal"
+   }
+  ],
+  "horariosNota": "ESTIMATIVA para conta nova. Quando o Metricool sincronizar as métricas por vídeo, dá para comparar os quatro horários e ficar com os melhores.",
+  "avisos": [
+   "A fila do Metricool termina em 26/12 às 8h. De 26/12 à tarde até 31/12 não há nada agendado.",
+   "O plano Free do Metricool permite 20 publicações por mês e a fila tem 21. Confira o último vídeo em 26/12 às 8h30.",
+   "Instagram, Facebook e Threads vão para o Business Suite e o YouTube para o YouTube Studio. Quando o Muse terminar, os status deste painel precisam ser atualizados."
+  ]
+ }
 }
