@@ -1,5 +1,5 @@
 {
- "atualizado": 1797941431288,
+ "atualizado": 1797941471277,
  "pautas": [
   {
    "id": "boq-01",
@@ -1368,6 +1368,21 @@
     }
    },
    "_ed": 1797941431288
+  },
+  {
+   "id": "boq-sophia-riodoscedros",
+   "grupo": "boquenilce",
+   "titulo": "Boquenilce come feijoada com muita calabresa em Rio dos Cedros (pedido da Sophia)",
+   "formato": "Reels",
+   "etapa": "pauta",
+   "dia": "",
+   "hora": "",
+   "video": "",
+   "notas": "Pedido da Sophia (seguidora que comenta todo dia), nos comentários do capítulo 2, em 21/12/2026.\nReferência de imagem: Boquenilce corpo inteiro.png. Vozes no ElevenLabs, montagem no CapCut, marcar \"Conteúdo gerado por IA\".\nAntes de postar: confirmar o nome \"Rio Ada\" (não verificado; o prompt descreve o rio sem nome) e perguntar à Sophia se ela quer ser marcada.\nIdeia de série: \"Boquenilce visita sua cidade\".",
+   "roteiro": "CLIPE 1 · CHEGADA (8s)\nFala: \"Sophia, cheguei em Rio dos Cedros! Me disseram que aqui tem a feijoada mais caprichada de Santa Catarina.\"\nPrompt Flow: Mantenha a personagem da referência idêntica: rosto, cabelo, presilhas, folha, moletom verde-limão, short jeans e pulseiras. Animação 3D com acabamento de cinema, vertical 9:16. Boquenilce chega animada à beira de um rio de água escura e calma, cercado de mata verde e morros, numa cidade pequena do interior de Santa Catarina, com casas de estilo enxaimel ao fundo. Ela abre os braços, olha para a câmera e fala sorrindo. Luz de meio-dia. Sem texto, sem legenda, sem logotipo.\n\nCLIPE 2 · A FEIJOADA (8s)\nFala: \"Moço, pode caprichar na calabresa. Não, mais. MAIS!\"\nPrompt Flow: Mesma personagem, roupa e cenário da referência. Animação 3D, vertical 9:16. Mesa de madeira rústica ao ar livre, perto do rio. Uma panela de barro de feijoada fumegante é colocada na frente da Boquenilce, e alguém fora da cena vai jogando cada vez mais rodelas de calabresa até a panela transbordar. Ela bate palmas e dá risada. Sem texto, sem legenda, sem logotipo.\n\nCLIPE 3 · FINAL (8s)\nFala: \"Sophia... não conta pra Mainha onde eu tô.\"\nPrompt Flow: Mesma personagem e cenário. Animação 3D, vertical 9:16. Boquenilce termina a feijoada, com o prato vazio e a barriga estufada, e se deita numa espreguiçadeira na beira do rio. Ela olha para a câmera com cara de satisfeita e sonolenta. Câmera parada. Sem texto, sem legenda, sem logotipo.\n\nLEGENDA\nPedido da @[usuário da Sophia] 🍊 Boquenilce foi pra Rio dos Cedros comer feijoada e exagerou na calabresa 😂 Pra onde ela vai no próximo capítulo? Comenta aí! #boquenilce #novelinha #riodoscedros #santacatarina #feijoada",
+   "feito": {},
+   "destinos": {},
+   "_ed": 1797941471277
   }
  ],
  "tarefas": [],
