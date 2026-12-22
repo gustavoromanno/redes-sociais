@@ -8,7 +8,7 @@ button, input, select, textarea { font: inherit }
 .lateral { width: 270px; flex: none; background: var(--marca); color: #fff; padding: 26px 16px; position: sticky; top: 0; height: 100vh; overflow-y: auto; display: flex; flex-direction: column; transition: background .3s }
 .logo { font-size: 27px; font-weight: 700; letter-spacing: -.5px; padding: 0 10px 14px; line-height: 1 }
 .logo small { display: block; font-size: 10px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(--prata); margin-top: 6px }
-.paineis { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: rgba(255,255,255,.08); border-radius: 12px; padding: 4px; margin: 6px 4px 14px }
+.paineis { display: flex; background: rgba(255,255,255,.08); border-radius: 12px; padding: 4px; margin: 6px 4px 14px }
 .paineis a { flex: 1; text-align: center; padding: 6px 4px; border-radius: 9px; font-size: 13px; color: rgba(255,255,255,.7) }
 .paineis a.on { background: #fff; color: var(--marca); font-weight: 600 }
 #menu .sec { font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--prata); margin: 16px 12px 6px; font-weight: 600 }

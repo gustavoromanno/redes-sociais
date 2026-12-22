@@ -1,7 +1,7 @@
 # Central de Conteúdo — Romanno, Buckley e Afiliados
 
-- `index.html` — Romanno Tecnologia + Buckley (filtro por marca, cores de cada marca)
-- `afiliados.html` — Romanno Wear (vídeos por produto)
+- `index.html` — abre direto o painel da Boquenilce. O menu mostra só Boquenilce e Corretor.
+- Guardados fora do menu (dados preservados): `marcas.html` (Romanno + Buckley) e `afiliados.html` (Romanno Wear)
 - `corretor.html` — corretor de imóveis (TikTok, Instagram, Facebook e YouTube Shorts). Pautas em `data/corretor.json`, números nos perfis `*-corretor` de `data/metricas.json`
 - `canal.html` — canal Boquenilce (TikTok, Instagram, Facebook, YouTube Shorts e Threads), marca 9100995 no Metricool. O que era da Autópsia do Dinheiro está guardado em `data/canal-autopsia.json`
 - `config.js` — marcas, cores, perfis, integração e marca no Metricool
