@@ -100,6 +100,14 @@ const api = (method, body) => fetch(`https://api.github.com/repos/${repo()}/cont
   headers: { Authorization: `Bearer ${localStorage.getItem('rs-token')}`, Accept: 'application/vnd.github+json' },
   body: body && JSON.stringify(body),
 });
+// lê um arquivo direto do GitHub (sem esperar o GitHub Pages publicar); se falhar, usa o do site
+async function lerFresco(caminho) {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${repo()}/contents/${caminho}?t=${Date.now()}`, { cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } });
+    if (r.ok) return await r.json();
+  } catch { }
+  return (await fetch(`${caminho}?${Date.now()}`, { cache: 'no-store' })).json();
+}
 async function baixar() {
   try {
     let remoto;
@@ -107,11 +115,11 @@ async function baixar() {
       const r = await api('GET'); if (!r.ok) throw r.status;
       const j = await r.json(); sha = j.sha;
       remoto = JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g, '')))));
-    } else remoto = await (await fetch(`${P.arquivo}?${Date.now()}`)).json();
+    } else remoto = await lerFresco(P.arquivo);
     if ((remoto.atualizado || 0) > (db.base || 0)) { db = mesclar(migrar(remoto), db); localStorage.setItem(KEY, JSON.stringify(db)); }
     aviso('');
   } catch (e) { aviso(`Não consegui ler ${P.arquivo} do GitHub (${e}). Usando a cópia deste aparelho.`); }
-  try { metr = await (await fetch(`data/metricas.json?${Date.now()}`)).json(); } catch { }
+  try { metr = await lerFresco('data/metricas.json'); } catch { }
   desenhar();
 }
 // o que chegou do GitHub manda; por cima, só o que foi mexido neste aparelho depois da última leitura
@@ -520,7 +528,7 @@ const PAGINAS = {
 function analise(rede) {
   const ids = perfisDoPainel().filter(id => PERFIS[id].rede === rede);
   const tabs = `<div class="tabs">${[7, 14, 30, 90].map(d => `<button data-periodo="${d}" class="${periodo === d ? 'on' : ''}">${d} dias</button>`).join('')}</div>`;
-  return cabeca('Análise', `${rede}.`, `Os números chegam sozinhos: o Claude lê o Metricool todo dia e grava em data/metricas.json.${metr.atualizado ? ' Última leitura: ' + new Date(metr.atualizado).toLocaleString('pt-BR') + '.' : ''}`, tabs) +
+  return cabeca('Análise', `${rede}.`, `Os números chegam sozinhos: o Claude lê o Supermetrics (Instagram e TikTok) e o Metricool (as outras redes) às 8h47, 13h47 e 19h47 e grava em data/metricas.json.${metr.atualizado ? ' Última leitura: ' + new Date(metr.atualizado).toLocaleString('pt-BR') + '.' : ''}`, tabs) +
     ids.map(id => {
       const m = metr.perfis?.[id], f = PERFIS[id];
       if (!m) return f.conectado ? `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Conectado ao Metricool. Os primeiros números aparecem quando o Metricool terminar a coleta (até 24 h depois da conexão).</p></div>` : `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Sem dados ainda: este perfil precisa estar conectado no Metricool.</p><a class="btn" href="#contas">Conectar →</a></div>`;
