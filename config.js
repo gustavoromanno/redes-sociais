@@ -57,12 +57,18 @@ const PAINEIS = {
     titulo: 'Boquenilce',
     arquivo: 'data/canal.json',
     semanaCompleta: true,
+    metas: { inicio: '2026-12-21', fim: '2027-01-19', itens: [
+      { rede: 'Instagram', tipo: 'seguidores', alvo: 10000 }, { rede: 'TikTok', tipo: 'seguidores', alvo: 10000 },
+      { rede: 'Instagram', tipo: 'visualizacoes', alvo: 100000 }, { rede: 'TikTok', tipo: 'visualizacoes', alvo: 100000 }] },
     grupos: { boquenilce: ['tt-boquenilce', 'ig-boquenilce', 'fb-boquenilce', 'yt-boquenilce', 'th-boquenilce'] },
   },
   corretor: {
     titulo: 'Corretor',
     arquivo: 'data/corretor.json',
     semanaCompleta: true,
+    metas: { inicio: '2026-12-21', fim: '2027-01-19', itens: [
+      { rede: 'Instagram', tipo: 'seguidores', alvo: 10000 }, { rede: 'TikTok', tipo: 'seguidores', alvo: 10000 },
+      { rede: 'Instagram', tipo: 'visualizacoes', alvo: 100000 }, { rede: 'TikTok', tipo: 'visualizacoes', alvo: 100000 }] },
     grupos: { corretor: ['tt-corretor', 'ig-corretor', 'fb-corretor', 'yt-corretor'] },
   },
 };

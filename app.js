@@ -137,7 +137,7 @@ function aviso(txt, erro) { const a = $('#aviso'); a.textContent = txt; a.classN
 
 // ---------- ícones ----------
 const ICO = {
-  visao: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tarefas: 'M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01',
+  visao: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', metas: 'M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 12m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0-2 0', tarefas: 'M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01',
   cronograma: 'M3 5h18v16H3zM3 10h18M8 3v4M16 3v4', banco: 'M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z',
   producao: 'M3 3h5v18H3zM10 3h5v12h-5zM17 3h4v8h-4z', planejar: 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z',
   revisar: 'M20 6 9 17l-5-5', fiscal: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2', feed: 'M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18',
@@ -149,7 +149,7 @@ const ICO = {
 const ico = k => `<svg viewBox="0 0 24 24" class="ico"><path d="${ICO[k]}"/></svg>`;
 
 const MENU = [
-  ['Geral', [['visao', 'Visão geral'], ['tarefas', 'Tarefas e anotações'], ['cronograma', 'Cronograma'], ['banco', 'Banco de pautas'], ['producao', 'Produção'], ['feed', 'Prévia do feed']]],
+  ['Geral', [['visao', 'Visão geral'], ...(P.metas ? [['metas', 'Metas']] : []), ['tarefas', 'Tarefas e anotações'], ['cronograma', 'Cronograma'], ['banco', 'Banco de pautas'], ['producao', 'Produção'], ['feed', 'Prévia do feed']]],
   ['Rotina', [['planejar', 'Sexta · Planejar semana'], ['revisar', 'Sábado · Revisar e agendar'], ['fiscal', 'Semana · Fiscal de post']]],
   ['Análise', ['Instagram', 'TikTok', 'Facebook', 'YouTube', 'Threads'].filter(r => Object.values(P.grupos).flat().some(id => PERFIS[id]?.rede === r)).map(r => [r.toLowerCase(), r])],
   ['Próximas etapas', [['reunioes', 'Reuniões'], ['whatsapp', 'WhatsApp'], ['ingles', 'Versão em inglês']]],
@@ -227,6 +227,29 @@ function miniCal() {
 }
 
 const PAGINAS = {
+  metas() {
+    const M = P.metas, hoje = ymd(new Date()), dia = s => new Date(s + 'T12:00');
+    const total = Math.round((dia(M.fim) - dia(M.inicio)) / 864e5) + 1;
+    const passados = Math.min(total, Math.max(1, Math.round((dia(hoje) - dia(M.inicio)) / 864e5) + 1));
+    const restam = Math.max(1, Math.round((dia(M.fim) - dia(hoje)) / 864e5) + 1);
+    const milhar = n => Math.round(n).toLocaleString('pt-BR');
+    const ids = rede => perfisDoPainel().filter(id => PERFIS[id].rede === rede);
+    const valor = it => ids(it.rede).reduce((s, id) => { const m = metr.perfis?.[id]; if (!m) return s;
+      return s + (it.tipo === 'seguidores' ? (m.seguidores || 0) : (m.serie || []).filter(x => x.dia >= M.inicio && x.dia <= M.fim).reduce((t, x) => t + (x.visualizacoes || 0), 0)); }, 0);
+    const card = it => {
+      const atual = valor(it), falta = Math.max(0, it.alvo - atual), pct = Math.min(100, atual / it.alvo * 100), porDia = Math.ceil(falta / restam);
+      const ritmo = atual / passados, previsto = it.tipo === 'visualizacoes' ? ritmo * total : null;
+      const ok = falta === 0, noRitmo = previsto !== null ? previsto >= it.alvo : null;
+      return `<div class="card meta ${ok ? 'feita' : ''}"><div class="meta-topo"><span class="rede r-${it.rede.toLowerCase()}">${it.rede[0]}</span><div><b>${it.tipo === 'seguidores' ? 'Seguidores' : 'Visualizações'} no ${it.rede}</b><span class="muted">Meta: ${milhar(it.alvo)}</span></div></div>
+        <div class="meta-num"><b>${milhar(atual)}</b><span>${pct.toFixed(pct < 10 ? 1 : 0).replace('.', ',')}%</span></div>
+        <div class="meta-barra"><i style="width:${Math.max(pct, 1)}%"></i><em style="left:${passados / total * 100}%" title="Onde deveria estar hoje"></em></div>
+        <div class="meta-info"><div><span>Faltam</span><b>${ok ? 'Meta batida!' : milhar(falta)}</b></div><div><span>Por dia até ${dataCurta(M.fim)}</span><b>${ok ? '—' : milhar(porDia)}</b></div></div>
+        ${previsto !== null && !ok ? `<p class="meta-ritmo ${noRitmo ? 'bom' : 'ruim'}">${noRitmo ? 'No ritmo' : 'Abaixo do ritmo'}: média de ${milhar(ritmo)} por dia, chegaria a ${milhar(previsto)}.</p>` : ''}</div>`;
+    };
+    return cabeca('Metas', 'Metas de monetização.', `Desafio de ${total} dias: de ${dataCurta(M.inicio)} a ${dataCurta(M.fim)}. Hoje é o dia ${passados}, faltam ${restam} dias. Seguidores contam o total do perfil; visualizações contam só o que entrou desde ${dataCurta(M.inicio)}.`) + `
+    <div class="metas">${M.itens.map(card).join('')}</div>
+    <p class="muted">A marquinha na barra mostra onde deveria estar hoje para bater a meta no prazo. Os números vêm da leitura automática (Supermetrics e Metricool).</p>`;
+  },
   visao() {
     const hoje = ymd(new Date());
     const hojeP = visiveis().filter(p => p.dia === hoje);
