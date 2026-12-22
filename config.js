@@ -5,6 +5,7 @@ const MARCAS = {
   wear: { nome: 'Romanno Wear', cor: '#111111', cor2: '#2A2A2A', claro: '#ECEFED', metricool: '8070522' },
   autopsia: { nome: 'Autópsia do Dinheiro', cor: '#14213D', cor2: '#243B6B', claro: '#FFF1DC', metricool: '' },
   boquenilce: { nome: 'Boquenilce', cor: '#C2410C', cor2: '#EA580C', claro: '#FFF1E6', metricool: '9100995' },
+  corretor: { nome: 'Corretor', cor: '#1E3A5F', cor2: '#2F5D8A', claro: '#E6EEF6', metricool: '' },
 };
 
 // integ: 'metricool' (publica sozinho quando conectado), 'manual' (você posta; vídeo e legenda ficam prontos), 'pendente' (perfil a identificar).
@@ -30,6 +31,11 @@ const PERFIS = {
   'fb-boquenilce': { marca: 'boquenilce', rede: 'Facebook', nome: 'Facebook página Boquenilce', integ: 'manual', conectado: true },
   'yt-boquenilce': { marca: 'boquenilce', rede: 'YouTube', nome: 'YouTube Shorts Boquenilce (@boquenilceofcia)', integ: 'manual', conectado: true },
   'th-boquenilce': { marca: 'boquenilce', rede: 'Threads', nome: 'Threads Boquenilce (@boquenilce_ofcia)', integ: 'manual', conectado: true },
+  // Corretor de imóveis: troque o nome pelo @ de cada perfil e marque conectado: true quando ligar no Supermetrics/Metricool.
+  'tt-corretor': { marca: 'corretor', rede: 'TikTok', nome: 'TikTok do corretor (a conectar)', integ: 'manual', conectado: false },
+  'ig-corretor': { marca: 'corretor', rede: 'Instagram', nome: 'Instagram do corretor (a conectar)', integ: 'manual', conectado: false, compartilhaEm: [] },
+  'fb-corretor': { marca: 'corretor', rede: 'Facebook', nome: 'Facebook do corretor (a conectar)', integ: 'manual', conectado: false },
+  'yt-corretor': { marca: 'corretor', rede: 'YouTube', nome: 'YouTube Shorts do corretor (a conectar)', integ: 'manual', conectado: false },
 };
 
 const PAINEIS = {
@@ -52,6 +58,12 @@ const PAINEIS = {
     arquivo: 'data/canal.json',
     semanaCompleta: true,
     grupos: { boquenilce: ['tt-boquenilce', 'ig-boquenilce', 'fb-boquenilce', 'yt-boquenilce', 'th-boquenilce'] },
+  },
+  corretor: {
+    titulo: 'Corretor',
+    arquivo: 'data/corretor.json',
+    semanaCompleta: true,
+    grupos: { corretor: ['tt-corretor', 'ig-corretor', 'fb-corretor', 'yt-corretor'] },
   },
 };
 
