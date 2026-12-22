@@ -1,5 +1,5 @@
 {
- "atualizado": 1797940365420,
+ "atualizado": 1797941431288,
  "pautas": [
   {
    "id": "boq-01",
@@ -89,8 +89,8 @@
      "hashtags": "#Boquenilce #Viagem #Dunas #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "falhou",
-     "link": ""
+     "status": "publicado",
+     "link": "https://www.instagram.com/reel/DhN4kU1OUGx/"
     },
     "fb-boquenilce": {
      "legenda": "Ela trocou a rua de pedra pelas dunas e lagoas 🍊\nQual look combinou mais com ela: o verde da cidade ou o branco das dunas?",
@@ -148,8 +148,8 @@
      "hashtags": "#Boquenilce #NovelaDaBoquenilce #Mae #Interior #Humor",
      "cta": "",
      "capa": "",
-     "status": "manual",
-     "link": ""
+     "status": "publicado",
+     "link": "https://www.instagram.com/reel/DhOSYaCk7QU/"
     },
     "fb-boquenilce": {
      "legenda": "Teve fila, mala arrumada e mãe decidida na rua 🍊\nO que você acha que a mãe foi resolver com tanta pressa?",
@@ -207,8 +207,8 @@
      "hashtags": "#Boquenilce #Fofoca #Mae #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "manual",
-     "link": ""
+     "status": "publicado",
+     "link": "https://www.instagram.com/reel/DhOt4iXDI0x/"
     },
     "fb-boquenilce": {
      "legenda": "Boquenilce no celular… e a mãe já ficou de olho 🍊\nO que será que ela viu no celular pra mãe fazer essa cara?",
@@ -266,8 +266,8 @@
      "hashtags": "#Boquenilce #Ferias #Praia #NovelaDaBoquenilce #Humor",
      "cta": "",
      "capa": "",
-     "status": "manual",
-     "link": ""
+     "status": "publicado",
+     "link": "https://www.instagram.com/reel/DhP5a6gEcqR/"
     },
     "fb-boquenilce": {
      "legenda": "Modo férias ativado: rede, coco e pôr do sol 🍊\nVocê é time rede na água ou time pôr do sol na duna?",
@@ -1320,6 +1320,54 @@
     "motivo": "Puxa a nostalgia dos memes de Natal que voltam todo dezembro."
    },
    "_ed": 1797855927406
+  },
+  {
+   "id": "boq-20261221-2233",
+   "grupo": "boquenilce",
+   "titulo": "Ele foi pra praça da igreja achando que era só uma conversa… e saiu de lá com sermão e coração balançado",
+   "formato": "Reels",
+   "etapa": "publicado",
+   "dia": "2026-12-21",
+   "hora": "22:33",
+   "video": "",
+   "notas": "Publicado direto no Instagram (lido pelo Supermetrics).",
+   "roteiro": "",
+   "feito": {},
+   "destinos": {
+    "ig-boquenilce": {
+     "legenda": "Ele foi pra praça da igreja achando que era só uma conversa… e saiu de lá com sermão e coração balançado 🍊\nVocê acha que ele se converte ou foge? Comenta aí 👇",
+     "hashtags": "#boquenilce #Humor #interiör #igreja",
+     "cta": "",
+     "capa": "",
+     "status": "publicado",
+     "link": "https://www.instagram.com/reel/DhO4JmdBkth/"
+    }
+   },
+   "_ed": 1797941431288
+  },
+  {
+   "id": "boq-20261222-0752",
+   "grupo": "boquenilce",
+   "titulo": "Mainha pegou os dois no sofá e levou direto pro posto de saúde pra tomar vacina",
+   "formato": "Reels",
+   "etapa": "publicado",
+   "dia": "2026-12-22",
+   "hora": "07:52",
+   "video": "",
+   "notas": "Publicado direto no Instagram (lido pelo Supermetrics).",
+   "roteiro": "",
+   "feito": {},
+   "destinos": {
+    "ig-boquenilce": {
+     "legenda": "Mainha pegou os dois no sofá e levou direto pro posto de saúde pra tomar vacina 🍊\nNa sua casa, quem tinha medo de agulha: você ou seu irmão? Comenta aí 👇",
+     "hashtags": "#boquenilce #novelafrutas #humor #interiör #mãe",
+     "cta": "",
+     "capa": "",
+     "status": "publicado",
+     "link": "https://www.instagram.com/reel/DhP4RTrBIV-/"
+    }
+   },
+   "_ed": 1797941431288
   }
  ],
  "tarefas": [],
