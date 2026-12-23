@@ -1,5 +1,5 @@
 {
- "atualizado": 1798043962693,
+ "atualizado": 1798044573571,
  "pautas": [
   {
    "id": "boq-01",
@@ -1447,6 +1447,30 @@
     }
    },
    "_ed": 1798026580233
+  },
+  {
+   "id": "boq-20261223-1302",
+   "grupo": "boquenilce",
+   "titulo": "Foi entrevistada na rua e terminou provando kiwi com a mainha de olho",
+   "formato": "Reels",
+   "etapa": "publicado",
+   "dia": "2026-12-23",
+   "hora": "13:02",
+   "video": "",
+   "notas": "Publicado direto na rede (lido pelo Supermetrics).",
+   "roteiro": "",
+   "feito": {},
+   "destinos": {
+    "tt-boquenilce": {
+     "legenda": "Foi entrevistada na rua e terminou provando kiwi com a mainha de olho 🍊\nVocê provaria o kiwi ou fugiria?",
+     "hashtags": "#Boquenilce #NovelaDaBoquenilce #Humor #Mae #Comida #Comedia #FYP #ParaVoce",
+     "cta": "",
+     "capa": "",
+     "status": "publicado",
+     "link": "https://www.tiktok.com/@boquenilce.ofcia/video/7722530477470436629"
+    }
+   },
+   "_ed": 1798044573571
   }
  ],
  "tarefas": [],
