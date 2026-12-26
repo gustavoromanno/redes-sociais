@@ -1,9 +1,11 @@
 # Central de Conteúdo — Romanno, Buckley e Afiliados
 
-- `index.html` — abre direto o painel da Boquenilce. O menu mostra só Boquenilce e Corretor.
+- `index.html` — abre direto o painel da Boquenilce. O menu mostra Boquenilce, Corretor e Threads.
 - Guardados fora do menu (dados preservados): `marcas.html` (Romanno + Buckley) e `afiliados.html` (Romanno Wear)
 - `corretor.html` — corretor de imóveis (TikTok, Instagram, Facebook e YouTube Shorts). Pautas em `data/corretor.json`, números nos perfis `*-corretor` de `data/metricas.json`
 - `canal.html` — canal Boquenilce (TikTok, Instagram, Facebook, YouTube Shorts e Threads), marca 9100995 no Metricool. O que era da Autópsia do Dinheiro está guardado em `data/canal-autopsia.json`
+- `threads.html` — Threads pessoal @gustavo.romanno. Números em `data/metricas.json` → `perfis["th-gustavo"]` (Supermetrics, `THRDS`, conta 29663170900002724)
+- Perfil sem leitura: grave `aviso` (e `semDados: true` se nunca teve número) no perfil em `metricas.json`; apague os dois quando voltar a ler.
 - `config.js` — marcas, cores, perfis, integração e marca no Metricool
 - `data/marcas.json`, `data/afiliados.json`, `data/canal.json` — pautas, tarefas, reuniões, respostas (o canal também guarda o `radar`)
 - `data/metricas.json` — números das redes (gravados pelo Claude a partir do Metricool)

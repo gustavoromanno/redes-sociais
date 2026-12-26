@@ -165,6 +165,8 @@ const MENU = [
 ];
 if (PID === 'canal') { MENU.splice(3, 1); MENU.splice(1, 0, ['Agente de conteúdo', [['radar', 'Radar da semana']]]); }
 
+if (PID === 'threads') MENU.splice(2, 2); // página pessoal: sem análise repetida nem próximas etapas
+
 // ---------- render ----------
 function desenhar() {
   const tema = MARCAS[filtro === 'todos' ? GRUPOS[0] : filtro];
@@ -182,7 +184,7 @@ function desenhar() {
 }
 
 // botão de atualizar: busca de novo no GitHub as pautas e os números gravados do Metricool
-const botaoAtualizar = () => `<button class="btn ghost atualizar" data-acao="atualizar" title="Buscar os dados mais novos">↻ Atualizar</button>${metr.atualizado ? `<span class="muted atualizado-em">Metricool lido em ${new Date(metr.atualizado).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</span>` : ''}`;
+const botaoAtualizar = () => `<button class="btn ghost atualizar" data-acao="atualizar" title="Buscar os dados mais novos">↻ Atualizar</button>${metr.atualizado ? `<span class="muted atualizado-em">Números lidos em ${new Date(metr.atualizado).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</span>` : ''}`;
 function cabeca(eyebrow, titulo, lead, extra = '') {
   const filtros = PID === 'marcas' ? `<div class="seg">${['todos', ...GRUPOS].map(g => `<button data-filtro="${g}" class="${filtro === g ? 'on' : ''}">${g === 'todos' ? 'Todos' : MARCAS[g].nome}</button>`).join('')}</div>` : '';
   return `<header class="cabeca"><div><div class="eyebrow">${P.titulo} · ${eyebrow}</div><h1>${titulo}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div><div class="acoes">${filtros}${extra}${botaoAtualizar()}</div></header>`;
@@ -234,6 +236,9 @@ function miniCal() {
     <button class="btn full" data-acao="nova">+ Nova pauta</button></div>`;
 }
 
+// perfis cuja leitura parou: aviso no topo, para número velho não parecer atual
+const avisosPerfis = ids => ids.filter(id => metr.perfis?.[id]?.aviso).map(id => `<p class="alerta erro">${esc(metr.perfis[id].aviso)}</p>`).join('');
+
 const PAGINAS = {
   metas() {
     const M = P.metas, hoje = ymd(new Date()), dia = s => new Date(s + 'T12:00');
@@ -259,6 +264,7 @@ const PAGINAS = {
     <p class="muted">A marquinha na barra mostra onde deveria estar hoje para bater a meta no prazo. Os números vêm da leitura automática (Supermetrics e Metricool).</p>`;
   },
   visao() {
+    if (PID === 'threads') return visaoThreads();
     const hoje = ymd(new Date());
     const hojeP = visiveis().filter(p => p.dia === hoje);
     const emRevisao = visiveis().filter(p => p.etapa === 'revisao').length;
@@ -268,7 +274,7 @@ const PAGINAS = {
     const sem = (txt) => `<p class="vazio">${txt}</p><a class="btn ghost" href="#contas">Conectar redes →</a>`;
     return cabeca('Visão geral', `${saudacao()}, Gustavo.`,
       `${hojeP.length ? hojeP.length + ' publicações hoje' : 'Nada marcado para hoje'} e ${emRevisao} conteúdo${emRevisao === 1 ? '' : 's'} esperando revisão.`,
-      `<button class="btn" data-acao="nova">+ Nova pauta</button>`) + `
+      `<button class="btn" data-acao="nova">+ Nova pauta</button>`) + avisosPerfis(perfisDoPainel()) + `
     <div class="grid-visao">
       <div class="card escuro"><div class="cardhead"><h3>Seguidores</h3>${tabs}</div>
         ${m.tem ? `<div class="big">${num(m.seguidores)} <small>+${m.novos}</small></div><div class="sub">total hoje · novos em ${periodo} dias</div><div class="big2">−${m.deixaram}</div><div class="sub">deixaram de seguir</div>` : sem('Os números chegam quando as redes estiverem conectadas no Metricool.')}
@@ -532,9 +538,10 @@ function analise(rede) {
     ids.map(id => {
       const m = metr.perfis?.[id], f = PERFIS[id];
       if (!m) return f.conectado ? `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Conectado ao Metricool. Os primeiros números aparecem quando o Metricool terminar a coleta (até 24 h depois da conexão).</p></div>` : `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Sem dados ainda: este perfil precisa estar conectado no Metricool.</p><a class="btn" href="#contas">Conectar →</a></div>`;
+      if (m.semDados) return `<div class="card"><h3>${esc(f.nome)}</h3><p class="alerta erro">${esc(m.aviso)}</p></div>`;
       const s = somaMetricas([id], periodo), serie = (m.serie || []).slice(-periodo);
       const max = Math.max(...serie.map(x => x.visualizacoes || 0), 1);
-      return `<div class="card"><h3>${esc(f.nome)}</h3><div class="kpis cards">
+      return `<div class="card"><h3>${esc(f.nome)}</h3>${m.aviso ? `<p class="alerta erro">${esc(m.aviso)}</p>` : ''}<div class="kpis cards">
         ${[['Visualizações', num(s.visualizacoes)], ['Seguidores hoje', num(s.seguidores)], ['Novos seguidores', '+' + s.novos], ['Deixaram de seguir', s.deixaram], ['Interações', num(s.interacoes)], ['Engajamento', s.engajamento], ['Alcance', num(s.alcance)]].map(([k, v]) => `<div class="card"><span>${k}</span><b>${v}</b></div>`).join('')}</div>
         <h3>Visualizações por dia</h3><div class="barras">${serie.map(x => `<div title="${x.dia}: ${x.visualizacoes || 0}"><i style="height:${(x.visualizacoes || 0) / max * 100}%"></i><span>${dataCurta(x.dia)}</span></div>`).join('')}</div></div>`;
     }).join('');
