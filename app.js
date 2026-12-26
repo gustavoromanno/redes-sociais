@@ -277,7 +277,7 @@ const PAGINAS = {
       `<button class="btn" data-acao="nova">+ Nova pauta</button>`) + avisosPerfis(perfisDoPainel()) + `
     <div class="grid-visao">
       <div class="card escuro"><div class="cardhead"><h3>Seguidores</h3>${tabs}</div>
-        ${m.tem ? `<div class="big">${num(m.seguidores)} <small>+${m.novos}</small></div><div class="sub">total hoje · novos em ${periodo} dias</div><div class="big2">−${m.deixaram}</div><div class="sub">deixaram de seguir</div>` : sem('Os números chegam quando as redes estiverem conectadas no Metricool.')}
+        ${m.tem ? `<div class="big">${num(m.seguidores)} <small>+${m.novos}</small></div><div class="sub">total hoje · novos em ${periodo} dias</div><div class="big2">−${m.deixaram}</div><div class="sub">deixaram de seguir</div>` : sem('Os números chegam quando as redes estiverem conectadas no Supermetrics.')}
       </div>
       <div class="card claro"><div class="cardhead"><h3>Alcance</h3>${tabs}</div>
         ${m.tem ? `<div class="kpis"><div><b>${num(m.alcance)}</b><span>contas alcançadas</span></div><div><b>${m.engajamento}</b><span>engajamento</span></div><div><b>${num(m.interacoes)}</b><span>interações</span></div></div><div class="big2">${num(m.visualizacoes)}</div><div class="sub">visualizações</div>${linhaSvg(m.serie)}` : sem('Alcance, engajamento e visualizações aparecem aqui.')}
@@ -534,7 +534,7 @@ const PAGINAS = {
 function analise(rede) {
   const ids = perfisDoPainel().filter(id => PERFIS[id].rede === rede);
   const tabs = `<div class="tabs">${[7, 14, 30, 90].map(d => `<button data-periodo="${d}" class="${periodo === d ? 'on' : ''}">${d} dias</button>`).join('')}</div>`;
-  return cabeca('Análise', `${rede}.`, `Os números chegam sozinhos: o Claude lê o Supermetrics (Instagram e TikTok) e o Metricool (as outras redes) às 8h47, 13h47 e 19h47 e grava em data/metricas.json.${metr.atualizado ? ' Última leitura: ' + new Date(metr.atualizado).toLocaleString('pt-BR') + '.' : ''}`, tabs) +
+  return cabeca('Análise', `${rede}.`, `Os números chegam sozinhos: o Claude lê o Supermetrics (Instagram, Facebook, TikTok e Threads) às 8h47, 13h47 e 19h47 e grava em data/metricas.json. YouTube e Threads da Boquenilce ainda não têm leitura.${metr.atualizado ? ' Última leitura: ' + new Date(metr.atualizado).toLocaleString('pt-BR') + '.' : ''}`, tabs) +
     ids.map(id => {
       const m = metr.perfis?.[id], f = PERFIS[id];
       if (!m) return f.conectado ? `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Conectado ao Metricool. Os primeiros números aparecem quando o Metricool terminar a coleta (até 24 h depois da conexão).</p></div>` : `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Sem dados ainda: este perfil precisa estar conectado no Metricool.</p><a class="btn" href="#contas">Conectar →</a></div>`;
