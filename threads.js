@@ -1,12 +1,12 @@
 // visão geral do Threads pessoal (números do Supermetrics)
 function visaoThreads() {
   const m = metr.perfis?.['th-gustavo'];
-  if (!m) return cabeca('Visão geral', 'Threads.', '') + '<p class="vazio">Ainda sem números.</p>';
+  if (!m) return cabeca('Análise', 'Threads.', '') + '<p class="vazio">Ainda sem números.</p>';
   const cheio = n => (n || 0).toLocaleString('pt-BR'), t = m.totais30 || {};
   const serie = (m.serie || []).slice(-periodo), max = Math.max(...serie.map(x => x.visualizacoes || 0), 1);
   const passo = Math.ceil(serie.length / 7), soma = serie.reduce((s, x) => s + (x.visualizacoes || 0), 0);
   const tabs = `<div class="tabs">${[7, 14, 30].map(d => `<button data-periodo="${d}" class="${periodo === d ? 'on' : ''}">${d} dias</button>`).join('')}</div>`;
-  return cabeca('Visão geral', `${saudacao()}, Gustavo.`, 'Seu Threads pessoal, @gustavo.romanno. Números do Supermetrics.') + `
+  return cabeca('Análise', 'Threads.', 'Seu Threads pessoal, @gustavo.romanno. Números do Supermetrics.') + `
     <div class="kpis cards">${[['Seguidores', m.seguidores], [`Visualizações em ${periodo} dias`, soma], ['Curtidas em 30 dias', t.curtidas], ['Respostas em 30 dias', t.respostas]].map(([k, v]) => `<div class="card"><span>${k}</span><b>${cheio(v)}</b></div>`).join('')}</div>
     <div class="card"><div class="cardhead"><h3>Visualizações por dia</h3>${tabs}</div>
       <div class="barras">${serie.map((x, i) => `<div title="${dataCurta(x.dia)}: ${cheio(x.visualizacoes)}"><i style="height:${(x.visualizacoes || 0) / max * 100}%"></i><span>${(serie.length - 1 - i) % passo ? '&nbsp;' : dataCurta(x.dia)}</span></div>`).join('')}</div></div>

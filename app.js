@@ -7,6 +7,7 @@ let metr = { perfis: {} };
 let sha = null, filtro = 'todos', semana = segundaPadrao(), mes = primeiroDoMes(new Date()), periodo = 7, feedPerfil = null, timer;
 const INICIO = PID === 'canal' ? 'radar' : 'visao';
 let pagina = location.hash.slice(1) || INICIO;
+let alc = { m: 'alcance', de: '', ate: '', fora: [], sel: [] }; // página Alcance: métrica, período, redes escondidas e dias marcados para comparar
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -145,7 +146,7 @@ function aviso(txt, erro) { const a = $('#aviso'); a.textContent = txt; a.classN
 
 // ---------- ícones ----------
 const ICO = {
-  visao: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', metas: 'M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 12m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0-2 0', tarefas: 'M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01',
+  visao: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', alcance: 'M3 3v18h18M7 15l4-4 3 3 6-7', metas: 'M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 12m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0-2 0', tarefas: 'M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01',
   cronograma: 'M3 5h18v16H3zM3 10h18M8 3v4M16 3v4', banco: 'M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z',
   producao: 'M3 3h5v18H3zM10 3h5v12h-5zM17 3h4v8h-4z', planejar: 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z',
   revisar: 'M20 6 9 17l-5-5', fiscal: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2', feed: 'M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18',
@@ -157,7 +158,7 @@ const ICO = {
 const ico = k => `<svg viewBox="0 0 24 24" class="ico"><path d="${ICO[k]}"/></svg>`;
 
 const MENU = [
-  ['Geral', [['visao', 'Visão geral'], ...(P.metas ? [['metas', 'Metas']] : []), ['tarefas', 'Tarefas e anotações'], ['cronograma', 'Cronograma'], ['banco', 'Banco de pautas'], ['producao', 'Produção'], ['feed', 'Prévia do feed']]],
+  ['Geral', [['visao', 'Visão geral'], ['alcance', 'Alcance por dia'], ...(P.metas ? [['metas', 'Metas']] : []), ['tarefas', 'Tarefas e anotações'], ['cronograma', 'Cronograma'], ['banco', 'Banco de pautas'], ['producao', 'Produção'], ['feed', 'Prévia do feed']]],
   ['Rotina', [['planejar', 'Sexta · Planejar semana'], ['revisar', 'Sábado · Revisar e agendar'], ['fiscal', 'Semana · Fiscal de post']]],
   ['Análise', ['Instagram', 'TikTok', 'Facebook', 'YouTube', 'Threads'].filter(r => Object.values(P.grupos).flat().some(id => PERFIS[id]?.rede === r)).map(r => [r.toLowerCase(), r])],
   ['Próximas etapas', [['reunioes', 'Reuniões'], ['whatsapp', 'WhatsApp'], ['ingles', 'Versão em inglês']]],
@@ -165,7 +166,6 @@ const MENU = [
 ];
 if (PID === 'canal') { MENU.splice(3, 1); MENU.splice(1, 0, ['Agente de conteúdo', [['radar', 'Radar da semana']]]); }
 
-if (PID === 'threads') MENU.splice(2, 2); // página pessoal: sem análise repetida nem próximas etapas
 
 // ---------- render ----------
 function desenhar() {
@@ -239,7 +239,62 @@ function miniCal() {
 // perfis cuja leitura parou: aviso no topo, para número velho não parecer atual
 const avisosPerfis = ids => ids.filter(id => metr.perfis?.[id]?.aviso).map(id => `<p class="alerta erro">${esc(metr.perfis[id].aviso)}</p>`).join('');
 
+const COR_REDE = { Instagram: '#DD2A7B', TikTok: '#111111', Facebook: '#1877F2', Threads: '#8A8A8A', YouTube: '#FF0000' };
+const METRICAS = { alcance: 'Alcance', visualizacoes: 'Visualizações', interacoes: 'Interações', novos: 'Novos seguidores' };
+const somaDia = (r, dia) => r.ids.reduce((acc, id) => { const x = (metr.perfis[id].serie || []).find(x => x.dia === dia); return x && x[alc.m] != null ? (acc ?? 0) + x[alc.m] : acc; }, undefined);
+const maisDias = (dia, n) => { const [y, m, d] = dia.split('-').map(Number); return ymd(new Date(y, m - 1, d + n)); };
+const entre = (de, ate) => { const r = []; for (let d = de; d <= ate; d = maisDias(d, 1)) r.push(d); return r; };
+const variacao = (a, b) => a == null || !b ? '' : (() => { const v = (a - b) / b * 100; return `<em class="var ${v >= 0 ? 'sobe' : 'desce'}">${v >= 0 ? '▲' : '▼'} ${Math.abs(v).toFixed(Math.abs(v) < 10 ? 1 : 0).replace('.', ',')}%</em>`; })();
+
 const PAGINAS = {
+  alcance() {
+    const cheio = n => n == null ? '—' : Math.round(n).toLocaleString('pt-BR');
+    const ids = perfisDoPainel().filter(id => metr.perfis?.[id] && !metr.perfis[id].semDados && (metr.perfis[id].serie || []).length);
+    const todas = [...new Set(ids.map(id => PERFIS[id].rede))].map(rede => ({ rede, ids: ids.filter(id => PERFIS[id].rede === rede) }));
+    if (!todas.length) return cabeca('Alcance', 'Alcance por dia.', '') + '<p class="vazio">Ainda sem números lidos para este painel.</p>';
+    const dias = [...new Set(ids.flatMap(id => metr.perfis[id].serie.map(x => x.dia)))].sort();
+    const temM = k => ids.some(id => metr.perfis[id].serie.some(x => x[k] != null));
+    if (!alc.escolheu && !temM(alc.m)) alc.m = Object.keys(METRICAS).find(temM) || alc.m;
+    const ate = alc.ate || dias[dias.length - 1], de = alc.de || maisDias(ate, -13);
+    const redes = todas.filter(r => !alc.fora.includes(r.rede)), periodoD = entre(de, ate), n = periodoD.length;
+    const antes = entre(maisDias(de, -n), maisDias(de, -1));
+    const totalDia = dia => redes.reduce((acc, r) => { const v = somaDia(r, dia); return v == null ? acc : (acc ?? 0) + v; }, undefined);
+    const soma = (lista, f) => lista.reduce((acc, d) => { const v = f(d); return v == null ? acc : (acc ?? 0) + v; }, undefined);
+    const tot = soma(periodoD, totalDia), totAntes = soma(antes, totalDia), comDado = periodoD.filter(d => totalDia(d) != null);
+    const melhor = comDado.reduce((b, d) => b == null || totalDia(d) > totalDia(b) ? d : b, null);
+    const semDado = todas.filter(r => !periodoD.some(d => somaDia(r, d) != null)).map(r => r.rede);
+    const nomeDia = d => `${['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'][new Date(d + 'T12:00').getDay()]} ${dataCurta(d)}`;
+
+    const controles = `<div class="card alc-ctrl">
+      <div class="tabs">${Object.entries(METRICAS).map(([k, v]) => `<button data-alc-m="${k}" class="${alc.m === k ? 'on' : ''}">${v}</button>`).join('')}</div>
+      <div class="alc-datas"><label>De<input type="date" data-alc="de" value="${de}" max="${ate}"></label><label>Até<input type="date" data-alc="ate" value="${ate}" min="${de}"></label>
+        <div class="tabs">${[7, 14, 30, 90].map(d => `<button data-alc-dias="${d}" class="${n === d ? 'on' : ''}">${d} dias</button>`).join('')}</div></div>
+      <div class="alc-redes">${todas.map(r => `<button data-alc-rede="${r.rede}" class="chip ${alc.fora.includes(r.rede) ? '' : 'on'}"><i style="background:${COR_REDE[r.rede]}"></i>${r.rede}</button>`).join('')}</div></div>`;
+
+    const kpis = `<div class="kpis cards">
+      <div class="card"><span>${METRICAS[alc.m]} no período</span><b>${cheio(tot)}</b>${variacao(tot, totAntes)}<small class="muted">vs. ${dataCurta(antes[0])} a ${dataCurta(antes[n - 1])}: ${cheio(totAntes)}</small></div>
+      <div class="card"><span>Média por dia</span><b>${cheio(comDado.length ? tot / comDado.length : null)}</b><small class="muted">${comDado.length} de ${n} dias com leitura</small></div>
+      <div class="card"><span>Melhor dia</span><b>${melhor ? cheio(totalDia(melhor)) : '—'}</b><small class="muted">${melhor ? nomeDia(melhor) : ''}</small></div>
+      ${redes.map(r => { const t = soma(periodoD, d => somaDia(r, d)), ta = soma(antes, d => somaDia(r, d)); return `<div class="card"><span><i class="ponto" style="background:${COR_REDE[r.rede]}"></i>${r.rede}</span><b>${cheio(t)}</b>${variacao(t, ta)}<small class="muted">${t != null && tot ? Math.round(t / tot * 100) + '% do total' : 'sem leitura'}</small></div>`; }).join('')}</div>`;
+
+    const max = Math.max(...periodoD.map(d => totalDia(d) || 0), 1), passo = Math.ceil(n / 15);
+    const grafico = `<div class="card"><div class="cardhead"><h3>${METRICAS[alc.m]} por dia</h3><span class="muted">Clique num dia para marcar e comparar</span></div>
+      <div class="barras empilhadas">${periodoD.map((d, i) => `<button data-alc-dia="${d}" class="${alc.sel.includes(d) ? 'sel' : ''}" title="${nomeDia(d)}: ${cheio(totalDia(d))}"><b>${totalDia(d) == null ? '' : num(totalDia(d))}</b>
+        <div class="pilha" style="height:${(totalDia(d) || 0) / max * 100}%">${redes.map(r => { const v = somaDia(r, d); return v ? `<i style="flex:${v};background:${COR_REDE[r.rede]}"></i>` : ''; }).join('')}</div>
+        <span>${(n - 1 - i) % passo ? '&nbsp;' : dataCurta(d)}</span></button>`).join('')}</div></div>`;
+
+    const [a, b] = [...alc.sel].sort();
+    const compara = alc.sel.length === 2 ? `<div class="card alc-compara"><div class="cardhead"><h3>${nomeDia(a)} x ${nomeDia(b)}</h3><button class="btn ghost" data-alc-limpar="1">Limpar</button></div>
+      <table><tr><td></td><td><b>${nomeDia(a)}</b></td><td><b>${nomeDia(b)}</b></td><td><b>Diferença</b></td></tr>
+      ${[...redes.map(r => [r.rede, somaDia(r, a), somaDia(r, b)]), ['Total', totalDia(a), totalDia(b)]].map(([k, va, vb]) => `<tr${k === 'Total' ? ' class="tot"' : ''}><td>${k === 'Total' ? '<b>Total</b>' : `<i class="ponto" style="background:${COR_REDE[k]}"></i>${k}`}</td><td>${cheio(va)}</td><td>${cheio(vb)}</td><td>${va == null || vb == null ? '—' : (vb - va >= 0 ? '+' : '−') + cheio(Math.abs(vb - va))} ${variacao(vb, va)}</td></tr>`).join('')}</table></div>`
+      : alc.sel.length === 1 ? `<p class="alerta manual">${nomeDia(alc.sel[0])} marcado. Clique em outro dia para comparar os dois.</p>` : '';
+
+    const tabela = `<div class="card"><h3>Dia a dia</h3><div class="rolar"><table class="alc-tab"><tr><td></td>${redes.map(r => `<td><i class="ponto" style="background:${COR_REDE[r.rede]}"></i>${r.rede}</td>`).join('')}<td><b>Total</b></td><td>vs. dia anterior</td></tr>
+      ${[...periodoD].reverse().map(d => `<tr class="${alc.sel.includes(d) ? 'sel' : ''}"><td><button class="link" data-alc-dia="${d}">${nomeDia(d)}</button></td>${redes.map(r => `<td>${cheio(somaDia(r, d))}</td>`).join('')}<td><b>${cheio(totalDia(d))}</b></td><td>${variacao(totalDia(d), totalDia(maisDias(d, -1)))}</td></tr>`).join('')}</table></div>
+      <p class="muted">“—” quer dizer que a rede não mandou esse número naquele dia (não é zero).${semDado.length ? ` Sem ${METRICAS[alc.m].toLowerCase()} no período: ${semDado.join(', ')}.` : ''} Os dias mais recentes ainda podem subir na próxima leitura.</p></div>`;
+
+    return cabeca('Alcance', 'Alcance por dia.', `De ${nomeDia(de)} a ${nomeDia(ate)}, comparado com os ${n} dias anteriores.`) + avisosPerfis(perfisDoPainel()) + controles + kpis + compara + grafico + tabela;
+  },
   metas() {
     const M = P.metas, hoje = ymd(new Date()), dia = s => new Date(s + 'T12:00');
     const total = Math.round((dia(M.fim) - dia(M.inicio)) / 864e5) + 1;
@@ -264,7 +319,6 @@ const PAGINAS = {
     <p class="muted">A marquinha na barra mostra onde deveria estar hoje para bater a meta no prazo. Os números vêm da leitura automática (Supermetrics e Metricool).</p>`;
   },
   visao() {
-    if (PID === 'threads') return visaoThreads();
     const hoje = ymd(new Date());
     const hojeP = visiveis().filter(p => p.dia === hoje);
     const emRevisao = visiveis().filter(p => p.etapa === 'revisao').length;
@@ -280,7 +334,7 @@ const PAGINAS = {
         ${m.tem ? `<div class="big">${num(m.seguidores)} <small>+${m.novos}</small></div><div class="sub">total hoje · novos em ${periodo} dias</div><div class="big2">−${m.deixaram}</div><div class="sub">deixaram de seguir</div>` : sem('Os números chegam quando as redes estiverem conectadas no Supermetrics.')}
       </div>
       <div class="card claro"><div class="cardhead"><h3>Alcance</h3>${tabs}</div>
-        ${m.tem ? `<div class="kpis"><div><b>${num(m.alcance)}</b><span>contas alcançadas</span></div><div><b>${m.engajamento}</b><span>engajamento</span></div><div><b>${num(m.interacoes)}</b><span>interações</span></div></div><div class="big2">${num(m.visualizacoes)}</div><div class="sub">visualizações</div>${linhaSvg(m.serie)}` : sem('Alcance, engajamento e visualizações aparecem aqui.')}
+        ${m.tem ? `<div class="kpis"><div><b>${num(m.alcance)}</b><span>contas alcançadas</span></div><div><b>${m.engajamento}</b><span>engajamento</span></div><div><b>${num(m.interacoes)}</b><span>interações</span></div></div><div class="big2">${num(m.visualizacoes)}</div><div class="sub">visualizações</div>${linhaSvg(m.serie)}<a class="link" href="#alcance">Ver dia a dia e comparar →</a>` : sem('Alcance, engajamento e visualizações aparecem aqui.')}
       </div>
       <div class="col-dir">
         <div class="card"><div class="cardhead"><h3>Para fazer</h3><a href="#tarefas">Abrir →</a></div>
@@ -475,7 +529,7 @@ const PAGINAS = {
   tiktok() { return analise('TikTok'); },
   facebook() { return analise('Facebook'); },
   youtube() { return analise('YouTube'); },
-  threads() { return analise('Threads'); },
+  threads() { return PID === 'threads' && typeof visaoThreads === 'function' ? visaoThreads() : analise('Threads'); },
 
   reunioes() {
     const clientes = [...new Set(db.reunioes.map(r => r.cliente))];
@@ -595,6 +649,11 @@ document.addEventListener('click', e => {
   if (ds.sem) { const [y, m, d] = semana.split('-').map(Number); semana = ymd(new Date(y, m - 1, d + 7 * ds.sem)); return desenhar(); }
   if (ds.mes) { mes = new Date(mes.getFullYear(), mes.getMonth() + +ds.mes, 1); return desenhar(); }
   if (ds.periodo) { periodo = +ds.periodo; return desenhar(); }
+  if (ds.alcM) { alc.m = ds.alcM; alc.escolheu = true; return desenhar(); }
+  if (ds.alcDias) { const fim = $('[data-alc="ate"]')?.value; if (fim) alc.de = maisDias(fim, 1 - ds.alcDias); return desenhar(); }
+  if (ds.alcRede) { alc.fora = alc.fora.includes(ds.alcRede) ? alc.fora.filter(r => r !== ds.alcRede) : [...alc.fora, ds.alcRede]; return desenhar(); }
+  if (ds.alcDia) { alc.sel = alc.sel.includes(ds.alcDia) ? alc.sel.filter(d => d !== ds.alcDia) : [...alc.sel, ds.alcDia].slice(-2); return desenhar(); }
+  if (ds.alcLimpar) { alc.sel = []; return desenhar(); }
   if (ds.feed) { feedPerfil = ds.feed; return desenhar(); }
   if (ds.abrir) { e.stopPropagation(); return abrir(ds.abrir); }
   if (ds.novoDia) { const p = nova(); p.dia = ds.novoDia; p.etapa = 'producao'; salvar(false); return abrir(p.id); }
@@ -635,6 +694,7 @@ document.addEventListener('change', e => {
   if (ds.tarefa) { const t = db.tarefas.find(t => t.id === ds.tarefa); t.feito = el.checked; return salvar(); }
   if (ds.reun) { db.reunioes.find(r => r.id === ds.rid)[ds.reun] = el.value; return salvar(false); }
   if (ds.linha) { db.linha[ds.linha] = el.value; return salvar(false); }
+  if (ds.alc) { if (el.value) alc[ds.alc] = el.value; if (alc.de && alc.ate && alc.de > alc.ate) alc[ds.alc === 'de' ? 'ate' : 'de'] = el.value; return desenhar(); }
   const p = achar(ds.id); if (!p) return;
   p._ed = Date.now();
   if (ds.campo) { p[ds.campo] = el.value; if (ds.campo === 'grupo') p.destinos = {};

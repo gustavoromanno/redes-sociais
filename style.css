@@ -271,3 +271,25 @@ body[data-painel="canal"] .passos li::marker { color: var(--acento); font-weight
 .meta-ritmo.ruim { background: #FDECEC; color: #9B2C2C }
 .meta.feita .meta-barra i { background: #2E8B57 }
 @media (max-width: 800px) { .metas { grid-template-columns: 1fr } }
+
+/* alcance por dia */
+.alc-ctrl { display: flex; flex-wrap: wrap; gap: 14px; align-items: center }
+.alc-datas { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap }
+.alc-datas label { font-size: 12px; color: var(--cinza) } .alc-datas input { margin: 4px 0 0; padding: 6px 8px }
+.alc-redes { display: flex; gap: 6px; flex-wrap: wrap }
+.chip { border: 1px solid var(--linha); background: #fff; border-radius: 99px; padding: 6px 12px; cursor: pointer; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; opacity: .45 }
+.chip.on { opacity: 1; border-color: #bbb } .chip i, .ponto { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 6px }
+.chip i { margin: 0 }
+.var { font-style: normal; font-size: 12px; font-weight: 600; margin-left: 6px } .var.sobe { color: #1B6E34 } .var.desce { color: #A12020 }
+.kpis.cards .card small { display: block; margin-top: 4px; font-size: 12px }
+.barras.empilhadas { height: 220px; gap: 4px }
+.barras.empilhadas button { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 3px; border: 0; background: none; padding: 2px 0; cursor: pointer; border-radius: 8px; min-width: 0 }
+.barras.empilhadas button:hover, .barras.empilhadas button.sel { background: #F1EFE9 }
+.barras.empilhadas button.sel .pilha { outline: 2px solid var(--marca); outline-offset: 1px }
+.barras.empilhadas b { font-size: 10px; font-weight: 600; color: #444; white-space: nowrap }
+.pilha { width: 80%; display: flex; flex-direction: column-reverse; border-radius: 6px 6px 0 0; overflow: hidden; min-height: 2px; background: #eee }
+.pilha i { display: block; min-height: 1px }
+.rolar { overflow-x: auto }
+.alc-tab td { white-space: nowrap; text-align: right } .alc-tab td:first-child { text-align: left }
+.alc-tab tr.sel td, .alc-compara tr.tot td { background: #F6F4EE }
+.alc-compara td { text-align: right } .alc-compara td:first-child { text-align: left }
