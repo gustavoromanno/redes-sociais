@@ -61,7 +61,8 @@ const PAINEIS = {
     semanaCompleta: true,
     metas: { inicio: '2026-12-21', fim: '2027-01-19', itens: [
       { rede: 'Instagram', tipo: 'seguidores', alvo: 10000 }, { rede: 'TikTok', tipo: 'seguidores', alvo: 10000 },
-      { rede: 'Instagram', tipo: 'visualizacoes', alvo: 100000 }, { rede: 'TikTok', tipo: 'visualizacoes', alvo: 100000 }] },
+      { rede: 'Instagram', tipo: 'visualizacoes', alvo: 100000 }, { rede: 'TikTok', tipo: 'visualizacoes', alvo: 100000 },
+      { rede: 'Facebook', tipo: 'seguidores', alvo: 5000 }] },
     grupos: { boquenilce: ['tt-boquenilce', 'ig-boquenilce', 'fb-boquenilce', 'yt-boquenilce', 'th-boquenilce'] },
   },
   threads: {
