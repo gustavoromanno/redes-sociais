@@ -205,17 +205,23 @@ function videosSemana() {
 }
 
 function somaMetricas(ids, dias) {
-  const r = { seguidores: 0, novos: 0, deixaram: 0, alcance: 0, visualizacoes: 0, interacoes: 0, serie: [] , tem: false };
+  const r = { seguidores: 0, novos: 0, deixaram: 0, alcance: 0, visualizacoes: 0, interacoes: 0, serie: [], tem: false, leu: {}, porPosts: false };
   ids.forEach(id => {
     const m = metr.perfis?.[id]; if (!m) return; r.tem = true;
     r.seguidores += m.seguidores || 0;
     const s = (m.serie || []).slice(-dias);
+    ['novos', 'deixaram', 'alcance', 'visualizacoes', 'interacoes'].forEach(k => { if (!m.semDados && s.some(x => x[k] != null)) r.leu[k] = true; });
+    // Instagram só entrega interações por post: vale a soma dos posts publicados no período
+    if (!s.some(x => x.interacoes != null) && s.some(x => x.interPosts != null)) { r.leu.interacoes = r.porPosts = true; r.interacoes += s.reduce((t, x) => t + (x.interPosts || 0), 0); }
     s.forEach((x, i) => {
       r.novos += x.novos || 0; r.deixaram += x.deixaram || 0; r.alcance += x.alcance || 0; r.visualizacoes += x.visualizacoes || 0; r.interacoes += x.interacoes || 0;
       r.serie[i] = (r.serie[i] || 0) + (x.alcance || 0);
     });
   });
-  r.engajamento = r.alcance ? (r.interacoes / r.alcance * 100).toFixed(1).replace('.', ',') + '%' : '—';
+  // engajamento: sobre o alcance quando é uma rede só e ela informa alcance; senão, sobre as visualizações
+  r.base = ids.length === 1 && r.alcance ? 'alcance' : 'visualizações';
+  const base = r.base === 'alcance' ? r.alcance : r.visualizacoes;
+  r.engajamento = r.leu.interacoes && base ? (r.interacoes / base * 100).toFixed(1).replace('.', ',') + '%' : '—';
   return r;
 }
 const num = n => n >= 1000 ? (n / 1000).toFixed(n >= 1e4 ? 0 : 1).replace('.', ',') + ' mil' : String(n);
@@ -343,10 +349,10 @@ const PAGINAS = {
       `<button class="btn" data-acao="nova">+ Nova pauta</button>`) + avisosPerfis(perfisDoPainel()) + `
     <div class="grid-visao">
       <div class="card escuro"><div class="cardhead"><h3>Seguidores</h3>${tabs}</div>
-        ${th ? `<div class="big">${num(th.seguidores)}${th.novos == null ? '' : ` <small>${th.novos < 0 ? '−' : '+'}${Math.abs(th.novos)}</small>`}</div><div class="sub">total hoje${th.novos == null ? '' : ` · saldo desde ${dataCurta(th.desde)}`}</div>` : m.tem ? `<div class="big">${num(m.seguidores)} <small>+${m.novos}</small></div><div class="sub">total hoje · novos em ${periodo} dias</div><div class="big2">−${m.deixaram}</div><div class="sub">deixaram de seguir</div>` : sem('Os números chegam quando as redes estiverem conectadas no Supermetrics.')}
+        ${th ? `<div class="big">${num(th.seguidores)}${th.novos == null ? '' : ` <small>${th.novos < 0 ? '−' : '+'}${Math.abs(th.novos)}</small>`}</div><div class="sub">total hoje${th.novos == null ? '' : ` · saldo desde ${dataCurta(th.desde)}`}</div>` : m.tem ? `<div class="big">${num(m.seguidores)} <small>+${m.novos}</small></div><div class="sub">total hoje · novos em ${periodo} dias</div>${m.leu.deixaram ? `<div class="big2">−${m.deixaram}</div><div class="sub">deixaram de seguir</div>` : ''}` : sem('Os números chegam quando as redes estiverem conectadas no Supermetrics.')}
       </div>
       <div class="card claro"><div class="cardhead"><h3>${th ? 'Visualizações' : 'Alcance'}</h3>${tabs}</div>
-        ${th ? `<div class="big2">${num(th.visualizacoes)}</div><div class="sub">visualizações em ${periodo} dias</div><div class="kpis"><div><b>${inteiro(th.interacoes)}</b><span>interações</span></div><div><b>${th.engajamento}</b><span>engajamento</span></div>${th.t ? `<div><b>${inteiro(th.t.curtidas)}</b><span>curtidas</span></div><div><b>${inteiro(th.t.respostas)}</b><span>respostas</span></div>` : ''}</div>${linhaSvg(th.serie)}<p class="muted">Engajamento = interações ÷ visualizações. O Threads não informa contas alcançadas.</p><a class="link" href="#alcance">Ver dia a dia e comparar →</a>` : m.tem ? `<div class="kpis"><div><b>${num(m.alcance)}</b><span>contas alcançadas</span></div><div><b>${m.engajamento}</b><span>engajamento</span></div><div><b>${num(m.interacoes)}</b><span>interações</span></div></div><div class="big2">${num(m.visualizacoes)}</div><div class="sub">visualizações</div>${linhaSvg(m.serie)}<a class="link" href="#alcance">Ver dia a dia e comparar →</a>` : sem('Alcance, engajamento e visualizações aparecem aqui.')}
+        ${th ? `<div class="big2">${num(th.visualizacoes)}</div><div class="sub">visualizações em ${periodo} dias</div><div class="kpis"><div><b>${inteiro(th.interacoes)}</b><span>interações</span></div><div><b>${th.engajamento}</b><span>engajamento</span></div>${th.t ? `<div><b>${inteiro(th.t.curtidas)}</b><span>curtidas</span></div><div><b>${inteiro(th.t.respostas)}</b><span>respostas</span></div>` : ''}</div>${linhaSvg(th.serie)}<p class="muted">Engajamento = interações ÷ visualizações. O Threads não informa contas alcançadas.</p><a class="link" href="#alcance">Ver dia a dia e comparar →</a>` : m.tem ? `<div class="kpis"><div><b>${num(m.alcance)}</b><span>contas alcançadas</span></div><div><b>${m.engajamento}</b><span>engajamento</span></div><div><b>${num(m.interacoes)}</b><span>interações</span></div></div><div class="big2">${num(m.visualizacoes)}</div><div class="sub">visualizações</div>${linhaSvg(m.serie)}${PID === 'canal' ? '<p class="muted">Engajamento = interações ÷ visualizações, somando as redes. O TikTok não informa o alcance.</p>' : ''}<a class="link" href="#alcance">Ver dia a dia e comparar →</a>` : sem('Alcance, engajamento e visualizações aparecem aqui.')}
       </div>
       <div class="col-dir">
         <div class="card"><div class="cardhead"><h3>Para fazer</h3><a href="#tarefas">Abrir →</a></div>
@@ -600,7 +606,7 @@ const PAGINAS = {
 function analise(rede) {
   const ids = perfisDoPainel().filter(id => PERFIS[id].rede === rede);
   const tabs = `<div class="tabs">${[7, 14, 30, 90].map(d => `<button data-periodo="${d}" class="${periodo === d ? 'on' : ''}">${d} dias</button>`).join('')}</div>`;
-  return cabeca('Análise', `${rede}.`, `Os números chegam sozinhos: o Claude lê o Supermetrics (Instagram, Facebook, TikTok e Threads) às 8h47, 13h47 e 19h47 e grava em data/metricas.json. YouTube e Threads da Boquenilce ainda não têm leitura.${metr.atualizado ? ' Última leitura: ' + new Date(metr.atualizado).toLocaleString('pt-BR') + '.' : ''}`, tabs) +
+  return cabeca('Análise', `${rede}.`, `Os números chegam sozinhos: o Claude lê as redes às 8h47, 13h47 e 19h47.${metr.atualizado ? ' Última leitura: ' + new Date(metr.atualizado).toLocaleString('pt-BR') + '.' : ''}`, tabs) +
     ids.map(id => {
       const m = metr.perfis?.[id], f = PERFIS[id];
       if (!m) return f.conectado ? `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Conectado ao Metricool. Os primeiros números aparecem quando o Metricool terminar a coleta (até 24 h depois da conexão).</p></div>` : `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Sem dados ainda: este perfil precisa estar conectado no Metricool.</p><a class="btn" href="#contas">Conectar →</a></div>`;
@@ -608,7 +614,8 @@ function analise(rede) {
       const s = somaMetricas([id], periodo), serie = (m.serie || []).slice(-periodo);
       const max = Math.max(...serie.map(x => x.visualizacoes || 0), 1);
       return `<div class="card"><h3>${esc(f.nome)}</h3>${m.aviso ? `<p class="alerta erro">${esc(m.aviso)}</p>` : ''}<div class="kpis cards">
-        ${[['Visualizações', num(s.visualizacoes)], ['Seguidores hoje', num(s.seguidores)], ['Novos seguidores', '+' + s.novos], ['Deixaram de seguir', s.deixaram], ['Interações', num(s.interacoes)], ['Engajamento', s.engajamento], ['Alcance', num(s.alcance)]].map(([k, v]) => `<div class="card"><span>${k}</span><b>${v}</b></div>`).join('')}</div>
+        ${[['Visualizações', num(s.visualizacoes)], ['Seguidores hoje', num(s.seguidores)], ['Novos seguidores', s.leu.novos ? '+' + s.novos : '—'], ['Deixaram de seguir', s.leu.deixaram ? s.deixaram : '—'], ['Interações', s.leu.interacoes ? num(s.interacoes) : '—'], ['Engajamento', s.engajamento], ['Alcance', s.leu.alcance ? num(s.alcance) : '—']].map(([k, v]) => `<div class="card"><span>${k}</span><b>${v}</b></div>`).join('')}</div>
+        <p class="muted">${s.engajamento === '—' ? '' : `Engajamento = interações ÷ ${s.base}. `}${s.porPosts ? 'O Instagram não informa interações por dia: o número soma os posts publicados no período. ' : ''}“—” quer dizer que a rede não informa esse número.</p>
         <h3>Visualizações por dia</h3><div class="barras">${serie.map(x => `<div title="${x.dia}: ${x.visualizacoes || 0}"><i style="height:${(x.visualizacoes || 0) / max * 100}%"></i><span>${dataCurta(x.dia)}</span></div>`).join('')}</div></div>`;
     }).join('');
 }
