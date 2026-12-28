@@ -6,6 +6,7 @@ const MARCAS = {
   autopsia: { nome: 'Autópsia do Dinheiro', cor: '#14213D', cor2: '#243B6B', claro: '#FFF1DC', metricool: '' },
   boquenilce: { nome: 'Boquenilce', cor: '#C2410C', cor2: '#EA580C', claro: '#FFF1E6', metricool: '9100995' },
   gustavo: { nome: 'Gustavo Romanno', cor: '#1F1F1F', cor2: '#3A3A3A', claro: '#EFEFEC', metricool: '' },
+  concursos: { nome: 'Romano Concursos', cor: '#1E3A2F', cor2: '#2F7A4F', claro: '#EEF4E6', metricool: '' },
   corretor: { nome: 'Corretor', cor: '#1E3A5F', cor2: '#2F5D8A', claro: '#E6EEF6', metricool: '' },
 };
 
@@ -33,7 +34,11 @@ const PERFIS = {
   'yt-boquenilce': { marca: 'boquenilce', rede: 'YouTube', nome: 'YouTube Shorts Boquenilce (@boquenilceofcia)', integ: 'manual', conectado: true },
   'th-boquenilce': { marca: 'boquenilce', rede: 'Threads', nome: 'Threads Boquenilce (@boquenilce_ofcia)', integ: 'manual', conectado: true },
   'th-gustavo': { marca: 'gustavo', rede: 'Threads', nome: 'Threads Gustavo (@gustavo.romanno)', integ: 'manual', conectado: true },
-  // Corretor de imóveis: troque o nome pelo @ de cada perfil e marque conectado: true quando ligar no Supermetrics/Metricool.
+  // Romano Concursos (romanoconcursos.com.br): marque conectado: true quando a conta entrar no Supermetrics.
+  'ig-concursos': { marca: 'concursos', rede: 'Instagram', nome: 'Instagram Romano Concursos (@romanoconcursos)', integ: 'manual', conectado: false, compartilhaEm: [] },
+  'tt-concursos': { marca: 'concursos', rede: 'TikTok', nome: 'TikTok Romano Concursos (@romanoconcursos)', integ: 'manual', conectado: false },
+  'th-concursos': { marca: 'concursos', rede: 'Threads', nome: 'Threads Romano Concursos (@romanoconcursos)', integ: 'manual', conectado: false },
+  // Corretor de imóveis (guardado, fora do menu): troque o nome pelo @ de cada perfil e marque conectado: true quando ligar no Supermetrics/Metricool.
   'tt-corretor': { marca: 'corretor', rede: 'TikTok', nome: 'TikTok do corretor (a conectar)', integ: 'manual', conectado: false },
   'ig-corretor': { marca: 'corretor', rede: 'Instagram', nome: 'Instagram do corretor (a conectar)', integ: 'manual', conectado: false, compartilhaEm: [] },
   'fb-corretor': { marca: 'corretor', rede: 'Facebook', nome: 'Facebook do corretor (a conectar)', integ: 'manual', conectado: false },
@@ -70,6 +75,12 @@ const PAINEIS = {
     arquivo: 'data/threads.json',
     semanaCompleta: true,
     grupos: { gustavo: ['th-gustavo'] },
+  },
+  concursos: {
+    titulo: 'Romano Concursos',
+    arquivo: 'data/concursos.json',
+    semanaCompleta: true,
+    grupos: { concursos: ['ig-concursos', 'tt-concursos', 'th-concursos'] },
   },
   corretor: {
     titulo: 'Corretor',

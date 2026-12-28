@@ -152,7 +152,7 @@ const ICO = {
   revisar: 'M20 6 9 17l-5-5', fiscal: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2', feed: 'M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18',
   instagram: 'M4 20V10M10 20V4M16 20v-8M22 20H2', tiktok: 'M4 20V10M10 20V4M16 20v-8M22 20H2', facebook: 'M4 20V10M10 20V4M16 20v-8M22 20H2', youtube: 'M4 20V10M10 20V4M16 20v-8M22 20H2', threads: 'M4 20V10M10 20V4M16 20v-8M22 20H2', reunioes: 'M2 7h14v10H2zM16 10l6-3v10l-6-3',
   whatsapp: 'M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z', ingles: 'M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20',
-  radar: 'M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 12l6-6',
+  plataforma: 'M3 4h18v12H3zM8 20h8M12 16v4', radar: 'M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 12l6-6',
   contas: 'M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1', sync: 'M21 12a9 9 0 0 1-15 6.7L3 16M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M3 21v-5h5',
 };
 const ico = k => `<svg viewBox="0 0 24 24" class="ico"><path d="${ICO[k]}"/></svg>`;
@@ -165,6 +165,7 @@ const MENU = [
   ['Contas', [['contas', 'Conectar redes'], ['sync', 'Sincronização']]],
 ];
 if (PID === 'canal') { MENU.splice(3, 1); MENU.splice(1, 0, ['Agente de conteúdo', [['radar', 'Radar da semana']]]); }
+if (PID === 'concursos') MENU.find(([s]) => s === 'Análise')[1].push(['plataforma', 'Plataforma']);
 
 
 // ---------- render ----------
@@ -184,7 +185,7 @@ function desenhar() {
 }
 
 // botão de atualizar: busca de novo no GitHub as pautas e os números gravados do Metricool
-const botaoAtualizar = () => `<button class="btn ghost atualizar" data-acao="atualizar" title="Buscar os dados mais novos">↻ Atualizar</button>${metr.atualizado ? `<span class="muted atualizado-em">Números lidos em ${new Date(metr.atualizado).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</span>` : ''}`;
+const botaoAtualizar = () => `<button class="btn ghost atualizar" data-acao="atualizar" title="Buscar os dados mais novos">↻ Atualizar</button>${metr.atualizado && perfisDoPainel().some(id => metr.perfis?.[id]) ? `<span class="muted atualizado-em">Números lidos em ${new Date(metr.atualizado).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</span>` : ''}`;
 function cabeca(eyebrow, titulo, lead, extra = '') {
   const filtros = PID === 'marcas' ? `<div class="seg">${['todos', ...GRUPOS].map(g => `<button data-filtro="${g}" class="${filtro === g ? 'on' : ''}">${g === 'todos' ? 'Todos' : MARCAS[g].nome}</button>`).join('')}</div>` : '';
   return `<header class="cabeca"><div><div class="eyebrow">${P.titulo} · ${eyebrow}</div><h1>${titulo}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div><div class="acoes">${filtros}${extra}${botaoAtualizar()}</div></header>`;
@@ -549,6 +550,18 @@ const PAGINAS = {
   youtube() { return analise('YouTube'); },
   threads() { return PID === 'threads' && typeof visaoThreads === 'function' ? visaoThreads() : analise('Threads'); },
 
+  // os números do site são só do administrador: esta página é pública, então aqui fica só o caminho
+  plataforma() {
+    return cabeca('Análise', 'Plataforma.', 'Acessos, cadastros e vendas do Romano Concursos.') + `
+    <div class="card"><h3>Onde ver os números do site</h3>
+      <p>Entre no Romano Concursos com a sua conta de administrador e abra o painel de administração. Lá estão:</p>
+      <ul><li><b>Acessos</b>: quem está online, visitantes por dia e de onde vieram (Instagram, TikTok, Google).</li>
+      <li><b>Funil</b>: criaram conta, confirmaram o e-mail, resolveram questões, voltaram e assinaram.</li>
+      <li><b>Negócio</b>: usuários, assinantes Pro, vendas, receita e reembolsos do mês.</li></ul>
+      <a class="btn" href="https://romanoconcursos.com.br" target="_blank" rel="noopener">Abrir o Romano Concursos</a>
+      <p class="muted">Esses números não aparecem aqui porque este painel é aberto: qualquer pessoa com o link veria sua receita.</p></div>`;
+  },
+
   reunioes() {
     const clientes = [...new Set(db.reunioes.map(r => r.cliente))];
     return cabeca('Reuniões', 'Reuniões.', 'Pronto para quando você começar a ter reuniões: a ata vira tarefa e cada cliente ganha uma página com o que foi decidido e os próximos passos.') + `
@@ -606,10 +619,10 @@ const PAGINAS = {
 function analise(rede) {
   const ids = perfisDoPainel().filter(id => PERFIS[id].rede === rede);
   const tabs = `<div class="tabs">${[7, 14, 30, 90].map(d => `<button data-periodo="${d}" class="${periodo === d ? 'on' : ''}">${d} dias</button>`).join('')}</div>`;
-  return cabeca('Análise', `${rede}.`, `Os números chegam sozinhos: o Claude lê as redes às 8h47, 13h47 e 19h47.${metr.atualizado ? ' Última leitura: ' + new Date(metr.atualizado).toLocaleString('pt-BR') + '.' : ''}`, tabs) +
+  return cabeca('Análise', `${rede}.`, !ids.some(id => metr.perfis?.[id]) ? 'Os números aparecem aqui depois que a conta for conectada.' : `Os números chegam sozinhos: o Claude lê as redes às 8h47, 13h47 e 19h47.${metr.atualizado ? ' Última leitura: ' + new Date(metr.atualizado).toLocaleString('pt-BR') + '.' : ''}`, tabs) +
     ids.map(id => {
       const m = metr.perfis?.[id], f = PERFIS[id];
-      if (!m) return f.conectado ? `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Conectado ao Metricool. Os primeiros números aparecem quando o Metricool terminar a coleta (até 24 h depois da conexão).</p></div>` : `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Sem dados ainda: este perfil precisa estar conectado no Metricool.</p><a class="btn" href="#contas">Conectar →</a></div>`;
+      if (!m) return f.conectado ? `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Conectado ao Metricool. Os primeiros números aparecem quando o Metricool terminar a coleta (até 24 h depois da conexão).</p></div>` : `<div class="card"><h3>${esc(f.nome)}</h3><p class="vazio">Sem dados ainda: este perfil precisa estar conectado no Supermetrics.</p><a class="btn" href="https://hub.supermetrics.com/" target="_blank" rel="noopener">Conectar no Supermetrics →</a></div>`;
       if (m.semDados) return `<div class="card"><h3>${esc(f.nome)}</h3><p class="alerta erro">${esc(m.aviso)}</p></div>`;
       const s = somaMetricas([id], periodo), serie = (m.serie || []).slice(-periodo);
       const max = Math.max(...serie.map(x => x.visualizacoes || 0), 1);
