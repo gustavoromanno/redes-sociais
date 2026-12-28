@@ -28,7 +28,7 @@ Toda sexta à noite o Claude pesquisa golpes, falências e bolhas em alta, grava
 
 ## Painel do Romano Concursos
 - Página: https://gustavoromanno.github.io/redes-sociais/concursos.html
-- Números: `data/metricas.json` → `perfis["ig-concursos"]`, `["tt-concursos"]` e `["th-concursos"]`, no mesmo formato dos perfis da Boquenilce. Fonte: Supermetrics (`IGI`, `TIKBA`, `THRDS`), com as contas @romanoconcursos conectadas. Ao ligar, marque `conectado: true` em `config.js`.
+- Números: `data/metricas.json` → `perfis["ig-concursos"]`, `["tt-concursos"]` e `["th-concursos"]`, no mesmo formato dos perfis da Boquenilce. Fonte: Supermetrics (`IGI`, `TIKBA`, `THRDS`), com as contas @romanoconcursos conectadas. Threads já ligado (conta 29662508156693539); Instagram e TikTok faltam. Ao ligar, marque `conectado: true` em `config.js`.
 
 ## Painel do corretor (guardado; instruções para outra conversa do Claude)
 - Repositório: `gustavoromanno/redes-sociais`. Página: https://gustavoromanno.github.io/redes-sociais/corretor.html

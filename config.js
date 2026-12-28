@@ -37,7 +37,7 @@ const PERFIS = {
   // Romano Concursos (romanoconcursos.com.br): marque conectado: true quando a conta entrar no Supermetrics.
   'ig-concursos': { marca: 'concursos', rede: 'Instagram', nome: 'Instagram Romano Concursos (@romanoconcursos)', integ: 'manual', conectado: false, compartilhaEm: [] },
   'tt-concursos': { marca: 'concursos', rede: 'TikTok', nome: 'TikTok Romano Concursos (@romanoconcursos)', integ: 'manual', conectado: false },
-  'th-concursos': { marca: 'concursos', rede: 'Threads', nome: 'Threads Romano Concursos (@romanoconcursos)', integ: 'manual', conectado: false },
+  'th-concursos': { marca: 'concursos', rede: 'Threads', nome: 'Threads Romano Concursos (@romanoconcursos)', integ: 'manual', conectado: true },
   // Corretor de imóveis (guardado, fora do menu): troque o nome pelo @ de cada perfil e marque conectado: true quando ligar no Supermetrics/Metricool.
   'tt-corretor': { marca: 'corretor', rede: 'TikTok', nome: 'TikTok do corretor (a conectar)', integ: 'manual', conectado: false },
   'ig-corretor': { marca: 'corretor', rede: 'Instagram', nome: 'Instagram do corretor (a conectar)', integ: 'manual', conectado: false, compartilhaEm: [] },
