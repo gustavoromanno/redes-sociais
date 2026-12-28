@@ -5,7 +5,7 @@ const GRUPOS = Object.keys(P.grupos);
 let db = migrar(JSON.parse(localStorage.getItem(KEY) || 'null'));
 let metr = { perfis: {} };
 let sha = null, filtro = 'todos', semana = segundaPadrao(), mes = primeiroDoMes(new Date()), periodo = 7, feedPerfil = null, timer;
-const INICIO = PID === 'canal' ? 'radar' : 'visao';
+const INICIO = 'visao';
 let pagina = location.hash.slice(1) || INICIO;
 let alc = { m: 'alcance', de: '', ate: '', fora: [], sel: [] }; // página Alcance: métrica, período, redes escondidas e dias marcados para comparar
 
@@ -219,6 +219,17 @@ function somaMetricas(ids, dias) {
   return r;
 }
 const num = n => n >= 1000 ? (n / 1000).toFixed(n >= 1e4 ? 0 : 1).replace('.', ',') + ' mil' : String(n);
+// Threads: a rede só entrega interações como total do período (não por dia) e não entrega alcance
+function resumoThreads(dias) {
+  const m = metr.perfis?.['th-gustavo']; if (!m) return null;
+  const serie = (m.serie || []).slice(-dias), t = m[`totais${dias}`];
+  const visualizacoes = serie.reduce((s, x) => s + (x.visualizacoes || 0), 0);
+  const interacoes = t ? ['curtidas', 'respostas', 'reposts', 'citacoes'].reduce((s, k) => s + (t[k] || 0), 0) : null;
+  const seg = serie.filter(x => x.seguidores != null);
+  return { seguidores: m.seguidores || 0, t, interacoes, visualizacoes, serie: serie.map(x => x.visualizacoes || 0),
+    engajamento: interacoes != null && visualizacoes ? (interacoes / visualizacoes * 100).toFixed(2).replace('.', ',') + '%' : '—',
+    novos: seg.length > 1 ? seg[seg.length - 1].seguidores - seg[0].seguidores : null, desde: seg[0]?.dia };
+}
 function linhaSvg(serie, w = 340, h = 70) {
   if (serie.length < 2) return '';
   const max = Math.max(...serie, 1), pts = serie.map((v, i) => `${(i / (serie.length - 1) * w).toFixed(1)},${(h - v / max * (h - 6)).toFixed(1)}`);
@@ -322,7 +333,8 @@ const PAGINAS = {
     const hoje = ymd(new Date());
     const hojeP = visiveis().filter(p => p.dia === hoje);
     const emRevisao = visiveis().filter(p => p.etapa === 'revisao').length;
-    const m = somaMetricas(perfisDoPainel(), periodo);
+    const m = somaMetricas(perfisDoPainel(), periodo), th = PID === 'threads' ? resumoThreads(periodo) : null;
+    const inteiro = n => n == null ? '—' : n.toLocaleString('pt-BR');
     const conta = e => visiveis().filter(p => p.etapa === e).length;
     const tabs = `<div class="tabs">${[7, 14, 30].map(d => `<button data-periodo="${d}" class="${periodo === d ? 'on' : ''}">${d} dias</button>`).join('')}</div>`;
     const sem = (txt) => `<p class="vazio">${txt}</p><a class="btn ghost" href="#contas">Conectar redes →</a>`;
@@ -331,10 +343,10 @@ const PAGINAS = {
       `<button class="btn" data-acao="nova">+ Nova pauta</button>`) + avisosPerfis(perfisDoPainel()) + `
     <div class="grid-visao">
       <div class="card escuro"><div class="cardhead"><h3>Seguidores</h3>${tabs}</div>
-        ${m.tem ? `<div class="big">${num(m.seguidores)} <small>+${m.novos}</small></div><div class="sub">total hoje · novos em ${periodo} dias</div><div class="big2">−${m.deixaram}</div><div class="sub">deixaram de seguir</div>` : sem('Os números chegam quando as redes estiverem conectadas no Supermetrics.')}
+        ${th ? `<div class="big">${num(th.seguidores)}${th.novos == null ? '' : ` <small>${th.novos < 0 ? '−' : '+'}${Math.abs(th.novos)}</small>`}</div><div class="sub">total hoje${th.novos == null ? '' : ` · saldo desde ${dataCurta(th.desde)}`}</div>` : m.tem ? `<div class="big">${num(m.seguidores)} <small>+${m.novos}</small></div><div class="sub">total hoje · novos em ${periodo} dias</div><div class="big2">−${m.deixaram}</div><div class="sub">deixaram de seguir</div>` : sem('Os números chegam quando as redes estiverem conectadas no Supermetrics.')}
       </div>
-      <div class="card claro"><div class="cardhead"><h3>Alcance</h3>${tabs}</div>
-        ${m.tem ? `<div class="kpis"><div><b>${num(m.alcance)}</b><span>contas alcançadas</span></div><div><b>${m.engajamento}</b><span>engajamento</span></div><div><b>${num(m.interacoes)}</b><span>interações</span></div></div><div class="big2">${num(m.visualizacoes)}</div><div class="sub">visualizações</div>${linhaSvg(m.serie)}<a class="link" href="#alcance">Ver dia a dia e comparar →</a>` : sem('Alcance, engajamento e visualizações aparecem aqui.')}
+      <div class="card claro"><div class="cardhead"><h3>${th ? 'Visualizações' : 'Alcance'}</h3>${tabs}</div>
+        ${th ? `<div class="big2">${num(th.visualizacoes)}</div><div class="sub">visualizações em ${periodo} dias</div><div class="kpis"><div><b>${inteiro(th.interacoes)}</b><span>interações</span></div><div><b>${th.engajamento}</b><span>engajamento</span></div>${th.t ? `<div><b>${inteiro(th.t.curtidas)}</b><span>curtidas</span></div><div><b>${inteiro(th.t.respostas)}</b><span>respostas</span></div>` : ''}</div>${linhaSvg(th.serie)}<p class="muted">Engajamento = interações ÷ visualizações. O Threads não informa contas alcançadas.</p><a class="link" href="#alcance">Ver dia a dia e comparar →</a>` : m.tem ? `<div class="kpis"><div><b>${num(m.alcance)}</b><span>contas alcançadas</span></div><div><b>${m.engajamento}</b><span>engajamento</span></div><div><b>${num(m.interacoes)}</b><span>interações</span></div></div><div class="big2">${num(m.visualizacoes)}</div><div class="sub">visualizações</div>${linhaSvg(m.serie)}<a class="link" href="#alcance">Ver dia a dia e comparar →</a>` : sem('Alcance, engajamento e visualizações aparecem aqui.')}
       </div>
       <div class="col-dir">
         <div class="card"><div class="cardhead"><h3>Para fazer</h3><a href="#tarefas">Abrir →</a></div>
